@@ -1,0 +1,5225 @@
+[
+ {
+  "tic": 3664898,
+  "gaia": {
+   "source_id": "7.037900442528507e+17",
+   "ruwe": 1.1545533,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 1.0,
+   "phot_rp_mean_mag": 10.705456,
+   "phot_g_mean_mag": 12.167455,
+   "bp_rp": 4.3975945,
+   "parallax": 279.2496391012477,
+   "pmra": -1113.693546784546,
+   "pmdec": -612.1910728285187
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "703784168737590272",
+    "sep": 20.7,
+    "dRp": 5.73,
+    "parallax": 0.55
+   },
+   {
+    "source_id": "703790044252850048",
+    "sep": 22.7,
+    "dRp": 1.7,
+    "parallax": 2.38
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 3664898, 2MASS J08294949+2646348, Gaia DR2 703790044252850688, Gaia DR3 703790044252850688",
+   "n_imaging": 2,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 391039604,
+  "gaia": {
+   "source_id": "5.25406153510649e+18",
+   "ruwe": 0.9512852,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 4.0,
+   "phot_rp_mean_mag": 10.474081,
+   "phot_g_mean_mag": 11.859422,
+   "bp_rp": 3.6814375,
+   "parallax": 206.96977507456424,
+   "pmra": -346.2076160477319,
+   "pmdec": 1611.0999600775322
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "5254061535052907008",
+    "sep": 4.3,
+    "dRp": 6.24,
+    "parallax": 0.15
+   },
+   {
+    "source_id": "5254061530744639104",
+    "sep": 6.2,
+    "dRp": 5.23,
+    "parallax": 0.22
+   },
+   {
+    "source_id": "5254061535097574016",
+    "sep": 8.5,
+    "dRp": 5.43,
+    "parallax": 0.05
+   },
+   {
+    "source_id": "5254061535052914688",
+    "sep": 13.3,
+    "dRp": 6.53,
+    "parallax": -0.03
+   },
+   {
+    "source_id": "5254061535097572864",
+    "sep": 13.6,
+    "dRp": 6.3,
+    "parallax": 0.04
+   },
+   {
+    "source_id": "5254061535097563008",
+    "sep": 14.9,
+    "dRp": 5.62,
+    "parallax": -0.06
+   },
+   {
+    "source_id": "5254061530745130368",
+    "sep": 16.1,
+    "dRp": 6.97,
+    "parallax": 0.2
+   },
+   {
+    "source_id": "5254061535052852224",
+    "sep": 16.5,
+    "dRp": 6.15,
+    "parallax": 0.39
+   },
+   {
+    "source_id": "5254061535052940544",
+    "sep": 17.4,
+    "dRp": 5.96,
+    "parallax": 0.55
+   },
+   {
+    "source_id": "5254061565116370048",
+    "sep": 18.0,
+    "dRp": 6.14,
+    "parallax": 0.13
+   },
+   {
+    "source_id": "5254061535097548800",
+    "sep": 20.1,
+    "dRp": 4.14,
+    "parallax": 0.65
+   },
+   {
+    "source_id": "5254060779183336064",
+    "sep": 23.9,
+    "dRp": 3.95,
+    "parallax": 1.17
+   },
+   {
+    "source_id": "5254061535097583616",
+    "sep": 24.0,
+    "dRp": 6.91,
+    "parallax": 0.32
+   },
+   {
+    "source_id": "5254061535097548032",
+    "sep": 24.5,
+    "dRp": 3.54,
+    "parallax": 0.04
+   },
+   {
+    "source_id": "5254060779138633600",
+    "sep": 25.0,
+    "dRp": 6.89,
+    "parallax": 0.24
+   },
+   {
+    "source_id": "5254061530745345792",
+    "sep": 25.7,
+    "dRp": 5.32,
+    "parallax": 0.34
+   },
+   {
+    "source_id": "5254061530744644992",
+    "sep": 27.0,
+    "dRp": 6.57,
+    "parallax": 0.13
+   },
+   {
+    "source_id": "5254061535097554176",
+    "sep": 27.4,
+    "dRp": 3.19,
+    "parallax": 0.3
+   },
+   {
+    "source_id": "5254060779183318784",
+    "sep": 27.8,
+    "dRp": 3.63,
+    "parallax": 0.43
+   },
+   {
+    "source_id": "5254061569457335040",
+    "sep": 28.0,
+    "dRp": 3.54,
+    "parallax": 0.18
+   },
+   {
+    "source_id": "5254061535097547520",
+    "sep": 28.0,
+    "dRp": 3.97,
+    "parallax": 0.23
+   },
+   {
+    "source_id": "5254061432018323456",
+    "sep": 28.6,
+    "dRp": 6.5,
+    "parallax": 0.36
+   },
+   {
+    "source_id": "5254061530744644096",
+    "sep": 28.8,
+    "dRp": 5.4,
+    "parallax": 0.15
+   },
+   {
+    "source_id": "5254060779183332992",
+    "sep": 28.9,
+    "dRp": 4.96,
+    "parallax": 0.37
+   },
+   {
+    "source_id": "5254060809190134144",
+    "sep": 29.5,
+    "dRp": 4.71,
+    "parallax": 2.02
+   },
+   {
+    "source_id": "5254060809197217152",
+    "sep": 29.6,
+    "dRp": 6.14,
+    "parallax": 0.48
+   },
+   {
+    "source_id": "5254061535097556608",
+    "sep": 30.0,
+    "dRp": 4.61,
+    "parallax": 0.22
+   },
+   {
+    "source_id": "5254060774830888832",
+    "sep": 31.0,
+    "dRp": 6.02,
+    "parallax": 0.58
+   },
+   {
+    "source_id": "5254061535097583360",
+    "sep": 31.2,
+    "dRp": 4.48,
+    "parallax": 0.08
+   },
+   {
+    "source_id": "5254060813543084160",
+    "sep": 31.4,
+    "dRp": 5.48,
+    "parallax": 0.42
+   },
+   {
+    "source_id": "5254061535097551616",
+    "sep": 31.7,
+    "dRp": 4.54,
+    "parallax": 0.68
+   },
+   {
+    "source_id": "5254061569457340544",
+    "sep": 32.2,
+    "dRp": 3.69,
+    "parallax": 0.28
+   },
+   {
+    "source_id": "5254060813498484864",
+    "sep": 33.1,
+    "dRp": 6.12,
+    "parallax": 0.2
+   },
+   {
+    "source_id": "5254061565104388992",
+    "sep": 33.1,
+    "dRp": 6.0,
+    "parallax": 0.24
+   },
+   {
+    "source_id": "5254061432018329472",
+    "sep": 34.7,
+    "dRp": 4.5,
+    "parallax": 0.12
+   },
+   {
+    "source_id": "5254061569457343360",
+    "sep": 35.0,
+    "dRp": 6.3,
+    "parallax": 0.53
+   },
+   {
+    "source_id": "5254061432018316928",
+    "sep": 36.1,
+    "dRp": 6.65,
+    "parallax": 0.04
+   },
+   {
+    "source_id": "5254061569457330432",
+    "sep": 36.5,
+    "dRp": 4.99,
+    "parallax": 0.12
+   },
+   {
+    "source_id": "5254060813543089024",
+    "sep": 37.1,
+    "dRp": 4.78,
+    "parallax": 0.09
+   },
+   {
+    "source_id": "5254061535097550336",
+    "sep": 37.1,
+    "dRp": 5.23,
+    "parallax": 0.29
+   },
+   {
+    "source_id": "5254060774831101824",
+    "sep": 37.1,
+    "dRp": 5.36,
+    "parallax": 0.42
+   },
+   {
+    "source_id": "5254061427666128896",
+    "sep": 37.4,
+    "dRp": 6.57,
+    "parallax": 2.32
+   },
+   {
+    "source_id": "5254061427665912320",
+    "sep": 37.6,
+    "dRp": 6.71,
+    "parallax": 0.34
+   },
+   {
+    "source_id": "5254061569457336448",
+    "sep": 37.7,
+    "dRp": 6.08,
+    "parallax": 0.56
+   },
+   {
+    "source_id": "5254060813498483200",
+    "sep": 37.8,
+    "dRp": 4.78,
+    "parallax": 0.08
+   },
+   {
+    "source_id": "5254061530744649472",
+    "sep": 38.1,
+    "dRp": 5.81,
+    "parallax": -0.27
+   },
+   {
+    "source_id": "5254061432018327552",
+    "sep": 38.1,
+    "dRp": 4.43,
+    "parallax": 0.12
+   },
+   {
+    "source_id": "5254061427672250880",
+    "sep": 38.5,
+    "dRp": 6.63,
+    "parallax": 0.12
+   },
+   {
+    "source_id": "5254060813543085056",
+    "sep": 38.6,
+    "dRp": 4.2,
+    "parallax": 0.23
+   },
+   {
+    "source_id": "5254060779183320960",
+    "sep": 38.7,
+    "dRp": 6.5,
+    "parallax": 0.23
+   },
+   {
+    "source_id": "5254060809190842496",
+    "sep": 39.1,
+    "dRp": 6.96,
+    "parallax": -0.05
+   },
+   {
+    "source_id": "5254061535052840448",
+    "sep": 39.4,
+    "dRp": 6.47,
+    "parallax": 0.18
+   },
+   {
+    "source_id": "5254061569457348352",
+    "sep": 39.8,
+    "dRp": 5.53,
+    "parallax": 1.12
+   },
+   {
+    "source_id": "5254061432018310272",
+    "sep": 40.3,
+    "dRp": 6.57,
+    "parallax": 0.68
+   },
+   {
+    "source_id": "5254060779183313024",
+    "sep": 40.4,
+    "dRp": 5.38,
+    "parallax": 0.06
+   },
+   {
+    "source_id": "5254060779183338624",
+    "sep": 40.8,
+    "dRp": 5.06,
+    "parallax": 0.1
+   },
+   {
+    "source_id": "5254061535052942208",
+    "sep": 40.9,
+    "dRp": 6.88,
+    "parallax": 0.15
+   },
+   {
+    "source_id": "5254061535097578752",
+    "sep": 41.2,
+    "dRp": 5.77,
+    "parallax": 0.24
+   },
+   {
+    "source_id": "5254061603817025792",
+    "sep": 41.4,
+    "dRp": 6.04,
+    "parallax": 0.14
+   },
+   {
+    "source_id": "5254060813543105536",
+    "sep": 42.9,
+    "dRp": 4.09,
+    "parallax": 0.88
+   },
+   {
+    "source_id": "5254060813498471040",
+    "sep": 43.6,
+    "dRp": 6.84,
+    "parallax": 0.26
+   },
+   {
+    "source_id": "5254061565105090304",
+    "sep": 43.9,
+    "dRp": 6.51,
+    "parallax": 0.16
+   },
+   {
+    "source_id": "5254061432018304384",
+    "sep": 44.8,
+    "dRp": 4.59,
+    "parallax": 0.2
+   },
+   {
+    "source_id": "5254060779138584576",
+    "sep": 45.0,
+    "dRp": 6.48,
+    "parallax": 2.64
+   },
+   {
+    "source_id": "5254061530745351680",
+    "sep": 45.3,
+    "dRp": 6.82,
+    "parallax": 0.3
+   },
+   {
+    "source_id": "5254060779183313792",
+    "sep": 45.4,
+    "dRp": 4.38,
+    "parallax": 0.29
+   },
+   {
+    "source_id": "5254061432018301952",
+    "sep": 45.7,
+    "dRp": 6.95,
+    "parallax": 0.34
+   },
+   {
+    "source_id": "5254060813499890048",
+    "sep": 46.5,
+    "dRp": 6.68,
+    "parallax": 0.36
+   },
+   {
+    "source_id": "5254061427665404160",
+    "sep": 46.6,
+    "dRp": 4.07,
+    "parallax": 0.67
+   },
+   {
+    "source_id": "5254061500737791744",
+    "sep": 46.8,
+    "dRp": 4.93,
+    "parallax": 0.32
+   },
+   {
+    "source_id": "5254061431973530240",
+    "sep": 46.9,
+    "dRp": 5.89,
+    "parallax": 0.38
+   },
+   {
+    "source_id": "5254061431975160960",
+    "sep": 47.1,
+    "dRp": 6.59,
+    "parallax": 0.2
+   },
+   {
+    "source_id": "5254060813498458368",
+    "sep": 47.1,
+    "dRp": 6.88,
+    "parallax": 0.01
+   },
+   {
+    "source_id": "5254060813498458240",
+    "sep": 47.5,
+    "dRp": 6.68,
+    "parallax": 0.16
+   },
+   {
+    "source_id": "5254060813498554112",
+    "sep": 48.6,
+    "dRp": 5.29,
+    "parallax": 0.1
+   },
+   {
+    "source_id": "5254061432018303360",
+    "sep": 49.0,
+    "dRp": -0.82,
+    "parallax": 2.52
+   },
+   {
+    "source_id": "5254061431973500928",
+    "sep": 49.5,
+    "dRp": 5.54,
+    "parallax": 0.16
+   },
+   {
+    "source_id": "5254061432018308992",
+    "sep": 49.7,
+    "dRp": 3.38,
+    "parallax": 0.19
+   },
+   {
+    "source_id": "5254060813498487296",
+    "sep": 49.8,
+    "dRp": 6.47,
+    "parallax": -0.71
+   },
+   {
+    "source_id": "5254060809190629760",
+    "sep": 50.6,
+    "dRp": 7.0,
+    "parallax": 2.3
+   },
+   {
+    "source_id": "5254061431973526656",
+    "sep": 51.1,
+    "dRp": 5.91,
+    "parallax": 0.0
+   },
+   {
+    "source_id": "5254060813543079936",
+    "sep": 51.4,
+    "dRp": 4.04,
+    "parallax": 0.44
+   },
+   {
+    "source_id": "5254060813543095168",
+    "sep": 51.5,
+    "dRp": 0.7,
+    "parallax": 2.55
+   },
+   {
+    "source_id": "5254061427665409024",
+    "sep": 51.6,
+    "dRp": 1.14,
+    "parallax": 0.42
+   },
+   {
+    "source_id": "5254060779183301248",
+    "sep": 52.7,
+    "dRp": 3.18,
+    "parallax": 0.16
+   },
+   {
+    "source_id": "5254061432018295552",
+    "sep": 53.3,
+    "dRp": 5.2,
+    "parallax": 0.23
+   },
+   {
+    "source_id": "5254060671751663360",
+    "sep": 53.3,
+    "dRp": 6.85,
+    "parallax": 0.18
+   },
+   {
+    "source_id": "5254060813543116800",
+    "sep": 54.1,
+    "dRp": 4.24,
+    "parallax": 0.31
+   },
+   {
+    "source_id": "5254060676104065920",
+    "sep": 54.7,
+    "dRp": 5.62,
+    "parallax": 0.3
+   },
+   {
+    "source_id": "5254061431975158016",
+    "sep": 57.9,
+    "dRp": 6.68,
+    "parallax": 0.05
+   },
+   {
+    "source_id": "5254061431973472256",
+    "sep": 58.5,
+    "dRp": 6.29,
+    "parallax": 1.51
+   },
+   {
+    "source_id": "5254061432018817664",
+    "sep": 59.2,
+    "dRp": 4.66,
+    "parallax": 0.31
+   },
+   {
+    "source_id": "5254061496385395200",
+    "sep": 59.5,
+    "dRp": 6.19,
+    "parallax": 0.59
+   },
+   {
+    "source_id": "5254060813498567168",
+    "sep": 59.6,
+    "dRp": 6.35,
+    "parallax": 0.93
+   },
+   {
+    "source_id": "5254061432027254528",
+    "sep": 60.0,
+    "dRp": 6.37,
+    "parallax": 0.77
+   },
+   {
+    "source_id": "5254060813543108224",
+    "sep": 60.3,
+    "dRp": 6.01,
+    "parallax": 0.09
+   },
+   {
+    "source_id": "5254061431973485312",
+    "sep": 62.0,
+    "dRp": 4.76,
+    "parallax": -0.22
+   },
+   {
+    "source_id": "5254061427665910144",
+    "sep": 62.1,
+    "dRp": 6.67,
+    "parallax": 0.28
+   },
+   {
+    "source_id": "5254060813498461184",
+    "sep": 62.7,
+    "dRp": 6.72,
+    "parallax": -0.31
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 391039604, 2MASS J10442131-6112384, Gaia DR2 5254061535097566848, Gaia DR3 5254061535106490112, UCAC4 144-054248",
+   "n_imaging": 0,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 79611981,
+  "gaia": {
+   "source_id": "4.848140361962952e+18",
+   "ruwe": 1.1922306,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 8.0,
+   "phot_rp_mean_mag": 9.615727,
+   "phot_g_mean_mag": 10.995456,
+   "bp_rp": 3.6653757,
+   "parallax": 272.16154083178225,
+   "pmra": 745.6543400042402,
+   "pmdec": -373.3232809136534
+  },
+  "neighbours_63as_dRp7": [],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 4,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "GJ 1061 b, GJ 1061 c, GJ 1061 d",
+   "names": "TIC 79611981, 2MASS J03355969-4430453, Gaia DR2 4848140361962951552, Gaia DR3 4848140361962951552, Gaia DR4 4848140361962951552, GJ 1061, L 372-58, LHS 1565, LP 995-46, LTT 1702, UCAC4 228-003603, WISE J033600.43-443049.7",
+   "n_imaging": 2,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 257870150,
+  "gaia_error": "IndexError('single positional indexer is out-of-bounds')",
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 4,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "Teegarden's Star b, Teegarden's Star c, Teegarden's Star d",
+   "names": "TIC 257870150, 2MASS J02530084+1652532, Gaia DR2 35227046884571776, Gaia DR3 35227046884571776, Gaia DR4 35226776302030976, LSPM J0253+1652, Teegarden's Star",
+   "n_imaging": 0,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 274127413,
+  "gaia": {
+   "source_id": "2.0790739286128218e+18",
+   "ruwe": 1.6106331,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 0.0,
+   "phot_rp_mean_mag": 10.509522,
+   "phot_g_mean_mag": 11.908311,
+   "bp_rp": 3.822524,
+   "parallax": 214.5745030256979,
+   "pmra": 349.36300477619653,
+   "pmdec": -480.32231510686086
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "2079074130463898624",
+    "sep": 5.9,
+    "dRp": -0.48,
+    "parallax": null
+   },
+   {
+    "source_id": "2079073928612822528",
+    "sep": 8.9,
+    "dRp": 4.47,
+    "parallax": 0.82
+   },
+   {
+    "source_id": "2079074096104160384",
+    "sep": 10.0,
+    "dRp": 6.84,
+    "parallax": 0.08
+   },
+   {
+    "source_id": "2079073928612822016",
+    "sep": 16.5,
+    "dRp": 5.72,
+    "parallax": 1.01
+   },
+   {
+    "source_id": "2079073928605285760",
+    "sep": 17.1,
+    "dRp": 6.53,
+    "parallax": 0.51
+   },
+   {
+    "source_id": "2079073894253079296",
+    "sep": 26.5,
+    "dRp": 6.65,
+    "parallax": 0.66
+   },
+   {
+    "source_id": "2079073928612828416",
+    "sep": 28.2,
+    "dRp": 0.45,
+    "parallax": 0.53
+   },
+   {
+    "source_id": "2079073928605340416",
+    "sep": 29.7,
+    "dRp": 6.62,
+    "parallax": 0.3
+   },
+   {
+    "source_id": "2079073928612829312",
+    "sep": 30.4,
+    "dRp": 5.06,
+    "parallax": 0.39
+   },
+   {
+    "source_id": "2079073889950273408",
+    "sep": 31.2,
+    "dRp": 6.96,
+    "parallax": 0.26
+   },
+   {
+    "source_id": "2079073889950273920",
+    "sep": 31.6,
+    "dRp": 6.9,
+    "parallax": 0.44
+   },
+   {
+    "source_id": "2079073928612830336",
+    "sep": 32.9,
+    "dRp": 4.18,
+    "parallax": 0.15
+   },
+   {
+    "source_id": "2079073889950271488",
+    "sep": 35.3,
+    "dRp": 6.79,
+    "parallax": 2.36
+   },
+   {
+    "source_id": "2079074134771255168",
+    "sep": 40.5,
+    "dRp": 4.96,
+    "parallax": 0.43
+   },
+   {
+    "source_id": "2079073928612826624",
+    "sep": 47.5,
+    "dRp": 5.08,
+    "parallax": 0.38
+   },
+   {
+    "source_id": "2079074100411499008",
+    "sep": 48.3,
+    "dRp": 6.96,
+    "parallax": 0.3
+   },
+   {
+    "source_id": "2079074096108699648",
+    "sep": 49.0,
+    "dRp": 6.23,
+    "parallax": 0.53
+   },
+   {
+    "source_id": "2079097396314369536",
+    "sep": 52.2,
+    "dRp": 6.25,
+    "parallax": 0.31
+   },
+   {
+    "source_id": "2079097396306688768",
+    "sep": 54.4,
+    "dRp": 6.67,
+    "parallax": 0.58
+   },
+   {
+    "source_id": "2079097396314369408",
+    "sep": 55.7,
+    "dRp": 5.51,
+    "parallax": 0.92
+   },
+   {
+    "source_id": "2079074100411504512",
+    "sep": 56.0,
+    "dRp": 6.07,
+    "parallax": 0.18
+   },
+   {
+    "source_id": "2079097327594892544",
+    "sep": 58.0,
+    "dRp": 5.75,
+    "parallax": 0.32
+   },
+   {
+    "source_id": "2079074096110592256",
+    "sep": 58.8,
+    "dRp": 6.07,
+    "parallax": 0.3
+   },
+   {
+    "source_id": "2079097392006781184",
+    "sep": 58.9,
+    "dRp": 6.54,
+    "parallax": 0.23
+   },
+   {
+    "source_id": "2079074100411588992",
+    "sep": 61.4,
+    "dRp": 6.55,
+    "parallax": 0.17
+   },
+   {
+    "source_id": "2079074164823640448",
+    "sep": 61.6,
+    "dRp": 6.74,
+    "parallax": 0.67
+   },
+   {
+    "source_id": "2079073997327686016",
+    "sep": 62.7,
+    "dRp": 5.83,
+    "parallax": 0.29
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 274127413, 2MASS J19535508+4424550, APASS 52483536, Gaia DR2 2079073928612821760, Gaia DR3 2079073928612821760, Gaia DR4 2079073928612821760, GJ 1245 B, KIC 8451881, LHS 3495, WDS J19539+4425 B",
+   "n_imaging": 0,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 334415465,
+  "gaia_error": "IndexError('single positional indexer is out-of-bounds')",
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 334415465, 2MASS J08115757+0846220, Gaia DR2 3098328216938651264, Gaia DR3 3098328182579892096, SDSS DR9 1237671261730963739, UCAC4 494-048937",
+   "n_imaging": 4,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 406857100,
+  "gaia": {
+   "source_id": "2.2575974397180334e+18",
+   "ruwe": 1.2865149,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 1.0,
+   "phot_rp_mean_mag": 10.623832,
+   "phot_g_mean_mag": 11.911708,
+   "bp_rp": 3.1288576,
+   "parallax": 130.8530774537263,
+   "pmra": 434.81134983783664,
+   "pmdec": -442.78968791361655
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "2257597439718034688",
+    "sep": 13.6,
+    "dRp": 5.03,
+    "parallax": 0.46
+   },
+   {
+    "source_id": "2257597508438329600",
+    "sep": 28.2,
+    "dRp": 6.8,
+    "parallax": -1.22
+   },
+   {
+    "source_id": "2257597405358296448",
+    "sep": 53.3,
+    "dRp": 5.72,
+    "parallax": 0.76
+   },
+   {
+    "source_id": "2257597508437506944",
+    "sep": 56.6,
+    "dRp": 5.43,
+    "parallax": 0.41
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 406857100, 2MASS J18185725+6611332, APASS 59369231, Gaia DR2 2257597439718033536, Gaia DR3 2257597439718033536, UCAC4 781-028693",
+   "n_imaging": 0,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 190138951,
+  "gaia": {
+   "source_id": "5.985290231327158e+18",
+   "ruwe": 1.0455922,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 0.0,
+   "phot_rp_mean_mag": 11.288808,
+   "phot_g_mean_mag": 12.7359295,
+   "bp_rp": 4.2261887,
+   "parallax": 187.7289806878707,
+   "pmra": 1949.461491458244,
+   "pmdec": -324.78911433214125
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "5985290231340650368",
+    "sep": 5.5,
+    "dRp": 6.86,
+    "parallax": 2.45
+   },
+   {
+    "source_id": "5985290226969440768",
+    "sep": 9.6,
+    "dRp": 6.56,
+    "parallax": 0.31
+   },
+   {
+    "source_id": "5985290226970456960",
+    "sep": 10.6,
+    "dRp": 5.16,
+    "parallax": 0.19
+   },
+   {
+    "source_id": "5985290231326982400",
+    "sep": 11.3,
+    "dRp": 3.75,
+    "parallax": 0.51
+   },
+   {
+    "source_id": "5985290231326981120",
+    "sep": 11.8,
+    "dRp": 4.78,
+    "parallax": 0.1
+   },
+   {
+    "source_id": "5985290226976533504",
+    "sep": 12.8,
+    "dRp": 5.07,
+    "parallax": 0.22
+   },
+   {
+    "source_id": "5985290231264638720",
+    "sep": 13.3,
+    "dRp": 6.83,
+    "parallax": 0.45
+   },
+   {
+    "source_id": "5985290231263994240",
+    "sep": 13.5,
+    "dRp": 3.66,
+    "parallax": 0.1
+   },
+   {
+    "source_id": "5985290231263989376",
+    "sep": 16.1,
+    "dRp": 6.52,
+    "parallax": 0.37
+   },
+   {
+    "source_id": "5985290231326982016",
+    "sep": 16.8,
+    "dRp": 5.15,
+    "parallax": 0.36
+   },
+   {
+    "source_id": "5985290025168727680",
+    "sep": 17.9,
+    "dRp": 6.94,
+    "parallax": 1.78
+   },
+   {
+    "source_id": "5985290025168546176",
+    "sep": 18.9,
+    "dRp": 6.19,
+    "parallax": 0.21
+   },
+   {
+    "source_id": "5985290231263950848",
+    "sep": 19.3,
+    "dRp": 6.62,
+    "parallax": 0.46
+   },
+   {
+    "source_id": "5985290025105499776",
+    "sep": 21.6,
+    "dRp": 6.93,
+    "parallax": 0.18
+   },
+   {
+    "source_id": "5985290231263927552",
+    "sep": 22.1,
+    "dRp": 6.53,
+    "parallax": 0.3
+   },
+   {
+    "source_id": "5985290025168544896",
+    "sep": 23.2,
+    "dRp": 3.48,
+    "parallax": 0.11
+   },
+   {
+    "source_id": "5985290231264020352",
+    "sep": 23.7,
+    "dRp": 6.69,
+    "parallax": 1.83
+   },
+   {
+    "source_id": "5985290231264010112",
+    "sep": 24.6,
+    "dRp": 6.74,
+    "parallax": 0.37
+   },
+   {
+    "source_id": "5985290059465274496",
+    "sep": 24.9,
+    "dRp": 6.58,
+    "parallax": 3.12
+   },
+   {
+    "source_id": "5985290231264024448",
+    "sep": 26.6,
+    "dRp": 6.17,
+    "parallax": 0.51
+   },
+   {
+    "source_id": "5985290020812022400",
+    "sep": 26.7,
+    "dRp": 5.63,
+    "parallax": 0.23
+   },
+   {
+    "source_id": "5985290025105519488",
+    "sep": 27.7,
+    "dRp": 6.64,
+    "parallax": -0.03
+   },
+   {
+    "source_id": "5985290055170339584",
+    "sep": 27.8,
+    "dRp": 6.6,
+    "parallax": -0.25
+   },
+   {
+    "source_id": "5985290231326990848",
+    "sep": 27.8,
+    "dRp": 5.91,
+    "parallax": 5.24
+   },
+   {
+    "source_id": "5985290265700414592",
+    "sep": 27.9,
+    "dRp": 5.86,
+    "parallax": 1.14
+   },
+   {
+    "source_id": "5985289849011904640",
+    "sep": 28.4,
+    "dRp": 6.35,
+    "parallax": 1.59
+   },
+   {
+    "source_id": "5985290231264018560",
+    "sep": 28.4,
+    "dRp": 6.39,
+    "parallax": 0.15
+   },
+   {
+    "source_id": "5985290020810594816",
+    "sep": 29.1,
+    "dRp": 5.62,
+    "parallax": 0.23
+   },
+   {
+    "source_id": "5985290265686734208",
+    "sep": 31.3,
+    "dRp": 4.95,
+    "parallax": 1.5
+   },
+   {
+    "source_id": "5985290025105496704",
+    "sep": 31.4,
+    "dRp": 6.8,
+    "parallax": -0.29
+   },
+   {
+    "source_id": "5985290231326997760",
+    "sep": 32.5,
+    "dRp": 6.29,
+    "parallax": 0.14
+   },
+   {
+    "source_id": "5985289853369864832",
+    "sep": 32.8,
+    "dRp": 6.38,
+    "parallax": 0.38
+   },
+   {
+    "source_id": "5985290226969036288",
+    "sep": 34.3,
+    "dRp": 6.41,
+    "parallax": 0.25
+   },
+   {
+    "source_id": "5985289849013330176",
+    "sep": 34.4,
+    "dRp": 5.98,
+    "parallax": 0.23
+   },
+   {
+    "source_id": "5985290231264047232",
+    "sep": 35.2,
+    "dRp": 6.75,
+    "parallax": 0.29
+   },
+   {
+    "source_id": "5985290265686733952",
+    "sep": 35.6,
+    "dRp": 5.6,
+    "parallax": 0.21
+   },
+   {
+    "source_id": "5985290231264049792",
+    "sep": 36.3,
+    "dRp": 6.63,
+    "parallax": -0.24
+   },
+   {
+    "source_id": "5985289853306886272",
+    "sep": 36.6,
+    "dRp": 6.71,
+    "parallax": 0.75
+   },
+   {
+    "source_id": "5985290231264034816",
+    "sep": 37.1,
+    "dRp": 6.99,
+    "parallax": 0.0
+   },
+   {
+    "source_id": "5985290020810597504",
+    "sep": 37.2,
+    "dRp": 6.3,
+    "parallax": 0.85
+   },
+   {
+    "source_id": "5985289853306872448",
+    "sep": 38.7,
+    "dRp": 6.74,
+    "parallax": -0.45
+   },
+   {
+    "source_id": "5985290025105462144",
+    "sep": 39.5,
+    "dRp": 6.61,
+    "parallax": 0.48
+   },
+   {
+    "source_id": "5985290025105453696",
+    "sep": 39.7,
+    "dRp": 6.12,
+    "parallax": 0.12
+   },
+   {
+    "source_id": "5985290300046481920",
+    "sep": 39.8,
+    "dRp": 4.39,
+    "parallax": 0.03
+   },
+   {
+    "source_id": "5985290059465226880",
+    "sep": 40.1,
+    "dRp": 6.56,
+    "parallax": 0.12
+   },
+   {
+    "source_id": "5985290059528293120",
+    "sep": 40.3,
+    "dRp": 4.06,
+    "parallax": 0.19
+   },
+   {
+    "source_id": "5985290231264064896",
+    "sep": 41.0,
+    "dRp": 6.99,
+    "parallax": -0.04
+   },
+   {
+    "source_id": "5985289853306910720",
+    "sep": 41.4,
+    "dRp": 6.66,
+    "parallax": 0.44
+   },
+   {
+    "source_id": "5985289853369850496",
+    "sep": 42.1,
+    "dRp": 4.14,
+    "parallax": 0.32
+   },
+   {
+    "source_id": "5985290059528290048",
+    "sep": 42.3,
+    "dRp": 4.45,
+    "parallax": 0.01
+   },
+   {
+    "source_id": "5985290265686743040",
+    "sep": 42.3,
+    "dRp": 4.68,
+    "parallax": 0.29
+   },
+   {
+    "source_id": "5985290295688918528",
+    "sep": 42.4,
+    "dRp": 6.67,
+    "parallax": 0.03
+   },
+   {
+    "source_id": "5985290265686745728",
+    "sep": 43.2,
+    "dRp": 5.97,
+    "parallax": 0.12
+   },
+   {
+    "source_id": "5985290231264645120",
+    "sep": 43.3,
+    "dRp": 6.93,
+    "parallax": -0.08
+   },
+   {
+    "source_id": "5985290265623799168",
+    "sep": 43.8,
+    "dRp": 6.01,
+    "parallax": -0.53
+   },
+   {
+    "source_id": "5985290265623804032",
+    "sep": 43.8,
+    "dRp": 6.98,
+    "parallax": 0.01
+   },
+   {
+    "source_id": "5985289849011905792",
+    "sep": 44.1,
+    "dRp": 6.27,
+    "parallax": 0.76
+   },
+   {
+    "source_id": "5985290265623769088",
+    "sep": 44.7,
+    "dRp": 6.37,
+    "parallax": 0.38
+   },
+   {
+    "source_id": "5985290261328774528",
+    "sep": 44.8,
+    "dRp": 6.61,
+    "parallax": -1.13
+   },
+   {
+    "source_id": "5985290299984121472",
+    "sep": 45.2,
+    "dRp": 6.19,
+    "parallax": -0.07
+   },
+   {
+    "source_id": "5985289922026399744",
+    "sep": 45.4,
+    "dRp": 6.85,
+    "parallax": 0.75
+   },
+   {
+    "source_id": "5985290231264645632",
+    "sep": 46.4,
+    "dRp": 6.55,
+    "parallax": 0.39
+   },
+   {
+    "source_id": "5985290261328612736",
+    "sep": 46.4,
+    "dRp": 3.34,
+    "parallax": 0.45
+   },
+   {
+    "source_id": "5985290025105437184",
+    "sep": 46.5,
+    "dRp": 5.72,
+    "parallax": 0.38
+   },
+   {
+    "source_id": "5985290025105432704",
+    "sep": 47.6,
+    "dRp": 6.28,
+    "parallax": 0.03
+   },
+   {
+    "source_id": "5985289849011900800",
+    "sep": 47.8,
+    "dRp": 6.84,
+    "parallax": -0.33
+   },
+   {
+    "source_id": "5985289853306841088",
+    "sep": 47.9,
+    "dRp": 6.97,
+    "parallax": -0.17
+   },
+   {
+    "source_id": "5985290295689939968",
+    "sep": 48.1,
+    "dRp": 5.99,
+    "parallax": 0.51
+   },
+   {
+    "source_id": "5985290025105431680",
+    "sep": 48.8,
+    "dRp": 6.27,
+    "parallax": 0.4
+   },
+   {
+    "source_id": "5985289849011723008",
+    "sep": 49.2,
+    "dRp": 4.64,
+    "parallax": 0.07
+   },
+   {
+    "source_id": "5985290299983552512",
+    "sep": 49.3,
+    "dRp": 6.72,
+    "parallax": 0.36
+   },
+   {
+    "source_id": "5985289922026379008",
+    "sep": 49.6,
+    "dRp": 6.63,
+    "parallax": -0.13
+   },
+   {
+    "source_id": "5985290299983541120",
+    "sep": 50.9,
+    "dRp": 6.18,
+    "parallax": 0.16
+   },
+   {
+    "source_id": "5985290299984122496",
+    "sep": 51.4,
+    "dRp": 6.38,
+    "parallax": 0.23
+   },
+   {
+    "source_id": "5985290265686749824",
+    "sep": 51.8,
+    "dRp": 3.89,
+    "parallax": 0.35
+   },
+   {
+    "source_id": "5985290265623775872",
+    "sep": 52.5,
+    "dRp": 6.2,
+    "parallax": 0.58
+   },
+   {
+    "source_id": "5985289917731384320",
+    "sep": 52.6,
+    "dRp": 6.36,
+    "parallax": 0.5
+   },
+   {
+    "source_id": "5985290265686749952",
+    "sep": 53.5,
+    "dRp": 4.6,
+    "parallax": 0.26
+   },
+   {
+    "source_id": "5985290265700405120",
+    "sep": 53.5,
+    "dRp": 6.72,
+    "parallax": -0.37
+   },
+   {
+    "source_id": "5985290300046635648",
+    "sep": 53.9,
+    "dRp": 5.52,
+    "parallax": 0.97
+   },
+   {
+    "source_id": "5985290299983564544",
+    "sep": 54.3,
+    "dRp": 6.61,
+    "parallax": 0.53
+   },
+   {
+    "source_id": "5985289853369837440",
+    "sep": 55.2,
+    "dRp": 4.78,
+    "parallax": 0.56
+   },
+   {
+    "source_id": "5985289853369850368",
+    "sep": 55.5,
+    "dRp": 5.8,
+    "parallax": 0.42
+   },
+   {
+    "source_id": "5985289647148309888",
+    "sep": 57.1,
+    "dRp": 6.19,
+    "parallax": 0.71
+   },
+   {
+    "source_id": "5985289922089363840",
+    "sep": 57.4,
+    "dRp": 5.99,
+    "parallax": 0.08
+   },
+   {
+    "source_id": "5985290300046489216",
+    "sep": 57.4,
+    "dRp": 5.76,
+    "parallax": 0.57
+   },
+   {
+    "source_id": "5985289849013332352",
+    "sep": 57.7,
+    "dRp": 5.87,
+    "parallax": -0.09
+   },
+   {
+    "source_id": "5985290295688354432",
+    "sep": 57.7,
+    "dRp": -0.07,
+    "parallax": 0.15
+   },
+   {
+    "source_id": "5985290265686749568",
+    "sep": 57.7,
+    "dRp": 5.13,
+    "parallax": 0.65
+   },
+   {
+    "source_id": "5985289642854892672",
+    "sep": 58.4,
+    "dRp": 5.45,
+    "parallax": 0.17
+   },
+   {
+    "source_id": "5985290261328779392",
+    "sep": 58.5,
+    "dRp": 6.36,
+    "parallax": 0.31
+   },
+   {
+    "source_id": "5985290300046711296",
+    "sep": 58.7,
+    "dRp": 5.95,
+    "parallax": 0.67
+   },
+   {
+    "source_id": "5985290299984124160",
+    "sep": 59.9,
+    "dRp": 5.97,
+    "parallax": 0.18
+   },
+   {
+    "source_id": "5985290295688514304",
+    "sep": 60.0,
+    "dRp": 5.77,
+    "parallax": null
+   },
+   {
+    "source_id": "5985289917738886272",
+    "sep": 60.1,
+    "dRp": 4.65,
+    "parallax": 0.18
+   },
+   {
+    "source_id": "5985289922089349760",
+    "sep": 60.4,
+    "dRp": 2.57,
+    "parallax": 1.08
+   },
+   {
+    "source_id": "5985289917738886400",
+    "sep": 60.7,
+    "dRp": 6.53,
+    "parallax": -0.11
+   },
+   {
+    "source_id": "5985290265623814016",
+    "sep": 61.2,
+    "dRp": 5.85,
+    "parallax": 0.22
+   },
+   {
+    "source_id": "5985290295688514688",
+    "sep": 61.2,
+    "dRp": 6.65,
+    "parallax": 0.52
+   },
+   {
+    "source_id": "5985290299983573120",
+    "sep": 61.5,
+    "dRp": 6.21,
+    "parallax": 0.92
+   },
+   {
+    "source_id": "5985289642853284480",
+    "sep": 61.7,
+    "dRp": 2.65,
+    "parallax": 0.21
+   },
+   {
+    "source_id": "5985290261328780416",
+    "sep": 62.3,
+    "dRp": 6.49,
+    "parallax": 0.19
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 190138951, 2MASS J15404341-5101357, Gaia DR2 5985290231327158144, Gaia DR3 5985290231327158144",
+   "n_imaging": 2,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 219223742,
+  "gaia": {
+   "source_id": "4.780100658292047e+18",
+   "ruwe": 1.2592598,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 0.0,
+   "phot_rp_mean_mag": 10.605541,
+   "phot_g_mean_mag": 11.902864,
+   "bp_rp": 3.2036524,
+   "parallax": 140.69606047638192,
+   "pmra": -825.1793703584685,
+   "pmdec": -2415.577565183988
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "4780100653995447552",
+    "sep": 5.8,
+    "dRp": 4.96,
+    "parallax": 0.52
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 219223742, 2MASS J04102815-5336078, Gaia DR2 4780100658292046592, Gaia DR3 4780100658292046592",
+   "n_imaging": 0,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 233068870,
+  "gaia": {
+   "source_id": "2.1611211355339535e+18",
+   "ruwe": 1.4476835,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 0.0,
+   "phot_rp_mean_mag": 10.448387,
+   "phot_g_mean_mag": 11.758081,
+   "bp_rp": 3.2589169,
+   "parallax": 128.30565976722806,
+   "pmra": 196.39438808300974,
+   "pmdec": -383.7888416782764
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "2161121307332559360",
+    "sep": 46.1,
+    "dRp": 5.42,
+    "parallax": 3.01
+   },
+   {
+    "source_id": "2161121513490992512",
+    "sep": 53.0,
+    "dRp": 3.34,
+    "parallax": 1.29
+   },
+   {
+    "source_id": "2161121101174130560",
+    "sep": 57.6,
+    "dRp": 6.13,
+    "parallax": 0.41
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 233068870, 2MASS J18021660+6415445, APASS 58887664, Gaia DR2 2161121135533953536, Gaia DR3 2161121135533953536, SDSS DR9 1237671772295135480",
+   "n_imaging": 0,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 452882423,
+  "gaia": {
+   "source_id": "4.230271044075766e+17",
+   "ruwe": 1.1403797,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 0.0,
+   "phot_rp_mean_mag": 12.079866,
+   "phot_g_mean_mag": 13.467986,
+   "bp_rp": 3.8216057,
+   "parallax": 107.38727063119035,
+   "pmra": -905.7217674154335,
+   "pmdec": -1166.8263106109798
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "423027100104524416",
+    "sep": 2.6,
+    "dRp": 4.83,
+    "parallax": 0.5
+   },
+   {
+    "source_id": "423028577573277824",
+    "sep": 14.8,
+    "dRp": 6.37,
+    "parallax": 0.52
+   },
+   {
+    "source_id": "423027104399103232",
+    "sep": 24.2,
+    "dRp": 7.0,
+    "parallax": 0.27
+   },
+   {
+    "source_id": "423028581876323328",
+    "sep": 25.5,
+    "dRp": 0.42,
+    "parallax": 0.4
+   },
+   {
+    "source_id": "423027104407578240",
+    "sep": 26.6,
+    "dRp": 4.96,
+    "parallax": 0.52
+   },
+   {
+    "source_id": "423027168824001920",
+    "sep": 26.9,
+    "dRp": 4.12,
+    "parallax": 0.44
+   },
+   {
+    "source_id": "423027100104515584",
+    "sep": 28.7,
+    "dRp": 5.25,
+    "parallax": 2.58
+   },
+   {
+    "source_id": "423027104399118336",
+    "sep": 34.4,
+    "dRp": 6.54,
+    "parallax": 2.08
+   },
+   {
+    "source_id": "423027173127053184",
+    "sep": 34.9,
+    "dRp": 1.72,
+    "parallax": 1.64
+   },
+   {
+    "source_id": "423027104407580032",
+    "sep": 35.5,
+    "dRp": 6.41,
+    "parallax": 0.16
+   },
+   {
+    "source_id": "423027104407579776",
+    "sep": 36.1,
+    "dRp": 4.16,
+    "parallax": 0.41
+   },
+   {
+    "source_id": "423027134464256384",
+    "sep": 37.0,
+    "dRp": 6.39,
+    "parallax": -0.19
+   },
+   {
+    "source_id": "423028646292761088",
+    "sep": 37.3,
+    "dRp": 5.35,
+    "parallax": 0.28
+   },
+   {
+    "source_id": "423028650587292928",
+    "sep": 38.7,
+    "dRp": 6.62,
+    "parallax": 0.05
+   },
+   {
+    "source_id": "423027104408301696",
+    "sep": 42.6,
+    "dRp": 6.38,
+    "parallax": 0.23
+   },
+   {
+    "source_id": "423028611933026048",
+    "sep": 45.1,
+    "dRp": 6.24,
+    "parallax": 0.62
+   },
+   {
+    "source_id": "423028646292764032",
+    "sep": 47.5,
+    "dRp": 5.68,
+    "parallax": 0.27
+   },
+   {
+    "source_id": "423027070047842432",
+    "sep": 47.6,
+    "dRp": 6.01,
+    "parallax": 0.83
+   },
+   {
+    "source_id": "423027100104515072",
+    "sep": 48.3,
+    "dRp": 4.5,
+    "parallax": 0.25
+   },
+   {
+    "source_id": "423027065747227520",
+    "sep": 49.4,
+    "dRp": 6.51,
+    "parallax": 0.61
+   },
+   {
+    "source_id": "423028646292762240",
+    "sep": 49.5,
+    "dRp": 5.92,
+    "parallax": 0.45
+   },
+   {
+    "source_id": "423027173127050112",
+    "sep": 49.9,
+    "dRp": 1.2,
+    "parallax": 0.76
+   },
+   {
+    "source_id": "423028616236061440",
+    "sep": 50.6,
+    "dRp": 3.66,
+    "parallax": 0.25
+   },
+   {
+    "source_id": "423028371414847104",
+    "sep": 50.8,
+    "dRp": 6.03,
+    "parallax": 0.53
+   },
+   {
+    "source_id": "423027134464261120",
+    "sep": 51.0,
+    "dRp": 6.38,
+    "parallax": 0.64
+   },
+   {
+    "source_id": "423027070047842944",
+    "sep": 51.7,
+    "dRp": 4.72,
+    "parallax": 0.49
+   },
+   {
+    "source_id": "423028611933029120",
+    "sep": 54.1,
+    "dRp": 5.64,
+    "parallax": 0.72
+   },
+   {
+    "source_id": "423028616236786048",
+    "sep": 56.7,
+    "dRp": 6.24,
+    "parallax": 1.51
+   },
+   {
+    "source_id": "423028611933025280",
+    "sep": 58.9,
+    "dRp": 6.24,
+    "parallax": 0.66
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 452882423, 2MASS J00113182+5908400, Gaia DR2 423027104407576576, Gaia DR3 423027104407576576",
+   "n_imaging": 0,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 370955883,
+  "gaia": {
+   "source_id": "5.243594081269536e+18",
+   "ruwe": 1.0661858,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 0.0,
+   "phot_rp_mean_mag": 9.839672,
+   "phot_g_mean_mag": 11.133258,
+   "bp_rp": 3.1541195,
+   "parallax": 153.75934537322692,
+   "pmra": -75.8282413684787,
+   "pmdec": 1128.8488141856592
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "5243594149989012992",
+    "sep": 11.4,
+    "dRp": 5.41,
+    "parallax": 5.43
+   },
+   {
+    "source_id": "5243594149989273088",
+    "sep": 34.4,
+    "dRp": 1.27,
+    "parallax": 1.38
+   },
+   {
+    "source_id": "5243594253068229760",
+    "sep": 37.1,
+    "dRp": 0.95,
+    "parallax": 1.65
+   },
+   {
+    "source_id": "5243594184348753280",
+    "sep": 46.4,
+    "dRp": 5.75,
+    "parallax": 0.39
+   },
+   {
+    "source_id": "5243594253068231168",
+    "sep": 47.7,
+    "dRp": 6.06,
+    "parallax": 0.36
+   },
+   {
+    "source_id": "5243594115629532672",
+    "sep": 56.3,
+    "dRp": 6.1,
+    "parallax": 0.19
+   },
+   {
+    "source_id": "5243594218708496768",
+    "sep": 58.1,
+    "dRp": 4.08,
+    "parallax": 0.57
+   },
+   {
+    "source_id": "5243594115629266688",
+    "sep": 58.5,
+    "dRp": 5.18,
+    "parallax": 0.13
+   },
+   {
+    "source_id": "5243594042611416704",
+    "sep": 62.3,
+    "dRp": 6.28,
+    "parallax": 0.2
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 370955883, 2MASS J09424635-6853060, Gaia DR2 5243594081269535872, Gaia DR3 5243594081269535872",
+   "n_imaging": 0,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 42071226,
+  "gaia": {
+   "source_id": "4.960651016012601e+18",
+   "ruwe": 1.6810843,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 0.0,
+   "phot_rp_mean_mag": 11.223761,
+   "phot_g_mean_mag": 12.568368,
+   "bp_rp": 3.4673643,
+   "parallax": 114.60403630806456,
+   "pmra": 143.6343223245434,
+   "pmdec": -228.78428390288963
+  },
+  "neighbours_63as_dRp7": [],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 42071226, 2MASS J01392170-3936088, APASS 17478277, Gaia DR2 4960651016012601856, Gaia DR3 4960651016012601856, UCAC4 252-001598",
+   "n_imaging": 4,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 62020444,
+  "gaia": {
+   "source_id": "6.663600360560306e+18",
+   "ruwe": 1.2843816,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 2.0,
+   "phot_rp_mean_mag": 9.472213,
+   "phot_g_mean_mag": 10.752913,
+   "bp_rp": 3.0468893,
+   "parallax": 169.23508466417934,
+   "pmra": 658.775373074398,
+   "pmdec": -2896.149542992778
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "6663600360559308288",
+    "sep": 17.3,
+    "dRp": 5.19,
+    "parallax": 0.65
+   },
+   {
+    "source_id": "6663600532358004224",
+    "sep": 40.1,
+    "dRp": 6.34,
+    "parallax": 0.27
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 62020444, 2MASS J19204795-4533283, Gaia DR2 6663600360559308672, Gaia DR3 6663600360560306560",
+   "n_imaging": 2,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 420130591,
+  "gaia": {
+   "source_id": "2.2893042970453796e+18",
+   "ruwe": 1.1356933,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 0.0,
+   "phot_rp_mean_mag": 12.0109625,
+   "phot_g_mean_mag": 13.380432,
+   "bp_rp": 3.662386,
+   "parallax": 94.06735403613871,
+   "pmra": 369.4224297082932,
+   "pmdec": 592.282436385251
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "2289304193966163840",
+    "sep": 20.5,
+    "dRp": 4.58,
+    "parallax": 0.29
+   },
+   {
+    "source_id": "2289304193966165120",
+    "sep": 41.5,
+    "dRp": 3.12,
+    "parallax": 1.4
+   },
+   {
+    "source_id": "2289301337810868864",
+    "sep": 43.1,
+    "dRp": 3.41,
+    "parallax": 0.93
+   },
+   {
+    "source_id": "2289304258388629120",
+    "sep": 43.3,
+    "dRp": 6.53,
+    "parallax": -0.13
+   },
+   {
+    "source_id": "2289304365764855552",
+    "sep": 55.2,
+    "dRp": 3.79,
+    "parallax": 0.5
+   },
+   {
+    "source_id": "2289304365762702848",
+    "sep": 57.3,
+    "dRp": 2.93,
+    "parallax": 3.17
+   },
+   {
+    "source_id": "2289301234731648768",
+    "sep": 61.3,
+    "dRp": 6.9,
+    "parallax": 0.59
+   },
+   {
+    "source_id": "2289304155309408512",
+    "sep": 61.4,
+    "dRp": 6.03,
+    "parallax": 0.78
+   },
+   {
+    "source_id": "2289304224028887296",
+    "sep": 62.0,
+    "dRp": 5.94,
+    "parallax": 0.93
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 2,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "G 261-6 b",
+   "names": "TIC 420130591, 2MASS J19241634+7533121, APASS 60614357, G 261-6, Gaia DR2 2289304297045379456, Gaia DR3 2289304297045379456, Gaia DR4 2289304297045379456, GJ 1238",
+   "n_imaging": 0,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 203225829,
+  "gaia": {
+   "source_id": "6.851039128570726e+17",
+   "ruwe": 1.2278774,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 3.0,
+   "phot_rp_mean_mag": 11.9515915,
+   "phot_g_mean_mag": 13.413064,
+   "bp_rp": 4.3995686,
+   "parallax": 157.26857654561297,
+   "pmra": -514.9422462994559,
+   "pmdec": -592.2533979775626
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "685103702402901632",
+    "sep": 13.4,
+    "dRp": 6.92,
+    "parallax": 0.86
+   },
+   {
+    "source_id": "685103908561332352",
+    "sep": 37.2,
+    "dRp": 6.92,
+    "parallax": 1.43
+   },
+   {
+    "source_id": "685103947216809088",
+    "sep": 55.8,
+    "dRp": 3.0,
+    "parallax": 1.13
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 203225829, 2MASS J09002359+2150054, EPIC 212090343, EPIC 212090371, Gaia DR2 685103912857072640, Gaia DR3 685103912857072640, UCAC4 560-047415",
+   "n_imaging": 0,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 358615829,
+  "gaia": {
+   "source_id": "1.1291497239131235e+18",
+   "ruwe": 1.284949,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 2.0,
+   "phot_rp_mean_mag": 8.347287,
+   "phot_g_mean_mag": 9.551337,
+   "bp_rp": 2.701994,
+   "parallax": 190.32514271529305,
+   "pmra": 748.4182886031707,
+   "pmdec": 480.80430000482306
+  },
+  "neighbours_63as_dRp7": [],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 358615829, 2MASS J11474143+7841283, APASS 60697751, Gaia DR2 1129149723913123456, Gaia DR3 1129149723913123456, GJ 445, HIP 57544, LHS 2459, TYC 4553-00192-1, UCAC4 844-010540",
+   "n_imaging": 0,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 454682563,
+  "gaia": {
+   "source_id": "5.224460173763883e+18",
+   "ruwe": 1.2848089,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 0.0,
+   "phot_rp_mean_mag": 11.456882,
+   "phot_g_mean_mag": 12.816201,
+   "bp_rp": 3.588379,
+   "parallax": 119.34188913224592,
+   "pmra": -2063.828790370113,
+   "pmdec": 616.5933984794495
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "5224460105044406272",
+    "sep": 10.5,
+    "dRp": 5.41,
+    "parallax": 0.43
+   },
+   {
+    "source_id": "5224460169463024640",
+    "sep": 13.1,
+    "dRp": 6.92,
+    "parallax": 0.18
+   },
+   {
+    "source_id": "5224460100743546752",
+    "sep": 16.1,
+    "dRp": 6.28,
+    "parallax": 0.36
+   },
+   {
+    "source_id": "5224460100743548544",
+    "sep": 26.9,
+    "dRp": 6.21,
+    "parallax": 0.51
+   },
+   {
+    "source_id": "5224460203822894464",
+    "sep": 31.7,
+    "dRp": 6.54,
+    "parallax": 2.06
+   },
+   {
+    "source_id": "5224460169463030016",
+    "sep": 33.8,
+    "dRp": 6.1,
+    "parallax": 0.3
+   },
+   {
+    "source_id": "5224460208123624448",
+    "sep": 35.2,
+    "dRp": 4.03,
+    "parallax": 0.66
+   },
+   {
+    "source_id": "5224460276843099392",
+    "sep": 37.6,
+    "dRp": 5.78,
+    "parallax": 0.46
+   },
+   {
+    "source_id": "5224460135103273728",
+    "sep": 37.6,
+    "dRp": 6.88,
+    "parallax": 0.24
+   },
+   {
+    "source_id": "5224460208120907776",
+    "sep": 39.9,
+    "dRp": 6.85,
+    "parallax": -0.12
+   },
+   {
+    "source_id": "5224460208123624704",
+    "sep": 40.6,
+    "dRp": 5.42,
+    "parallax": 0.18
+   },
+   {
+    "source_id": "5224460070684668160",
+    "sep": 41.7,
+    "dRp": 4.74,
+    "parallax": 0.85
+   },
+   {
+    "source_id": "5224460208123625472",
+    "sep": 52.7,
+    "dRp": 2.55,
+    "parallax": 0.82
+   },
+   {
+    "source_id": "5224459757146144896",
+    "sep": 58.4,
+    "dRp": 6.84,
+    "parallax": 0.14
+   },
+   {
+    "source_id": "5224460066383792000",
+    "sep": 59.0,
+    "dRp": 6.82,
+    "parallax": 0.33
+   },
+   {
+    "source_id": "5224460208123625088",
+    "sep": 59.5,
+    "dRp": 5.11,
+    "parallax": 1.26
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 454682563, 2MASS J11381671-7721484, Gaia DR2 5224460173763882496, Gaia DR3 5224460173763882496",
+   "n_imaging": 0,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 247463344,
+  "gaia": {
+   "source_id": "3.340477717172814e+18",
+   "ruwe": 1.114727,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 2.0,
+   "phot_rp_mean_mag": 8.873728,
+   "phot_g_mean_mag": 10.11378,
+   "bp_rp": 2.8699055,
+   "parallax": 172.67623105398982,
+   "pmra": 1997.3418701227267,
+   "pmdec": -1569.3549468971642
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "3340477682813079936",
+    "sep": 40.3,
+    "dRp": 5.08,
+    "parallax": 0.69
+   },
+   {
+    "source_id": "3340477815953945984",
+    "sep": 42.1,
+    "dRp": 6.66,
+    "parallax": 0.7
+   },
+   {
+    "source_id": "3340477747234461568",
+    "sep": 49.3,
+    "dRp": 5.94,
+    "parallax": 0.13
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 247463344, 2MASS J05420897+1229252, Gaia DR2 3340477717172813568, Gaia DR3 3340477717172813568, Gaia DR4 3340477717172813568, GJ 213, HIP 26857, LHS 31, TYC 0722-00455-1, V1352 Ori",
+   "n_imaging": 0,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 407688400,
+  "gaia": {
+   "source_id": "1.9528024699185544e+18",
+   "ruwe": 1.1928823,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 8.0,
+   "phot_rp_mean_mag": 9.60365,
+   "phot_g_mean_mag": 10.830858,
+   "bp_rp": 2.814188,
+   "parallax": 141.89460573855888,
+   "pmra": 161.4536764489594,
+   "pmdec": -119.73940230903497
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "1952802164982018176",
+    "sep": 21.9,
+    "dRp": 5.22,
+    "parallax": 0.53
+   },
+   {
+    "source_id": "1952802474219664512",
+    "sep": 24.6,
+    "dRp": 4.34,
+    "parallax": 0.24
+   },
+   {
+    "source_id": "1952801718305423872",
+    "sep": 49.8,
+    "dRp": 4.04,
+    "parallax": 0.98
+   },
+   {
+    "source_id": "1952802508579593216",
+    "sep": 51.6,
+    "dRp": 3.44,
+    "parallax": 0.72
+   },
+   {
+    "source_id": "1952802164982017920",
+    "sep": 52.9,
+    "dRp": 6.82,
+    "parallax": 0.41
+   },
+   {
+    "source_id": "1952801718305424128",
+    "sep": 57.2,
+    "dRp": 6.87,
+    "parallax": 0.25
+   },
+   {
+    "source_id": "1952802096262545664",
+    "sep": 59.0,
+    "dRp": 4.55,
+    "parallax": 0.66
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop_error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+ },
+ {
+  "tic": 454012528,
+  "gaia": {
+   "source_id": "3.464485826872541e+18",
+   "ruwe": 1.3931135,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 3.0,
+   "phot_rp_mean_mag": 10.30729,
+   "phot_g_mean_mag": 11.583742,
+   "bp_rp": 3.0470934,
+   "parallax": 115.08346553021467,
+   "pmra": 485.0929349419803,
+   "pmdec": 311.80377961663413
+  },
+  "neighbours_63as_dRp7": [],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 454012528, 2MASS J11412152-3624346, APASS 18376325, Gaia DR2 3464485826872541440, Gaia DR3 3464485826872541440, UCAC4 268-062365",
+   "n_imaging": 0,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 238950307,
+  "gaia": {
+   "source_id": "5.550620058937467e+18",
+   "ruwe": 1.2027154,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 0.0,
+   "phot_rp_mean_mag": 10.815858,
+   "phot_g_mean_mag": 12.016486,
+   "bp_rp": 2.7316122,
+   "parallax": 85.90974675331594,
+   "pmra": -26.326115913907433,
+   "pmdec": 255.0728296868922
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "5550620024577804160",
+    "sep": 61.4,
+    "dRp": 6.15,
+    "parallax": 0.2
+   },
+   {
+    "source_id": "5550620162016681728",
+    "sep": 62.4,
+    "dRp": 4.27,
+    "parallax": 0.56
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 238950307, 2MASS J06210665-4905379, APASS 22295197, Gaia DR2 5550620058937466880, Gaia DR3 5550620058937466880, UCAC4 205-008421, WISE J062106.63-490535.2",
+   "n_imaging": 0,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 123480394,
+  "gaia": {
+   "source_id": "5.535361753834862e+18",
+   "ruwe": 1.0951318,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 0.0,
+   "phot_rp_mean_mag": 10.699945,
+   "phot_g_mean_mag": 12.030774,
+   "bp_rp": 3.3734112,
+   "parallax": 125.30284548899108,
+   "pmra": -483.4584532806379,
+   "pmdec": 504.7743174008572
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "5535361758126517760",
+    "sep": 29.9,
+    "dRp": 4.89,
+    "parallax": 0.87
+   },
+   {
+    "source_id": "5535361758126745216",
+    "sep": 35.9,
+    "dRp": 6.69,
+    "parallax": 0.29
+   },
+   {
+    "source_id": "5535361723766784768",
+    "sep": 45.5,
+    "dRp": 5.17,
+    "parallax": 0.78
+   },
+   {
+    "source_id": "5535361689407047296",
+    "sep": 47.9,
+    "dRp": 5.84,
+    "parallax": 1.28
+   },
+   {
+    "source_id": "5535361723766786304",
+    "sep": 54.7,
+    "dRp": 2.27,
+    "parallax": 3.6
+   },
+   {
+    "source_id": "5535361964284943104",
+    "sep": 60.1,
+    "dRp": 5.49,
+    "parallax": 0.37
+   },
+   {
+    "source_id": "5535361856904821248",
+    "sep": 61.7,
+    "dRp": 6.18,
+    "parallax": 0.84
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 123480394, 2MASS J07401183-4257406, APASS 20042804, Gaia DR2 5535361753834861312, Gaia DR3 5535361753834861312, UCAC4 236-016971",
+   "n_imaging": 0,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 259901346,
+  "gaia": {
+   "source_id": "4.646616923022587e+18",
+   "ruwe": 1.2798932,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 0.0,
+   "phot_rp_mean_mag": 11.806124,
+   "phot_g_mean_mag": 13.122404,
+   "bp_rp": 3.3328705,
+   "parallax": 78.39434439409031,
+   "pmra": 214.54650904454792,
+   "pmdec": -88.69538465371008
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "4646619873664721536",
+    "sep": 22.6,
+    "dRp": 5.83,
+    "parallax": 1.29
+   },
+   {
+    "source_id": "4646616918727212928",
+    "sep": 27.5,
+    "dRp": 6.39,
+    "parallax": 0.51
+   },
+   {
+    "source_id": "4646619877960085504",
+    "sep": 33.9,
+    "dRp": 3.84,
+    "parallax": 0.49
+   },
+   {
+    "source_id": "4646619873664720512",
+    "sep": 39.7,
+    "dRp": 4.7,
+    "parallax": 0.91
+   },
+   {
+    "source_id": "4646619877960085248",
+    "sep": 48.9,
+    "dRp": 5.05,
+    "parallax": 1.0
+   },
+   {
+    "source_id": "4646617296684347648",
+    "sep": 51.8,
+    "dRp": 6.14,
+    "parallax": 0.57
+   },
+   {
+    "source_id": "4646617227964856576",
+    "sep": 54.9,
+    "dRp": 5.87,
+    "parallax": 2.05
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 259901346, 2MASS J02460224-7024062, APASS 33535944, Gaia DR2 4646616923022587136, Gaia DR3 4646616923022587136, UCAC4 098-002679, WISE J024602.72-702407.1",
+   "n_imaging": 2,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 428681517,
+  "gaia": {
+   "source_id": "5.473815946237564e+17",
+   "ruwe": 1.2238071,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 0.0,
+   "phot_rp_mean_mag": 11.711619,
+   "phot_g_mean_mag": 13.015211,
+   "bp_rp": 3.2454767,
+   "parallax": 82.66062029486508,
+   "pmra": 1825.6488599240827,
+   "pmdec": -1074.9271019484925
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "547381594622210688",
+    "sep": 2.0,
+    "dRp": 5.55,
+    "parallax": -0.27
+   },
+   {
+    "source_id": "547381590326671360",
+    "sep": 4.1,
+    "dRp": 4.68,
+    "parallax": 0.43
+   },
+   {
+    "source_id": "547381594623754752",
+    "sep": 34.8,
+    "dRp": 5.26,
+    "parallax": 0.37
+   },
+   {
+    "source_id": "547369809233497984",
+    "sep": 45.0,
+    "dRp": 3.4,
+    "parallax": 2.64
+   },
+   {
+    "source_id": "547381628983495296",
+    "sep": 62.9,
+    "dRp": 4.72,
+    "parallax": 0.43
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 428681517, 2MASS J03105861+7346189, Gaia DR2 547381594623756416, Gaia DR3 547381594623756416",
+   "n_imaging": 0,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 58998044,
+  "gaia": {
+   "source_id": "3.3650637248831805e+18",
+   "ruwe": 1.610747,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 0.0,
+   "phot_rp_mean_mag": 11.390862,
+   "phot_g_mean_mag": 12.776403,
+   "bp_rp": 3.7366943,
+   "parallax": 128.98659827505904,
+   "pmra": 909.1205182604839,
+   "pmdec": -894.5493258832637
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "3365063720585429888",
+    "sep": 13.6,
+    "dRp": 6.27,
+    "parallax": 0.56
+   },
+   {
+    "source_id": "3365063720585430016",
+    "sep": 21.8,
+    "dRp": 5.9,
+    "parallax": 0.89
+   },
+   {
+    "source_id": "3365063720585436544",
+    "sep": 26.7,
+    "dRp": 6.33,
+    "parallax": 0.35
+   },
+   {
+    "source_id": "3365063793602425600",
+    "sep": 27.8,
+    "dRp": -1.0,
+    "parallax": 0.87
+   },
+   {
+    "source_id": "3365063720585531008",
+    "sep": 28.4,
+    "dRp": 6.96,
+    "parallax": 0.76
+   },
+   {
+    "source_id": "3365063823664667648",
+    "sep": 30.6,
+    "dRp": 5.28,
+    "parallax": 0.26
+   },
+   {
+    "source_id": "3365062964671171712",
+    "sep": 37.9,
+    "dRp": 5.45,
+    "parallax": 2.09
+   },
+   {
+    "source_id": "3365063621803735808",
+    "sep": 39.9,
+    "dRp": 3.65,
+    "parallax": 0.62
+   },
+   {
+    "source_id": "3365063759242680192",
+    "sep": 40.3,
+    "dRp": 5.0,
+    "parallax": 1.17
+   },
+   {
+    "source_id": "3365062964671171840",
+    "sep": 43.9,
+    "dRp": 6.48,
+    "parallax": 0.16
+   },
+   {
+    "source_id": "3365063793602424320",
+    "sep": 45.0,
+    "dRp": 3.75,
+    "parallax": 1.18
+   },
+   {
+    "source_id": "3365063827962157184",
+    "sep": 48.8,
+    "dRp": 5.79,
+    "parallax": 0.16
+   },
+   {
+    "source_id": "3365063686225699328",
+    "sep": 49.3,
+    "dRp": 6.21,
+    "parallax": 0.48
+   },
+   {
+    "source_id": "3365063789304938240",
+    "sep": 49.3,
+    "dRp": 6.92,
+    "parallax": 0.22
+   },
+   {
+    "source_id": "3365063789304925824",
+    "sep": 51.7,
+    "dRp": 6.64,
+    "parallax": 0.6
+   },
+   {
+    "source_id": "3365063759242679168",
+    "sep": 52.2,
+    "dRp": 1.72,
+    "parallax": 1.1
+   },
+   {
+    "source_id": "3365063617506197888",
+    "sep": 53.5,
+    "dRp": 4.42,
+    "parallax": 0.22
+   },
+   {
+    "source_id": "3365063759242677632",
+    "sep": 60.9,
+    "dRp": 4.85,
+    "parallax": 2.71
+   },
+   {
+    "source_id": "3365063686225679360",
+    "sep": 62.8,
+    "dRp": 4.27,
+    "parallax": 1.22
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 58998044, 2MASS J06592868+1920577, Gaia DR2 3365063724883180288, Gaia DR3 3365063724883180288",
+   "n_imaging": 0,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 288314668,
+  "gaia": {
+   "source_id": "1.7109481928526976e+18",
+   "ruwe": 1.2326161,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 0.0,
+   "phot_rp_mean_mag": 11.386676,
+   "phot_g_mean_mag": 12.652918,
+   "bp_rp": 3.0497704,
+   "parallax": 77.73520905912606,
+   "pmra": -291.4898184469619,
+   "pmdec": 483.92210859753476
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "1710947952334509568",
+    "sep": 56.8,
+    "dRp": 2.64,
+    "parallax": 1.24
+   },
+   {
+    "source_id": "1710948154197573632",
+    "sep": 57.0,
+    "dRp": 6.76,
+    "parallax": 0.51
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 288314668, 2MASS J17311725+8205198, APASS 60992947, Gaia DR2 1710948192852697600, Gaia DR3 1710948192852697600",
+   "n_imaging": 2,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 200385493,
+  "gaia_error": "IndexError('single positional indexer is out-of-bounds')",
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 2,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "Kapteyn c",
+   "names": "TIC 200385493, 2MASS J05114046-4501051, CD-45 1841, CPD-44 612, Gaia DR2 4810594479417465600, Gaia DR3 4810594479418041856, Gaia DR4 4810594479418041856, GJ 191, HD 33793, HIP 24186, IRAS 05100-4502, Kapteyn, Kapteyn's star, LHS 29, SAO 217223, TYC 8078-01749-1, VZ Pic, WISE J051146.81-450204.5",
+   "n_imaging": 0,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 201878287,
+  "gaia": {
+   "source_id": "4.725889546721487e+18",
+   "ruwe": 1.4528087,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 0.0,
+   "phot_rp_mean_mag": 11.273849,
+   "phot_g_mean_mag": 12.611962,
+   "bp_rp": 3.416603,
+   "parallax": 99.52312935819627,
+   "pmra": 575.2068516227096,
+   "pmdec": 457.64079004517026
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "4725889581081225728",
+    "sep": 44.6,
+    "dRp": 6.47,
+    "parallax": 1.08
+   },
+   {
+    "source_id": "4725889576785668352",
+    "sep": 48.9,
+    "dRp": 6.68,
+    "parallax": null
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 201878287, 2MASS J02363244-5928057, APASS 27177722, Gaia DR2 4725889546721486976, Gaia DR3 4725889546721486976, UCAC4 153-002437",
+   "n_imaging": 0,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 144370079,
+  "gaia": {
+   "source_id": "6.15348365883632e+18",
+   "ruwe": 1.3560535,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 5.0,
+   "phot_rp_mean_mag": 9.951601,
+   "phot_g_mean_mag": 11.226226,
+   "bp_rp": 3.0590277,
+   "parallax": 150.07810926426842,
+   "pmra": -665.1636498289203,
+   "pmdec": -1312.6384604492498
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "6153483658836318208",
+    "sep": 45.3,
+    "dRp": 5.51,
+    "parallax": 0.72
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 144370079, 2MASS J12384914-3822527, Gaia DR2 6153483658836320384, Gaia DR3 6153483658836320384, UCAC4 259-059593",
+   "n_imaging": 0,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 73232846,
+  "gaia": {
+   "source_id": "6.133474952391838e+18",
+   "ruwe": 1.0842718,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 0.0,
+   "phot_rp_mean_mag": 9.7969675,
+   "phot_g_mean_mag": 10.983478,
+   "bp_rp": 2.663249,
+   "parallax": 124.18513331297466,
+   "pmra": -782.089989185698,
+   "pmdec": 689.5613585623493
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "6133474952393997696",
+    "sep": 18.8,
+    "dRp": 5.17,
+    "parallax": 1.42
+   },
+   {
+    "source_id": "6133474952393997952",
+    "sep": 21.4,
+    "dRp": 6.99,
+    "parallax": 0.41
+   },
+   {
+    "source_id": "6133474952393998464",
+    "sep": 32.1,
+    "dRp": 6.14,
+    "parallax": 0.3
+   },
+   {
+    "source_id": "6133475708308240896",
+    "sep": 35.4,
+    "dRp": 6.8,
+    "parallax": 1.59
+   },
+   {
+    "source_id": "6133475704010974336",
+    "sep": 40.6,
+    "dRp": 6.78,
+    "parallax": 0.63
+   },
+   {
+    "source_id": "6133568784541245568",
+    "sep": 40.6,
+    "dRp": 5.95,
+    "parallax": 0.23
+   },
+   {
+    "source_id": "6133568784541245440",
+    "sep": 41.4,
+    "dRp": 5.29,
+    "parallax": 0.07
+   },
+   {
+    "source_id": "6133568715821763840",
+    "sep": 50.7,
+    "dRp": 7.0,
+    "parallax": 0.39
+   },
+   {
+    "source_id": "6133568720119447168",
+    "sep": 55.8,
+    "dRp": 5.74,
+    "parallax": 0.27
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 73232846, 2MASS J12404633-4333595, Gaia DR2 6133474952391837824, Gaia DR3 6133474952391837824, Gaia DR4 6133474952391837824, GJ 480.1, GJ 9415, HIP 61874, LHS 340, UCAC4 233-061133",
+   "n_imaging": 0,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 75160399,
+  "gaia": {
+   "source_id": "5.918660719983561e+18",
+   "ruwe": 0.97503436,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 2.0,
+   "phot_rp_mean_mag": 8.416265,
+   "phot_g_mean_mag": 9.592273,
+   "bp_rp": 2.5847359,
+   "parallax": 169.8041953551915,
+   "pmra": -1116.9094993763981,
+   "pmdec": -1353.9274705312537
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "5918660719981445248",
+    "sep": 22.6,
+    "dRp": -0.18,
+    "parallax": 2.37
+   },
+   {
+    "source_id": "5918660754341184256",
+    "sep": 27.9,
+    "dRp": 6.4,
+    "parallax": 1.04
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 75160399, 2MASS J17463427-5719081, Gaia DR2 5918660719981686144, Gaia DR3 5918660719983560192, Gaia DR4 5918660719983560192, GJ 693, HIP 86990, LHS 454, TYC 8737-02175-1, UCAC4 164-190376",
+   "n_imaging": 1,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 352617553,
+  "gaia": {
+   "source_id": "2.1883185177203215e+18",
+   "ruwe": 1.4186227,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 2.0,
+   "phot_rp_mean_mag": 11.026613,
+   "phot_g_mean_mag": 12.352267,
+   "bp_rp": 3.3413076,
+   "parallax": 104.44145826068146,
+   "pmra": 261.0376475327252,
+   "pmdec": 542.905592839083
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "2188318513426744704",
+    "sep": 16.6,
+    "dRp": 6.34,
+    "parallax": 0.14
+   },
+   {
+    "source_id": "2188318513426742528",
+    "sep": 24.1,
+    "dRp": 6.19,
+    "parallax": 0.31
+   },
+   {
+    "source_id": "2188318620802813056",
+    "sep": 30.0,
+    "dRp": 1.09,
+    "parallax": 0.85
+   },
+   {
+    "source_id": "2188318513426751616",
+    "sep": 31.5,
+    "dRp": 6.89,
+    "parallax": 2.65
+   },
+   {
+    "source_id": "2188318513426751104",
+    "sep": 35.0,
+    "dRp": 5.78,
+    "parallax": 0.2
+   },
+   {
+    "source_id": "2188318483363859840",
+    "sep": 36.0,
+    "dRp": 5.31,
+    "parallax": 0.32
+   },
+   {
+    "source_id": "2188318620802812416",
+    "sep": 38.8,
+    "dRp": 6.09,
+    "parallax": 0.93
+   },
+   {
+    "source_id": "2188318616505971840",
+    "sep": 40.8,
+    "dRp": 5.67,
+    "parallax": 0.36
+   },
+   {
+    "source_id": "2188318444707678848",
+    "sep": 42.7,
+    "dRp": 6.53,
+    "parallax": 0.01
+   },
+   {
+    "source_id": "2188318444707257088",
+    "sep": 45.0,
+    "dRp": 7.0,
+    "parallax": 0.23
+   },
+   {
+    "source_id": "2188318449004121984",
+    "sep": 48.2,
+    "dRp": 1.87,
+    "parallax": 1.2
+   },
+   {
+    "source_id": "2188318689522288896",
+    "sep": 48.4,
+    "dRp": 4.33,
+    "parallax": 0.6
+   },
+   {
+    "source_id": "2188318449004121856",
+    "sep": 49.5,
+    "dRp": 3.76,
+    "parallax": 0.82
+   },
+   {
+    "source_id": "2188318444707257216",
+    "sep": 49.8,
+    "dRp": 6.85,
+    "parallax": 2.07
+   },
+   {
+    "source_id": "2188318685225440128",
+    "sep": 52.4,
+    "dRp": 5.93,
+    "parallax": 0.73
+   },
+   {
+    "source_id": "2188318547786476160",
+    "sep": 52.7,
+    "dRp": 6.78,
+    "parallax": 0.67
+   },
+   {
+    "source_id": "2188318826961241984",
+    "sep": 54.9,
+    "dRp": 6.16,
+    "parallax": 0.44
+   },
+   {
+    "source_id": "2188318689522288384",
+    "sep": 55.8,
+    "dRp": 0.69,
+    "parallax": 1.26
+   },
+   {
+    "source_id": "2188318723882026624",
+    "sep": 57.0,
+    "dRp": 3.15,
+    "parallax": 0.75
+   },
+   {
+    "source_id": "2188318689522288768",
+    "sep": 62.1,
+    "dRp": 6.62,
+    "parallax": 0.39
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 2,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "Wolf 1069 b",
+   "names": "TIC 352617553, 2MASS J20260528+5834224, APASS 57492017, Gaia DR2 2188318517720321664, Gaia DR3 2188318517720321664, Gaia DR4 2188318517720321664, GJ 1253, SDSS DR9 1237672025697681483, Wolf 1069",
+   "n_imaging": 0,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 347509900,
+  "gaia": {
+   "source_id": "2.571094283835173e+18",
+   "ruwe": 1.6939517,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 0.0,
+   "phot_rp_mean_mag": 12.034747,
+   "phot_g_mean_mag": 13.43526,
+   "bp_rp": 3.8737068,
+   "parallax": 108.25824276088214,
+   "pmra": -673.6390077894835,
+   "pmdec": -280.5850526143878
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "2571094283835400704",
+    "sep": 48.8,
+    "dRp": 5.62,
+    "parallax": null
+   },
+   {
+    "source_id": "2571094348259637760",
+    "sep": 49.8,
+    "dRp": 4.66,
+    "parallax": 1.29
+   },
+   {
+    "source_id": "2571094249475434240",
+    "sep": 50.4,
+    "dRp": 4.32,
+    "parallax": 1.41
+   },
+   {
+    "source_id": "2571091225818458240",
+    "sep": 51.3,
+    "dRp": 3.39,
+    "parallax": 0.51
+   },
+   {
+    "source_id": "2571091221523433728",
+    "sep": 54.6,
+    "dRp": 5.98,
+    "parallax": 0.6
+   },
+   {
+    "source_id": "2571091324602657280",
+    "sep": 61.5,
+    "dRp": 5.86,
+    "parallax": 1.64
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 347509900, 2MASS J02021620+1020136, APASS 40476895, Gaia DR2 2571094283835172736, Gaia DR3 2571094283835172736, UCAC4 502-002930",
+   "n_imaging": 0,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 430044614,
+  "gaia": {
+   "source_id": "3.3773650570604477e+18",
+   "ruwe": 1.1740257,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 0.0,
+   "phot_rp_mean_mag": 10.408452,
+   "phot_g_mean_mag": 11.662542,
+   "bp_rp": 2.960165,
+   "parallax": 117.7262697791185,
+   "pmra": 550.9178788096599,
+   "pmdec": -508.3329041343394
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "3377365060974957056",
+    "sep": 12.5,
+    "dRp": 6.19,
+    "parallax": 0.47
+   },
+   {
+    "source_id": "3377364305060711808",
+    "sep": 40.5,
+    "dRp": 5.72,
+    "parallax": 0.34
+   },
+   {
+    "source_id": "3377364197682966784",
+    "sep": 50.0,
+    "dRp": 5.72,
+    "parallax": 0.25
+   },
+   {
+    "source_id": "3377364300762183040",
+    "sep": 54.8,
+    "dRp": 6.64,
+    "parallax": 0.27
+   },
+   {
+    "source_id": "3377365091036187392",
+    "sep": 55.1,
+    "dRp": 6.18,
+    "parallax": 0.12
+   },
+   {
+    "source_id": "3377365091036197376",
+    "sep": 58.3,
+    "dRp": 5.96,
+    "parallax": 0.29
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 430044614, 2MASS J06244132+2325585, APASS 46214778, Gaia DR2 3377365057060447616, Gaia DR3 3377365057060447616, UCAC4 568-027502",
+   "n_imaging": 2,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 123366965,
+  "gaia": {
+   "source_id": "5.020179503252129e+18",
+   "ruwe": 1.2542118,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 0.0,
+   "phot_rp_mean_mag": 9.891173,
+   "phot_g_mean_mag": 11.050699,
+   "bp_rp": 2.547885,
+   "parallax": 106.60957230063393,
+   "pmra": -525.1906277432233,
+   "pmdec": 103.98124200102025
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "5020179533316248064",
+    "sep": 53.6,
+    "dRp": 5.75,
+    "parallax": 0.61
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 123366965, 2MASS J02054859-3010361, APASS 15016631, CD-30 731, Gaia DR2 5020179503252128768, Gaia DR3 5020179503252128768, Gaia DR4 5020179503252128768, GJ 3135, HIP 9786, LHS 1339, UCAC4 300-002113",
+   "n_imaging": 0,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 419692115,
+  "gaia": {
+   "source_id": "6.073573215330462e+18",
+   "ruwe": 1.0289896,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 5.0,
+   "phot_rp_mean_mag": 10.820666,
+   "phot_g_mean_mag": 12.107826,
+   "bp_rp": 3.092661,
+   "parallax": 97.80907593742921,
+   "pmra": 350.7684023750912,
+   "pmdec": -137.0006903813813
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "6073573215316774784",
+    "sep": 3.1,
+    "dRp": 6.12,
+    "parallax": -0.89
+   },
+   {
+    "source_id": "6073385542445557376",
+    "sep": 12.1,
+    "dRp": 6.91,
+    "parallax": 0.02
+   },
+   {
+    "source_id": "6073573215330464128",
+    "sep": 12.1,
+    "dRp": 4.3,
+    "parallax": 0.12
+   },
+   {
+    "source_id": "6073573211021636608",
+    "sep": 14.8,
+    "dRp": 6.87,
+    "parallax": 0.23
+   },
+   {
+    "source_id": "6073385538133163392",
+    "sep": 22.0,
+    "dRp": 6.82,
+    "parallax": 0.74
+   },
+   {
+    "source_id": "6073385542445557120",
+    "sep": 24.2,
+    "dRp": 3.36,
+    "parallax": 0.18
+   },
+   {
+    "source_id": "6073573215330467968",
+    "sep": 25.3,
+    "dRp": 3.8,
+    "parallax": 0.94
+   },
+   {
+    "source_id": "6073385542438121472",
+    "sep": 26.7,
+    "dRp": 6.51,
+    "parallax": -0.47
+   },
+   {
+    "source_id": "6073573180970724096",
+    "sep": 29.2,
+    "dRp": 4.02,
+    "parallax": 0.67
+   },
+   {
+    "source_id": "6073573211021646464",
+    "sep": 32.6,
+    "dRp": 6.6,
+    "parallax": 0.1
+   },
+   {
+    "source_id": "6073385542445557248",
+    "sep": 34.4,
+    "dRp": 4.24,
+    "parallax": 0.09
+   },
+   {
+    "source_id": "6073573215330468224",
+    "sep": 35.6,
+    "dRp": 6.64,
+    "parallax": 0.56
+   },
+   {
+    "source_id": "6073573176661894784",
+    "sep": 38.6,
+    "dRp": 6.96,
+    "parallax": 0.34
+   },
+   {
+    "source_id": "6073573249694290304",
+    "sep": 40.2,
+    "dRp": 5.47,
+    "parallax": 0.5
+   },
+   {
+    "source_id": "6073385542445556608",
+    "sep": 40.7,
+    "dRp": 5.4,
+    "parallax": 1.06
+   },
+   {
+    "source_id": "6073573180970805504",
+    "sep": 42.0,
+    "dRp": 6.5,
+    "parallax": 0.25
+   },
+   {
+    "source_id": "6073573176661889920",
+    "sep": 45.2,
+    "dRp": 6.94,
+    "parallax": 0.43
+   },
+   {
+    "source_id": "6073760853864818304",
+    "sep": 48.0,
+    "dRp": 3.63,
+    "parallax": 0.37
+   },
+   {
+    "source_id": "6073573279741127680",
+    "sep": 49.4,
+    "dRp": 6.96,
+    "parallax": 0.38
+   },
+   {
+    "source_id": "6073385503771544192",
+    "sep": 49.8,
+    "dRp": 6.41,
+    "parallax": 1.35
+   },
+   {
+    "source_id": "6073760785145339136",
+    "sep": 52.7,
+    "dRp": 4.43,
+    "parallax": 0.29
+   },
+   {
+    "source_id": "6073385542445556480",
+    "sep": 53.0,
+    "dRp": 2.84,
+    "parallax": 1.13
+   },
+   {
+    "source_id": "6073573245381378432",
+    "sep": 53.3,
+    "dRp": 6.86,
+    "parallax": 0.58
+   },
+   {
+    "source_id": "6073573180970721024",
+    "sep": 56.9,
+    "dRp": 5.29,
+    "parallax": 1.58
+   },
+   {
+    "source_id": "6073948522445187072",
+    "sep": 57.3,
+    "dRp": 6.48,
+    "parallax": 0.45
+   },
+   {
+    "source_id": "6073573279741135488",
+    "sep": 57.6,
+    "dRp": 6.78,
+    "parallax": 0.56
+   },
+   {
+    "source_id": "6073760785147168000",
+    "sep": 57.8,
+    "dRp": 6.55,
+    "parallax": 0.32
+   },
+   {
+    "source_id": "6073385508085817984",
+    "sep": 58.2,
+    "dRp": 5.99,
+    "parallax": 0.54
+   },
+   {
+    "source_id": "6073573245381384960",
+    "sep": 58.2,
+    "dRp": 6.4,
+    "parallax": 0.96
+   },
+   {
+    "source_id": "6073385469412850560",
+    "sep": 59.3,
+    "dRp": 6.91,
+    "parallax": 0.44
+   },
+   {
+    "source_id": "6073573211021657472",
+    "sep": 60.1,
+    "dRp": 6.32,
+    "parallax": 0.62
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 419692115, 2MASS J12455254-5506502, APASS 28450123, Gaia DR2 6073573215330461952, Gaia DR3 6073573215330461952, UCAC4 175-092532",
+   "n_imaging": 0,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 397098265,
+  "gaia": {
+   "source_id": "5.550324432073709e+17",
+   "ruwe": 1.1821742,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 1.0,
+   "phot_rp_mean_mag": 12.034927,
+   "phot_g_mean_mag": 13.37053,
+   "bp_rp": 3.4274607,
+   "parallax": 73.99006093699691,
+   "pmra": 277.3116764446193,
+   "pmdec": -404.30615822225724
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "555032374487895424",
+    "sep": 32.9,
+    "dRp": 4.06,
+    "parallax": 1.32
+   },
+   {
+    "source_id": "555032443208255616",
+    "sep": 43.9,
+    "dRp": 6.59,
+    "parallax": 1.32
+   },
+   {
+    "source_id": "555030961440889728",
+    "sep": 46.9,
+    "dRp": 5.95,
+    "parallax": 0.49
+   },
+   {
+    "source_id": "555032374487895552",
+    "sep": 48.1,
+    "dRp": 6.04,
+    "parallax": 1.11
+   },
+   {
+    "source_id": "555031618573650816",
+    "sep": 58.7,
+    "dRp": 6.56,
+    "parallax": 0.68
+   },
+   {
+    "source_id": "555032408847630208",
+    "sep": 60.7,
+    "dRp": 3.73,
+    "parallax": 0.32
+   },
+   {
+    "source_id": "555030136807158272",
+    "sep": 62.5,
+    "dRp": 6.65,
+    "parallax": 1.03
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 397098265, 2MASS J04063732+7916012, APASS 60894275, Gaia DR2 555032443207370880, Gaia DR3 555032443207370880, UCAC4 847-005048",
+   "n_imaging": 0,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 331681541,
+  "gaia": {
+   "source_id": "6.363251682639716e+18",
+   "ruwe": 1.1949011,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 0.0,
+   "phot_rp_mean_mag": 11.119824,
+   "phot_g_mean_mag": 12.379461,
+   "bp_rp": 2.9919224,
+   "parallax": 77.69580022013473,
+   "pmra": 723.6617004485491,
+   "pmdec": -1242.6229919721334
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "6363251613920239104",
+    "sep": 13.8,
+    "dRp": 7.0,
+    "parallax": 0.1
+   },
+   {
+    "source_id": "6363251613918725888",
+    "sep": 25.6,
+    "dRp": 6.96,
+    "parallax": -0.84
+   },
+   {
+    "source_id": "6363251716999403136",
+    "sep": 40.6,
+    "dRp": 2.48,
+    "parallax": 0.25
+   },
+   {
+    "source_id": "6363251716999401984",
+    "sep": 52.6,
+    "dRp": 5.87,
+    "parallax": 0.3
+   },
+   {
+    "source_id": "6363251717000005120",
+    "sep": 57.4,
+    "dRp": 6.3,
+    "parallax": 0.96
+   },
+   {
+    "source_id": "6363251716999401472",
+    "sep": 58.4,
+    "dRp": 3.56,
+    "parallax": 1.08
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 331681541, 2MASS J20280382-7640164, Gaia DR2 6363251682639715968, Gaia DR3 6363251682639715968",
+   "n_imaging": 3,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 401834404,
+  "gaia": {
+   "source_id": "6.343965492773694e+18",
+   "ruwe": 1.6420068,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 0.0,
+   "phot_rp_mean_mag": 11.619224,
+   "phot_g_mean_mag": 12.884933,
+   "bp_rp": 3.050313,
+   "parallax": 78.61123864207802,
+   "pmra": -271.9750928878552,
+   "pmdec": -62.770316560507894
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "6343964015304944768",
+    "sep": 36.8,
+    "dRp": 3.26,
+    "parallax": 1.16
+   },
+   {
+    "source_id": "6343964015304945152",
+    "sep": 37.4,
+    "dRp": 5.2,
+    "parallax": 0.57
+   },
+   {
+    "source_id": "6343964015304945664",
+    "sep": 46.2,
+    "dRp": 5.68,
+    "parallax": 0.39
+   },
+   {
+    "source_id": "6343965527133431936",
+    "sep": 48.8,
+    "dRp": 3.76,
+    "parallax": 4.68
+   },
+   {
+    "source_id": "6343964766923195904",
+    "sep": 49.7,
+    "dRp": 6.3,
+    "parallax": 1.02
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 401834404, 2MASS J23303802-8455189, APASS 35169546, Gaia DR2 6343965492773694464, Gaia DR3 6343965492773694464, UCAC4 026-011435, WISE J233036.02-845519.6",
+   "n_imaging": 2,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 452465896,
+  "gaia": {
+   "source_id": "5.203276810942066e+18",
+   "ruwe": 1.4497317,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 3.0,
+   "phot_rp_mean_mag": 10.258115,
+   "phot_g_mean_mag": 11.5566025,
+   "bp_rp": 3.1512985,
+   "parallax": 105.03359374375755,
+   "pmra": 636.19229909663,
+   "pmdec": -806.5292819354914
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "5203276810938976768",
+    "sep": 20.9,
+    "dRp": 6.78,
+    "parallax": 1.62
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 452465896, 2MASS J09170532-7749233, Gaia DR2 5203276810942065536, Gaia DR3 5203276810942065536, UCAC4 061-008288",
+   "n_imaging": 0,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 365369408,
+  "gaia": {
+   "source_id": "1.4912165107085184e+16",
+   "ruwe": 1.3847069,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 0.0,
+   "phot_rp_mean_mag": 11.867657,
+   "phot_g_mean_mag": 13.1844845,
+   "bp_rp": 3.3290071,
+   "parallax": 79.45324543622554,
+   "pmra": 286.34308194709666,
+   "pmdec": -586.2967992412398
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "14912130747346944",
+    "sep": 15.6,
+    "dRp": 3.22,
+    "parallax": 0.55
+   },
+   {
+    "source_id": "14900379716825344",
+    "sep": 53.0,
+    "dRp": 1.98,
+    "parallax": 1.66
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 365369408, 2MASS J03090015+1001257, Gaia DR2 14912165107085184, Gaia DR3 14912165107085184, UCAC4 501-004759",
+   "n_imaging": 0,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 3127674,
+  "gaia": {
+   "source_id": "5.427791278545931e+18",
+   "ruwe": 1.2760122,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 0.0,
+   "phot_rp_mean_mag": 11.931782,
+   "phot_g_mean_mag": 13.25048,
+   "bp_rp": 3.332057,
+   "parallax": 82.46035173961869,
+   "pmra": -548.4490115491201,
+   "pmdec": 535.3491989750161
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "5427791656503052288",
+    "sep": 11.4,
+    "dRp": 4.96,
+    "parallax": 0.05
+   },
+   {
+    "source_id": "5427791656503052160",
+    "sep": 14.6,
+    "dRp": 6.22,
+    "parallax": 0.36
+   },
+   {
+    "source_id": "5427791656503051648",
+    "sep": 17.0,
+    "dRp": 5.08,
+    "parallax": 0.27
+   },
+   {
+    "source_id": "5427791656499545472",
+    "sep": 18.6,
+    "dRp": 6.04,
+    "parallax": 0.43
+   },
+   {
+    "source_id": "5427791342963580160",
+    "sep": 20.3,
+    "dRp": 6.84,
+    "parallax": 0.71
+   },
+   {
+    "source_id": "5427791652201249536",
+    "sep": 20.6,
+    "dRp": 5.6,
+    "parallax": 0.34
+   },
+   {
+    "source_id": "5427791278542432512",
+    "sep": 21.3,
+    "dRp": 5.95,
+    "parallax": 0.1
+   },
+   {
+    "source_id": "5427791274244077696",
+    "sep": 22.7,
+    "dRp": 5.58,
+    "parallax": 0.4
+   },
+   {
+    "source_id": "5427791342963563392",
+    "sep": 23.1,
+    "dRp": 6.22,
+    "parallax": 0.25
+   },
+   {
+    "source_id": "5427791342963611520",
+    "sep": 25.0,
+    "dRp": 6.56,
+    "parallax": 0.18
+   },
+   {
+    "source_id": "5427791725222527872",
+    "sep": 28.5,
+    "dRp": 1.64,
+    "parallax": 1.22
+   },
+   {
+    "source_id": "5427791725219020160",
+    "sep": 28.9,
+    "dRp": 6.93,
+    "parallax": 0.96
+   },
+   {
+    "source_id": "5427791274244067712",
+    "sep": 29.3,
+    "dRp": 5.89,
+    "parallax": 0.23
+   },
+   {
+    "source_id": "5427791720920755712",
+    "sep": 30.6,
+    "dRp": 6.8,
+    "parallax": 0.08
+   },
+   {
+    "source_id": "5427791278542438784",
+    "sep": 31.3,
+    "dRp": 6.88,
+    "parallax": 0.72
+   },
+   {
+    "source_id": "5427791652201255424",
+    "sep": 31.6,
+    "dRp": 5.2,
+    "parallax": 0.06
+   },
+   {
+    "source_id": "5427791278545934080",
+    "sep": 34.4,
+    "dRp": 6.73,
+    "parallax": 0.37
+   },
+   {
+    "source_id": "5427791720922092928",
+    "sep": 35.8,
+    "dRp": 4.34,
+    "parallax": 0.22
+   },
+   {
+    "source_id": "5427791342963572992",
+    "sep": 35.8,
+    "dRp": 6.08,
+    "parallax": 0.32
+   },
+   {
+    "source_id": "5427791656503050496",
+    "sep": 36.8,
+    "dRp": 6.1,
+    "parallax": 0.35
+   },
+   {
+    "source_id": "5427791347265407488",
+    "sep": 37.5,
+    "dRp": 3.81,
+    "parallax": 0.2
+   },
+   {
+    "source_id": "5427791278545934208",
+    "sep": 37.7,
+    "dRp": 1.58,
+    "parallax": 0.2
+   },
+   {
+    "source_id": "5427791342963621504",
+    "sep": 38.4,
+    "dRp": 6.73,
+    "parallax": 0.45
+   },
+   {
+    "source_id": "5427791725222527744",
+    "sep": 39.3,
+    "dRp": 2.41,
+    "parallax": 0.21
+   },
+   {
+    "source_id": "5427791720920757248",
+    "sep": 40.7,
+    "dRp": 5.62,
+    "parallax": 0.33
+   },
+   {
+    "source_id": "5427791342963622528",
+    "sep": 43.9,
+    "dRp": 5.19,
+    "parallax": 0.31
+   },
+   {
+    "source_id": "5427791274244054144",
+    "sep": 44.2,
+    "dRp": 4.57,
+    "parallax": 1.49
+   },
+   {
+    "source_id": "5427791342963607040",
+    "sep": 44.4,
+    "dRp": 6.17,
+    "parallax": 0.67
+   },
+   {
+    "source_id": "5427791347261912576",
+    "sep": 47.0,
+    "dRp": 6.69,
+    "parallax": 0.15
+   },
+   {
+    "source_id": "5427791274244051200",
+    "sep": 47.2,
+    "dRp": 6.4,
+    "parallax": 0.18
+   },
+   {
+    "source_id": "5427791342963585536",
+    "sep": 49.9,
+    "dRp": 5.36,
+    "parallax": 1.34
+   },
+   {
+    "source_id": "5427791278545934720",
+    "sep": 50.1,
+    "dRp": 4.75,
+    "parallax": 0.25
+   },
+   {
+    "source_id": "5427791446042765696",
+    "sep": 50.3,
+    "dRp": 5.65,
+    "parallax": 0.24
+   },
+   {
+    "source_id": "5427791652201267712",
+    "sep": 50.5,
+    "dRp": 6.45,
+    "parallax": 0.13
+   },
+   {
+    "source_id": "5427791274244040704",
+    "sep": 50.7,
+    "dRp": 6.48,
+    "parallax": 0.2
+   },
+   {
+    "source_id": "5427791342963608320",
+    "sep": 51.2,
+    "dRp": 5.71,
+    "parallax": -0.03
+   },
+   {
+    "source_id": "5427791656499537024",
+    "sep": 53.7,
+    "dRp": 6.98,
+    "parallax": 0.88
+   },
+   {
+    "source_id": "5427791278542437760",
+    "sep": 54.4,
+    "dRp": 6.71,
+    "parallax": 1.03
+   },
+   {
+    "source_id": "5427794302202910208",
+    "sep": 54.4,
+    "dRp": 6.91,
+    "parallax": -0.04
+   },
+   {
+    "source_id": "5427791720920782336",
+    "sep": 56.6,
+    "dRp": 5.35,
+    "parallax": 0.13
+   },
+   {
+    "source_id": "5427794302199417216",
+    "sep": 57.3,
+    "dRp": 6.97,
+    "parallax": 0.85
+   },
+   {
+    "source_id": "5427791686561027456",
+    "sep": 58.3,
+    "dRp": 6.59,
+    "parallax": 0.65
+   },
+   {
+    "source_id": "5427794302203674240",
+    "sep": 59.0,
+    "dRp": 4.11,
+    "parallax": 1.38
+   },
+   {
+    "source_id": "5427791446042736128",
+    "sep": 59.2,
+    "dRp": 5.64,
+    "parallax": 0.29
+   },
+   {
+    "source_id": "5427794297901149824",
+    "sep": 59.3,
+    "dRp": 4.45,
+    "parallax": -0.04
+   },
+   {
+    "source_id": "5427791274244020736",
+    "sep": 61.7,
+    "dRp": 5.46,
+    "parallax": 0.3
+   },
+   {
+    "source_id": "5427791312905674880",
+    "sep": 62.6,
+    "dRp": 4.12,
+    "parallax": 0.32
+   },
+   {
+    "source_id": "5427791690862787072",
+    "sep": 63.0,
+    "dRp": 2.21,
+    "parallax": 0.64
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 3127674, 2MASS J09141746-4134383, Gaia DR2 5427791278545931264, Gaia DR3 5427791278545931264, UCAC4 243-034422",
+   "n_imaging": 0,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 156491690,
+  "gaia": {
+   "source_id": "1.7016029581960865e+18",
+   "ruwe": 1.3174919,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 0.0,
+   "phot_rp_mean_mag": 11.523407,
+   "phot_g_mean_mag": 12.767264,
+   "bp_rp": 2.9176874,
+   "parallax": 69.035076472839,
+   "pmra": -198.5845841168756,
+   "pmdec": -32.813914889614175
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "1701602958196223104",
+    "sep": 31.6,
+    "dRp": 6.01,
+    "parallax": 0.53
+   },
+   {
+    "source_id": "1701602855116746240",
+    "sep": 42.7,
+    "dRp": 5.22,
+    "parallax": 1.48
+   },
+   {
+    "source_id": "1701602653254310784",
+    "sep": 55.5,
+    "dRp": 4.29,
+    "parallax": 2.01
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 156491690, 2MASS J14311348+7526423, APASS 60586692, Gaia DR2 1701602958196086528, Gaia DR3 1701602958196086528, UCAC4 828-015554, WISE J143112.87+752641.9",
+   "n_imaging": 2,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ },
+ {
+  "tic": 161174286,
+  "gaia": {
+   "source_id": "6.517274496976569e+18",
+   "ruwe": 1.2030228,
+   "non_single_star": 0.0,
+   "ipd_frac_multi_peak": 0.0,
+   "phot_rp_mean_mag": 11.828575,
+   "phot_g_mean_mag": 13.1612015,
+   "bp_rp": 3.3821583,
+   "parallax": 83.85768795617837,
+   "pmra": 468.72563489362653,
+   "pmdec": 172.1323862023155
+  },
+  "neighbours_63as_dRp7": [
+   {
+    "source_id": "6517274535632335872",
+    "sep": 3.8,
+    "dRp": 0.18,
+    "parallax": 83.94
+   },
+   {
+    "source_id": "6514272108679031936",
+    "sep": 35.0,
+    "dRp": 5.19,
+    "parallax": 0.76
+   },
+   {
+    "source_id": "6517274531336307968",
+    "sep": 35.4,
+    "dRp": 5.53,
+    "parallax": 1.37
+   },
+   {
+    "source_id": "6517274531336308352",
+    "sep": 40.2,
+    "dRp": 6.66,
+    "parallax": null
+   },
+   {
+    "source_id": "6517280411146523136",
+    "sep": 44.7,
+    "dRp": 6.93,
+    "parallax": 0.19
+   },
+   {
+    "source_id": "6517274531336308096",
+    "sep": 45.1,
+    "dRp": 6.12,
+    "parallax": null
+   },
+   {
+    "source_id": "6517274393898120704",
+    "sep": 53.4,
+    "dRp": 6.99,
+    "parallax": -1.02
+   }
+  ],
+  "simbad": null,
+  "simbad_error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofollow\">\n  <meta name=",
+  "exofop": {
+   "keys": [
+    "basic_info",
+    "coordinates",
+    "tois",
+    "ctois",
+    "planet_units",
+    "planet_parameters",
+    "stellar_units",
+    "stellar_parameters",
+    "stellar_companions_units",
+    "stellar_companions",
+    "magnitudes",
+    "imaging_units",
+    "imaging",
+    "spectroscopy_units",
+    "spectroscopy",
+    "time_series_units",
+    "time_series",
+    "files"
+   ],
+   "n_planet_params": 0,
+   "n_toi": 0,
+   "n_ctoi": 0,
+   "confirmed": "",
+   "names": "TIC 161174286, 2MASS J22401867-4931045, Gaia DR2 6517274496976569344, Gaia DR3 6517274496976569344, UCAC4 203-192840",
+   "n_imaging": 1,
+   "n_spec": 0,
+   "n_tseries": 0
+  }
+ }
+]

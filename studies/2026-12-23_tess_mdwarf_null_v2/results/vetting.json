@@ -1,0 +1,1857 @@
+{
+ "inverted_tces": [
+  [
+   257870150,
+   14.048,
+   10.0,
+   7.2
+  ],
+  [
+   257870150,
+   9.5959,
+   8.0,
+   6.2
+  ],
+  [
+   233068870,
+   2.8912,
+   9.9,
+   7.3
+  ],
+  [
+   203225829,
+   10.676,
+   8.7,
+   8.4
+  ],
+  [
+   203225829,
+   14.5642,
+   8.6,
+   8.2
+  ],
+  [
+   203225829,
+   12.7069,
+   8.1,
+   7.9
+  ],
+  [
+   203225829,
+   4.1629,
+   7.7,
+   6.1
+  ],
+  [
+   203225829,
+   10.1798,
+   7.7,
+   7.6
+  ],
+  [
+   406857100,
+   10.7409,
+   9.0,
+   6.9
+  ],
+  [
+   406857100,
+   5.0199,
+   8.5,
+   7.8
+  ],
+  [
+   406857100,
+   8.6835,
+   8.4,
+   6.3
+  ],
+  [
+   406857100,
+   12.1842,
+   8.0,
+   6.0
+  ],
+  [
+   3664898,
+   9.5697,
+   8.1,
+   7.0
+  ],
+  [
+   3664898,
+   11.4225,
+   7.4,
+   6.5
+  ],
+  [
+   3664898,
+   6.1095,
+   7.4,
+   6.0
+  ],
+  [
+   3664898,
+   5.9321,
+   7.4,
+   6.2
+  ],
+  [
+   334415465,
+   6.0153,
+   8.1,
+   9.0
+  ],
+  [
+   334415465,
+   14.9502,
+   7.8,
+   8.4
+  ],
+  [
+   190138951,
+   14.745,
+   9.3,
+   7.7
+  ],
+  [
+   190138951,
+   0.3304,
+   9.3,
+   6.3
+  ],
+  [
+   190138951,
+   14.5091,
+   9.1,
+   8.3
+  ],
+  [
+   190138951,
+   14.0628,
+   8.8,
+   6.9
+  ],
+  [
+   190138951,
+   10.6941,
+   8.0,
+   7.3
+  ],
+  [
+   370955883,
+   0.9795,
+   8.5,
+   6.1
+  ],
+  [
+   370955883,
+   4.5976,
+   7.2,
+   7.4
+  ],
+  [
+   370955883,
+   1.6343,
+   7.2,
+   6.5
+  ],
+  [
+   391039604,
+   1.2886,
+   11.5,
+   6.7
+  ],
+  [
+   391039604,
+   2.0677,
+   11.0,
+   6.9
+  ],
+  [
+   391039604,
+   1.8047,
+   10.3,
+   6.8
+  ],
+  [
+   391039604,
+   2.3203,
+   10.1,
+   7.1
+  ],
+  [
+   247463344,
+   12.9525,
+   7.1,
+   8.3
+  ],
+  [
+   123480394,
+   0.4681,
+   10.0,
+   6.0
+  ],
+  [
+   123480394,
+   0.8258,
+   9.6,
+   6.0
+  ],
+  [
+   123480394,
+   1.489,
+   9.5,
+   7.2
+  ],
+  [
+   123480394,
+   0.7186,
+   9.2,
+   6.1
+  ],
+  [
+   352617553,
+   0.3411,
+   32.5,
+   31.0
+  ],
+  [
+   352617553,
+   0.4548,
+   29.0,
+   28.6
+  ],
+  [
+   352617553,
+   0.5685,
+   26.1,
+   26.1
+  ],
+  [
+   352617553,
+   0.7958,
+   23.1,
+   22.3
+  ],
+  [
+   352617553,
+   1.2506,
+   17.8,
+   14.8
+  ],
+  [
+   201878287,
+   6.8738,
+   10.6,
+   8.0
+  ],
+  [
+   201878287,
+   12.3461,
+   9.6,
+   7.8
+  ],
+  [
+   201878287,
+   13.9847,
+   9.5,
+   7.6
+  ],
+  [
+   201878287,
+   2.6795,
+   9.3,
+   7.0
+  ],
+  [
+   75160399,
+   8.7255,
+   9.0,
+   6.0
+  ],
+  [
+   75160399,
+   5.1227,
+   9.0,
+   7.3
+  ],
+  [
+   3127674,
+   8.4955,
+   7.9,
+   6.7
+  ],
+  [
+   3127674,
+   12.6809,
+   7.8,
+   8.0
+  ],
+  [
+   3127674,
+   6.8641,
+   7.7,
+   7.1
+  ],
+  [
+   3127674,
+   12.5225,
+   7.5,
+   7.0
+  ],
+  [
+   419692115,
+   0.311,
+   17.8,
+   7.2
+  ],
+  [
+   419692115,
+   1.244,
+   12.7,
+   8.3
+  ],
+  [
+   419692115,
+   1.5549,
+   11.1,
+   8.0
+  ],
+  [
+   156491690,
+   13.8827,
+   7.1,
+   7.3
+  ],
+  [
+   156491690,
+   0.8735,
+   7.0,
+   6.7
+  ]
+ ],
+ "tces": [
+  {
+   "tic": 75160399,
+   "snr_white": 10.27981365708138,
+   "snr_red": 6.4721901217861735,
+   "sde": 7.119328577614764,
+   "P": 11.162963006726827,
+   "t0_btjd": 1636.2799273636601,
+   "dur_h": 2.7619702284684933,
+   "depth_ppm": 511.3377231885242,
+   "depth_err_ppm": 73.5639872864807,
+   "odd_ppm": 359.70649134000735,
+   "even_ppm": 659.6323183037117,
+   "odd_even_sigma": 2.0544881542328106,
+   "sec05_sigma": 0.01689117250505339,
+   "max_other_phase_sigma": 4.683894605309721,
+   "min_other_phase_sigma": -5.418326979809822,
+   "n_transits": 16,
+   "single_event_max_frac": 0.20639877045448082,
+   "frac_events_positive": 0.875,
+   "per_sector_ppm": [
+    [
+     12,
+     274,
+     96
+    ],
+    [
+     13,
+     273,
+     310
+    ],
+    [
+     39,
+     651,
+     93
+    ],
+    [
+     66,
+     283,
+     155
+    ],
+    [
+     93,
+     592,
+     160
+    ],
+    [
+     100,
+     1512,
+     231
+    ],
+    [
+     103,
+     490,
+     212
+    ],
+    [
+     104,
+     84,
+     118
+    ]
+   ],
+   "sector_chi2_red": 6.181901675774779,
+   "loso_min_sigma": 5.022539792827135,
+   "depth_by_window_ppm": {
+    "0.3": 303,
+    "0.8": 535,
+    "1.2": 517
+   },
+   "centroid_shift_max_sigma": 1.0965983899548772,
+   "dur_over_max_central": 1.503196609072301,
+   "rp_re": 0.7202137653558089,
+   "rotation_alias": false,
+   "flags": [
+    "sector-inconsistent depth"
+   ]
+  },
+  {
+   "tic": 247463344,
+   "snr_white": 7.500426741475843,
+   "snr_red": 8.98784991592144,
+   "sde": 9.1584601973492,
+   "P": 12.72349430918644,
+   "t0_btjd": 1479.5449943412839,
+   "dur_h": 2.6267859218965555,
+   "depth_ppm": 191.20247499525934,
+   "depth_err_ppm": 29.352847382520398,
+   "odd_ppm": 210.16990050159345,
+   "even_ppm": 169.4561406514814,
+   "odd_even_sigma": 0.7000882948800898,
+   "sec05_sigma": 1.0229809615578387,
+   "max_other_phase_sigma": 2.777306338177031,
+   "min_other_phase_sigma": -2.7976265932502575,
+   "n_transits": 11,
+   "single_event_max_frac": 0.41304201331409574,
+   "frac_events_positive": 0.8181818181818182,
+   "per_sector_ppm": [
+    [
+     6,
+     -57,
+     79
+    ],
+    [
+     43,
+     129,
+     55
+    ],
+    [
+     44,
+     121,
+     62
+    ],
+    [
+     45,
+     353,
+     57
+    ],
+    [
+     98,
+     219,
+     60
+    ]
+   ],
+   "sector_chi2_red": 5.1760270199518645,
+   "loso_min_sigma": 4.613167932092812,
+   "depth_by_window_ppm": {
+    "0.3": 116,
+    "0.8": 206,
+    "1.2": 205
+   },
+   "centroid_shift_max_sigma": 0.5187848242961846,
+   "dur_over_max_central": 1.5021833847732655,
+   "rp_re": 0.37597236782405025,
+   "rotation_alias": false,
+   "flags": [
+    "sector-inconsistent depth",
+    "fails leave-one-sector-out"
+   ]
+  },
+  {
+   "tic": 352617553,
+   "snr_white": 20.69626769532883,
+   "snr_red": 20.5302184569919,
+   "sde": 23.184793473190425,
+   "P": 0.7958393663826179,
+   "t0_btjd": 1711.5167653018937,
+   "dur_h": 0.9095307044372776,
+   "depth_ppm": 925.8603818760914,
+   "depth_err_ppm": 35.76313914430827,
+   "odd_ppm": 914.2507524191291,
+   "even_ppm": 937.1526544380386,
+   "odd_even_sigma": 0.32031613906448897,
+   "sec05_sigma": -24.43093231472874,
+   "max_other_phase_sigma": 26.361513401928377,
+   "min_other_phase_sigma": -28.066289068673708,
+   "n_transits": 204,
+   "single_event_max_frac": 0.014735654577766592,
+   "frac_events_positive": 0.9166666666666666,
+   "per_sector_ppm": [
+    [
+     15,
+     686,
+     85
+    ],
+    [
+     16,
+     394,
+     98
+    ],
+    [
+     17,
+     587,
+     86
+    ],
+    [
+     41,
+     1028,
+     98
+    ],
+    [
+     55,
+     1095,
+     100
+    ],
+    [
+     56,
+     1239,
+     83
+    ],
+    [
+     57,
+     1204,
+     96
+    ]
+   ],
+   "sector_chi2_red": 13.252927516424776,
+   "loso_min_sigma": 21.873057762395003,
+   "depth_by_window_ppm": {
+    "0.3": 889,
+    "0.8": 1002,
+    "1.2": 968
+   },
+   "centroid_shift_max_sigma": 3.4261054807113163,
+   "dur_over_max_central": 1.51458493788328,
+   "rp_re": 0.650217267203383,
+   "rotation_alias": false,
+   "flags": [
+    "comparable dip at another phase",
+    "comparable bump at another phase",
+    "sector-inconsistent depth"
+   ]
+  },
+  {
+   "tic": 352617553,
+   "snr_white": 16.835457550240488,
+   "snr_red": 13.00839622790835,
+   "sde": 18.229271673262488,
+   "P": 1.4779941288942937,
+   "t0_btjd": 1712.6471704825,
+   "dur_h": 1.1084955966707204,
+   "depth_ppm": 760.7825088107096,
+   "depth_err_ppm": 43.82837212416573,
+   "odd_ppm": 769.7528639306358,
+   "even_ppm": 751.226857037841,
+   "odd_even_sigma": 0.21064058005621375,
+   "sec05_sigma": -14.382131672166569,
+   "max_other_phase_sigma": 15.668584264595212,
+   "min_other_phase_sigma": -15.785405813169874,
+   "n_transits": 110,
+   "single_event_max_frac": 0.0328127246925713,
+   "frac_events_positive": 0.8909090909090909,
+   "per_sector_ppm": [
+    [
+     15,
+     435,
+     111
+    ],
+    [
+     16,
+     513,
+     113
+    ],
+    [
+     17,
+     514,
+     117
+    ],
+    [
+     41,
+     920,
+     120
+    ],
+    [
+     55,
+     1021,
+     114
+    ],
+    [
+     56,
+     877,
+     105
+    ],
+    [
+     57,
+     858,
+     111
+    ]
+   ],
+   "sector_chi2_red": 4.472360063090097,
+   "loso_min_sigma": 15.103480175333665,
+   "depth_by_window_ppm": {
+    "0.3": 724,
+    "0.8": 819,
+    "1.2": 796
+   },
+   "centroid_shift_max_sigma": 2.110056797355855,
+   "dur_over_max_central": 1.501739061819658,
+   "rp_re": 0.5894079748184232,
+   "rotation_alias": false,
+   "flags": [
+    "comparable dip at another phase",
+    "comparable bump at another phase",
+    "sector-inconsistent depth"
+   ]
+  },
+  {
+   "tic": 391039604,
+   "snr_white": 14.469654106958124,
+   "snr_red": 10.25701960743016,
+   "sde": 22.61873179508007,
+   "P": 1.2899582555159659,
+   "t0_btjd": 1571.2826919523516,
+   "dur_h": 1.238359925295327,
+   "depth_ppm": 689.5345473316438,
+   "depth_err_ppm": 30.276222533957583,
+   "odd_ppm": 666.5456590123473,
+   "even_ppm": 712.516742503325,
+   "odd_even_sigma": 0.7593732762482386,
+   "sec05_sigma": -15.614288251510798,
+   "max_other_phase_sigma": 21.815303636068922,
+   "min_other_phase_sigma": -18.056463646652528,
+   "n_transits": 120,
+   "single_event_max_frac": 0.01992827630695161,
+   "frac_events_positive": 0.9416666666666667,
+   "per_sector_ppm": [
+    [
+     10,
+     100,
+     73
+    ],
+    [
+     11,
+     540,
+     98
+    ],
+    [
+     37,
+     787,
+     78
+    ],
+    [
+     63,
+     732,
+     77
+    ],
+    [
+     64,
+     658,
+     74
+    ],
+    [
+     90,
+     1051,
+     68
+    ],
+    [
+     99,
+     857,
+     96
+    ]
+   ],
+   "sector_chi2_red": 16.815595260772536,
+   "loso_min_sigma": 18.392144361408253,
+   "depth_by_window_ppm": {
+    "0.3": 836,
+    "0.8": 780,
+    "1.2": 732
+   },
+   "centroid_shift_max_sigma": 1.5578187526134164,
+   "dur_over_max_central": 2.265188139567535,
+   "rp_re": 0.3747196272130688,
+   "rotation_alias": false,
+   "flags": [
+    "comparable dip at another phase",
+    "sector-inconsistent depth",
+    "too long for orbit"
+   ]
+  },
+  {
+   "tic": 419692115,
+   "snr_white": 16.988573634664327,
+   "snr_red": 7.791112619002663,
+   "sde": 22.0547187253143,
+   "P": 0.31125919405347535,
+   "t0_btjd": 1601.5538311102293,
+   "dur_h": 1.0423563707837313,
+   "depth_ppm": 327.9414746194333,
+   "depth_err_ppm": 17.09066903039224,
+   "odd_ppm": 328.96835689586453,
+   "even_ppm": 326.94082518055035,
+   "odd_even_sigma": 0.059317763777181114,
+   "sec05_sigma": -14.137984759010639,
+   "max_other_phase_sigma": 4.298144569716393,
+   "min_other_phase_sigma": -16.415935362152236,
+   "n_transits": 488,
+   "single_event_max_frac": 0.01062151845471999,
+   "frac_events_positive": 0.7520491803278688,
+   "per_sector_ppm": [
+    [
+     11,
+     227,
+     55
+    ],
+    [
+     37,
+     446,
+     46
+    ],
+    [
+     38,
+     408,
+     42
+    ],
+    [
+     64,
+     352,
+     41
+    ],
+    [
+     99,
+     61,
+     47
+    ],
+    [
+     100,
+     457,
+     44
+    ],
+    [
+     101,
+     257,
+     44
+    ]
+   ],
+   "sector_chi2_red": 9.565626877580263,
+   "loso_min_sigma": 16.454587185163895,
+   "depth_by_window_ppm": {
+    "0.3": 274,
+    "0.8": 259,
+    "1.2": 293
+   },
+   "centroid_shift_max_sigma": 0.7050925966247013,
+   "dur_over_max_central": 2.3155971725305005,
+   "rp_re": 0.4029514266011242,
+   "rotation_alias": false,
+   "flags": [
+    "comparable bump at another phase",
+    "sector-inconsistent depth",
+    "too long for orbit"
+   ]
+  },
+  {
+   "tic": 352617553,
+   "snr_white": 29.385356765425758,
+   "snr_red": 30.732330706152478,
+   "sde": 34.337626347699874,
+   "P": 0.34107488204988673,
+   "t0_btjd": 1711.6257198986436,
+   "dur_h": 1.0232246461496601,
+   "depth_ppm": 766.4894210978257,
+   "depth_err_ppm": 21.760333906619167,
+   "odd_ppm": 731.9705526077017,
+   "even_ppm": 801.0203619832741,
+   "odd_even_sigma": 1.5867570747566195,
+   "sec05_sigma": -33.16906194178484,
+   "max_other_phase_sigma": 30.634269216143533,
+   "min_other_phase_sigma": -33.16906194178484,
+   "n_transits": 474,
+   "single_event_max_frac": 0.00822475348495827,
+   "frac_events_positive": 0.919831223628692,
+   "per_sector_ppm": [
+    [
+     15,
+     489,
+     53
+    ],
+    [
+     16,
+     407,
+     55
+    ],
+    [
+     17,
+     563,
+     54
+    ],
+    [
+     41,
+     895,
+     61
+    ],
+    [
+     55,
+     904,
+     61
+    ],
+    [
+     56,
+     925,
+     52
+    ],
+    [
+     57,
+     1038,
+     59
+    ]
+   ],
+   "sector_chi2_red": 20.720521857731896,
+   "loso_min_sigma": 30.733230090092807,
+   "depth_by_window_ppm": {
+    "0.3": 733,
+    "0.8": 824,
+    "1.2": 798
+   },
+   "centroid_shift_max_sigma": 4.527717412368409,
+   "dur_over_max_central": 2.2599863765549566,
+   "rp_re": 0.5916145286192029,
+   "rotation_alias": false,
+   "flags": [
+    "comparable dip at another phase",
+    "comparable bump at another phase",
+    "sector-inconsistent depth",
+    "too long for orbit"
+   ]
+  },
+  {
+   "tic": 352617553,
+   "snr_white": 23.49333955301958,
+   "snr_red": 25.00825080961267,
+   "sde": 26.77495979731934,
+   "P": 0.5684566324959324,
+   "t0_btjd": 1711.6305980307006,
+   "dur_h": 1.2217575384987203,
+   "depth_ppm": 640.604365366787,
+   "depth_err_ppm": 25.405917835786983,
+   "odd_ppm": 599.1306867830466,
+   "even_ppm": 681.7807333092782,
+   "odd_even_sigma": 1.6267602436052042,
+   "sec05_sigma": -21.747244401529343,
+   "max_other_phase_sigma": 23.59746842174882,
+   "min_other_phase_sigma": -21.978887428019778,
+   "n_transits": 285,
+   "single_event_max_frac": 0.011401683396268064,
+   "frac_events_positive": 0.887719298245614,
+   "per_sector_ppm": [
+    [
+     15,
+     433,
+     63
+    ],
+    [
+     16,
+     397,
+     66
+    ],
+    [
+     17,
+     399,
+     66
+    ],
+    [
+     41,
+     768,
+     73
+    ],
+    [
+     55,
+     764,
+     67
+    ],
+    [
+     56,
+     779,
+     61
+    ],
+    [
+     57,
+     828,
+     69
+    ]
+   ],
+   "sector_chi2_red": 9.473953636968215,
+   "loso_min_sigma": 22.000575244221377,
+   "depth_by_window_ppm": {
+    "0.3": 606,
+    "0.8": 680,
+    "1.2": 657
+   },
+   "centroid_shift_max_sigma": 2.9124786944355514,
+   "dur_over_max_central": 2.2759916064784687,
+   "rp_re": 0.5408548082530326,
+   "rotation_alias": false,
+   "flags": [
+    "comparable dip at another phase",
+    "comparable bump at another phase",
+    "sector-inconsistent depth",
+    "too long for orbit"
+   ]
+  },
+  {
+   "tic": 391039604,
+   "snr_white": 14.426450520794027,
+   "snr_red": 11.677626304608683,
+   "sde": 22.535124822849347,
+   "P": 2.0639098578980226,
+   "t0_btjd": 1571.5555693117565,
+   "dur_h": 1.449770827011294,
+   "depth_ppm": 749.3491113783078,
+   "depth_err_ppm": 35.34472472503243,
+   "odd_ppm": 825.9320139728015,
+   "even_ppm": 674.8053252384478,
+   "odd_even_sigma": 2.1415482444731557,
+   "sec05_sigma": 16.77586110381244,
+   "max_other_phase_sigma": 18.90529620613238,
+   "min_other_phase_sigma": -15.492394149208852,
+   "n_transits": 77,
+   "single_event_max_frac": 0.02996000657916657,
+   "frac_events_positive": 0.948051948051948,
+   "per_sector_ppm": [
+    [
+     10,
+     251,
+     94
+    ],
+    [
+     11,
+     614,
+     107
+    ],
+    [
+     37,
+     846,
+     88
+    ],
+    [
+     63,
+     741,
+     87
+    ],
+    [
+     64,
+     632,
+     88
+    ],
+    [
+     90,
+     1043,
+     85
+    ],
+    [
+     99,
+     1050,
+     105
+    ]
+   ],
+   "sector_chi2_red": 8.805739137782892,
+   "loso_min_sigma": 17.819514400270027,
+   "depth_by_window_ppm": {
+    "0.3": 873,
+    "0.8": 829,
+    "1.2": 772
+   },
+   "centroid_shift_max_sigma": 1.3536237092165393,
+   "dur_over_max_central": 2.2673490836629204,
+   "rp_re": 0.39063443517347607,
+   "rotation_alias": false,
+   "flags": [
+    "secondary",
+    "comparable dip at another phase",
+    "sector-inconsistent depth",
+    "too long for orbit"
+   ]
+  },
+  {
+   "tic": 391039604,
+   "snr_white": 12.803325550978986,
+   "snr_red": 10.017492139936408,
+   "sde": 19.394076212604745,
+   "P": 1.8046409713973535,
+   "t0_btjd": 1572.594359582065,
+   "dur_h": 1.3822781908575474,
+   "depth_ppm": 635.5440919763739,
+   "depth_err_ppm": 33.74747185863705,
+   "odd_ppm": 668.2709792875659,
+   "even_ppm": 603.8432689168903,
+   "odd_even_sigma": 0.954589507661415,
+   "sec05_sigma": -14.333502577728115,
+   "max_other_phase_sigma": 17.769002283467575,
+   "min_other_phase_sigma": -16.225000468690578,
+   "n_transits": 89,
+   "single_event_max_frac": 0.024661443491037244,
+   "frac_events_positive": 0.9438202247191011,
+   "per_sector_ppm": [
+    [
+     10,
+     177,
+     86
+    ],
+    [
+     11,
+     482,
+     105
+    ],
+    [
+     37,
+     615,
+     78
+    ],
+    [
+     63,
+     797,
+     85
+    ],
+    [
+     64,
+     605,
+     88
+    ],
+    [
+     90,
+     989,
+     79
+    ],
+    [
+     99,
+     607,
+     105
+    ]
+   ],
+   "sector_chi2_red": 9.076201793268641,
+   "loso_min_sigma": 15.129977495796949,
+   "depth_by_window_ppm": {
+    "0.3": 778,
+    "0.8": 725,
+    "1.2": 672
+   },
+   "centroid_shift_max_sigma": 1.335949695862598,
+   "dur_over_max_central": 2.260725293622184,
+   "rp_re": 0.35975038646027313,
+   "rotation_alias": false,
+   "flags": [
+    "comparable dip at another phase",
+    "comparable bump at another phase",
+    "sector-inconsistent depth",
+    "too long for orbit"
+   ]
+  },
+  {
+   "tic": 58998044,
+   "snr_white": 9.086064339224187,
+   "snr_red": 8.997130338928324,
+   "sde": 9.446927621052465,
+   "P": 9.335882670625193,
+   "t0_btjd": 2507.828368245629,
+   "dur_h": 0.5919714242932751,
+   "depth_ppm": 2482.3308977564307,
+   "depth_err_ppm": 563.3550495016646,
+   "odd_ppm": 4200.1337431747825,
+   "even_ppm": 681.2874933114024,
+   "odd_even_sigma": 3.496706657365683,
+   "sec05_sigma": 0.45011489050766407,
+   "max_other_phase_sigma": 2.815269938563829,
+   "min_other_phase_sigma": -2.5713826977742666,
+   "n_transits": 10,
+   "single_event_max_frac": 0.5670461859181852,
+   "frac_events_positive": 0.9,
+   "per_sector_ppm": [
+    [
+     44,
+     1741,
+     579
+    ],
+    [
+     45,
+     1378,
+     726
+    ],
+    [
+     71,
+     5114,
+     1485
+    ],
+    [
+     72,
+     764,
+     561
+    ]
+   ],
+   "sector_chi2_red": 5.4918482356313705,
+   "loso_min_sigma": 3.402852149817177,
+   "depth_by_window_ppm": {
+    "0.3": 1766,
+    "0.8": 2558,
+    "1.2": 2571
+   },
+   "centroid_shift_max_sigma": 0.2092017759662598,
+   "dur_over_max_central": 0.5002267864127128,
+   "rp_re": 0.847763460320421,
+   "rotation_alias": false,
+   "flags": [
+    "odd-even",
+    "one event dominates",
+    "sector-inconsistent depth",
+    "fails leave-one-sector-out"
+   ]
+  },
+  {
+   "tic": 419692115,
+   "snr_white": 10.369484069055298,
+   "snr_red": 8.434028375029504,
+   "sde": 11.992049515576173,
+   "P": 1.5563172757638413,
+   "t0_btjd": 1602.4659068080116,
+   "dur_h": 1.73728440085266,
+   "depth_ppm": 444.68740734193085,
+   "depth_err_ppm": 29.791927743096608,
+   "odd_ppm": 407.5946245529969,
+   "even_ppm": 481.3513104394515,
+   "odd_even_sigma": 1.2379443859723704,
+   "sec05_sigma": -11.737557359061945,
+   "max_other_phase_sigma": 14.612775664739202,
+   "min_other_phase_sigma": -14.192342843764177,
+   "n_transits": 97,
+   "single_event_max_frac": 0.03395780557417489,
+   "frac_events_positive": 0.865979381443299,
+   "per_sector_ppm": [
+    [
+     11,
+     157,
+     97
+    ],
+    [
+     37,
+     553,
+     81
+    ],
+    [
+     38,
+     360,
+     72
+    ],
+    [
+     64,
+     536,
+     78
+    ],
+    [
+     99,
+     27,
+     79
+    ],
+    [
+     100,
+     840,
+     72
+    ],
+    [
+     101,
+     468,
+     74
+    ]
+   ],
+   "sector_chi2_red": 11.92282001259798,
+   "loso_min_sigma": 11.42846327682018,
+   "depth_by_window_ppm": {
+    "0.3": 364,
+    "0.8": 339,
+    "1.2": 391
+   },
+   "centroid_shift_max_sigma": 0.6745333789608836,
+   "dur_over_max_central": 2.2569696671975366,
+   "rp_re": 0.4692258619016686,
+   "rotation_alias": false,
+   "flags": [
+    "comparable dip at another phase",
+    "comparable bump at another phase",
+    "sector-inconsistent depth",
+    "too long for orbit"
+   ]
+  },
+  {
+   "tic": 391039604,
+   "snr_white": 12.065445847970267,
+   "snr_red": 8.123118741543749,
+   "sde": 17.966141790569857,
+   "P": 2.3202249993723525,
+   "t0_btjd": 1572.8649336428944,
+   "dur_h": 1.4982618830027747,
+   "depth_ppm": 648.2080399069066,
+   "depth_err_ppm": 37.731470982777374,
+   "odd_ppm": 614.3115039057797,
+   "even_ppm": 680.6034339808201,
+   "odd_even_sigma": 0.8769954865203058,
+   "sec05_sigma": -13.869246238030598,
+   "max_other_phase_sigma": 17.264382605461687,
+   "min_other_phase_sigma": -14.960987580145929,
+   "n_transits": 66,
+   "single_event_max_frac": 0.0344231730831575,
+   "frac_events_positive": 0.9545454545454546,
+   "per_sector_ppm": [
+    [
+     10,
+     214,
+     95
+    ],
+    [
+     11,
+     466,
+     120
+    ],
+    [
+     37,
+     632,
+     96
+    ],
+    [
+     63,
+     772,
+     87
+    ],
+    [
+     64,
+     451,
+     91
+    ],
+    [
+     90,
+     851,
+     102
+    ],
+    [
+     99,
+     1077,
+     108
+    ]
+   ],
+   "sector_chi2_red": 8.276932137733438,
+   "loso_min_sigma": 14.6168212628821,
+   "depth_by_window_ppm": {
+    "0.3": 760,
+    "0.8": 747,
+    "1.2": 701
+   },
+   "centroid_shift_max_sigma": 1.4170213228238622,
+   "dur_over_max_central": 2.253514232968404,
+   "rp_re": 0.3633169276065861,
+   "rotation_alias": false,
+   "flags": [
+    "comparable dip at another phase",
+    "comparable bump at another phase",
+    "sector-inconsistent depth",
+    "too long for orbit"
+   ]
+  },
+  {
+   "tic": 75160399,
+   "snr_white": 10.491243006770976,
+   "snr_red": 6.790419692882359,
+   "sde": 7.355490357352404,
+   "P": 11.107559939855975,
+   "t0_btjd": 1637.2660438396153,
+   "dur_h": 1.377681853005392,
+   "depth_ppm": 660.3636478632122,
+   "depth_err_ppm": 141.4724324134654,
+   "odd_ppm": 895.3582797445168,
+   "even_ppm": 451.9250248668567,
+   "odd_even_sigma": 1.5561107785270853,
+   "sec05_sigma": -0.3417184520154547,
+   "max_other_phase_sigma": 4.534922134258441,
+   "min_other_phase_sigma": -4.3598781466737755,
+   "n_transits": 17,
+   "single_event_max_frac": 0.29286944117035074,
+   "frac_events_positive": 0.7058823529411765,
+   "per_sector_ppm": [
+    [
+     12,
+     697,
+     142
+    ],
+    [
+     13,
+     164,
+     427
+    ],
+    [
+     39,
+     -189,
+     126
+    ],
+    [
+     66,
+     942,
+     226
+    ],
+    [
+     93,
+     2246,
+     510
+    ],
+    [
+     100,
+     1324,
+     319
+    ],
+    [
+     103,
+     -269,
+     201
+    ],
+    [
+     104,
+     597,
+     646
+    ]
+   ],
+   "sector_chi2_red": 11.970602247560624,
+   "loso_min_sigma": 3.349466812733073,
+   "depth_by_window_ppm": {
+    "0.3": 563,
+    "0.8": 667,
+    "1.2": 680
+   },
+   "centroid_shift_max_sigma": 0.7230192590262994,
+   "dur_over_max_central": 0.751045080321103,
+   "rp_re": 0.8184630543507456,
+   "rotation_alias": false,
+   "flags": [
+    "comparable dip at another phase",
+    "comparable bump at another phase",
+    "sector-inconsistent depth",
+    "fails leave-one-sector-out"
+   ]
+  },
+  {
+   "tic": 370955883,
+   "snr_white": 8.671010425551616,
+   "snr_red": 6.567740703686214,
+   "sde": 9.737426039241672,
+   "P": 0.9795083800134518,
+   "t0_btjd": 1571.455437673505,
+   "dur_h": 1.5499912826586488,
+   "depth_ppm": 139.8630037031284,
+   "depth_err_ppm": 14.117638975506166,
+   "odd_ppm": 145.4824250695185,
+   "even_ppm": 134.24551506134614,
+   "odd_even_sigma": 0.39801105916417173,
+   "sec05_sigma": -9.20318241666901,
+   "max_other_phase_sigma": 5.59732646802979,
+   "min_other_phase_sigma": -9.08544763578868,
+   "n_transits": 183,
+   "single_event_max_frac": 0.034825422806546,
+   "frac_events_positive": 0.644808743169399,
+   "per_sector_ppm": [
+    [
+     10,
+     186,
+     40
+    ],
+    [
+     11,
+     -83,
+     44
+    ],
+    [
+     36,
+     320,
+     35
+    ],
+    [
+     37,
+     64,
+     38
+    ],
+    [
+     38,
+     -29,
+     35
+    ],
+    [
+     63,
+     -61,
+     36
+    ],
+    [
+     65,
+     426,
+     47
+    ],
+    [
+     90,
+     261,
+     37
+    ]
+   ],
+   "sector_chi2_red": 22.80735747923141,
+   "loso_min_sigma": 6.740867038882487,
+   "depth_by_window_ppm": {
+    "0.3": 123,
+    "0.8": 129,
+    "1.2": 145
+   },
+   "centroid_shift_max_sigma": 3.301416503668795,
+   "dur_over_max_central": 2.2871575714173673,
+   "rp_re": 0.27512514619912115,
+   "rotation_alias": true,
+   "flags": [
+    "comparable bump at another phase",
+    "sector-inconsistent depth",
+    "rotation alias",
+    "too long for orbit"
+   ]
+  },
+  {
+   "tic": 75160399,
+   "snr_white": 10.877600723988667,
+   "snr_red": 6.4988892031010295,
+   "sde": 7.787043149088547,
+   "P": 14.962770281309007,
+   "t0_btjd": 1641.970497845807,
+   "dur_h": 3.038982962635398,
+   "depth_ppm": 735.2276304319644,
+   "depth_err_ppm": 110.80040407464507,
+   "odd_ppm": 236.81220085558277,
+   "even_ppm": 1290.3598043972174,
+   "odd_even_sigma": 4.968348674901926,
+   "sec05_sigma": -0.39075920728805147,
+   "max_other_phase_sigma": 5.683347682197389,
+   "min_other_phase_sigma": -5.0489758357336285,
+   "n_transits": 8,
+   "single_event_max_frac": 0.3269282059398866,
+   "frac_events_positive": 0.875,
+   "per_sector_ppm": [
+    [
+     13,
+     -588,
+     479
+    ],
+    [
+     93,
+     1750,
+     272
+    ],
+    [
+     100,
+     1422,
+     209
+    ],
+    [
+     103,
+     739,
+     182
+    ],
+    [
+     104,
+     344,
+     117
+    ]
+   ],
+   "sector_chi2_red": 10.882340894284473,
+   "loso_min_sigma": 4.095894813817376,
+   "depth_by_window_ppm": {
+    "0.3": 470,
+    "0.8": 697,
+    "1.2": 664
+   },
+   "centroid_shift_max_sigma": 2.3851060132597026,
+   "dur_over_max_central": 1.5000793022218082,
+   "rp_re": 0.863611488314265,
+   "rotation_alias": false,
+   "flags": [
+    "odd-even",
+    "comparable dip at another phase",
+    "sector-inconsistent depth",
+    "fails leave-one-sector-out"
+   ]
+  },
+  {
+   "tic": 352617553,
+   "snr_white": 27.440142772926226,
+   "snr_red": 28.109746146931048,
+   "sde": 31.84085753931401,
+   "P": 0.4547658532395916,
+   "t0_btjd": 1711.743821581096,
+   "dur_h": 1.1290738425258826,
+   "depth_ppm": 684.8586588908655,
+   "depth_err_ppm": 24.14611625656604,
+   "odd_ppm": 711.1118385734037,
+   "even_ppm": 658.5128560218257,
+   "odd_even_sigma": 1.0892185807031982,
+   "sec05_sigma": 26.66342949109866,
+   "max_other_phase_sigma": 26.34765037560659,
+   "min_other_phase_sigma": -28.00010496997835,
+   "n_transits": 354,
+   "single_event_max_frac": 0.011993250647024861,
+   "frac_events_positive": 0.8983050847457628,
+   "per_sector_ppm": [
+    [
+     15,
+     488,
+     58
+    ],
+    [
+     16,
+     405,
+     62
+    ],
+    [
+     17,
+     396,
+     59
+    ],
+    [
+     41,
+     846,
+     70
+    ],
+    [
+     55,
+     882,
+     66
+    ],
+    [
+     56,
+     761,
+     59
+    ],
+    [
+     57,
+     884,
+     63
+    ]
+   ],
+   "sector_chi2_red": 13.623901271062337,
+   "loso_min_sigma": 24.854147920806742,
+   "depth_by_window_ppm": {
+    "0.3": 659,
+    "0.8": 742,
+    "1.2": 716
+   },
+   "centroid_shift_max_sigma": 4.015424791793805,
+   "dur_over_max_central": 2.265745563669521,
+   "rp_re": 0.559224543415193,
+   "rotation_alias": false,
+   "flags": [
+    "secondary",
+    "comparable dip at another phase",
+    "comparable bump at another phase",
+    "sector-inconsistent depth",
+    "too long for orbit"
+   ]
+  },
+  {
+   "tic": 391039604,
+   "snr_white": 20.64087577001847,
+   "snr_red": 11.822314508261536,
+   "sde": 34.56119315126014,
+   "P": 0.5159839054841814,
+   "t0_btjd": 1571.019922722767,
+   "dur_h": 0.917304720860767,
+   "depth_ppm": 604.3956809961275,
+   "depth_err_ppm": 22.420463629740556,
+   "odd_ppm": 593.3386177905626,
+   "even_ppm": 615.3825754238726,
+   "odd_even_sigma": 0.4915950518887294,
+   "sec05_sigma": 22.127768301572313,
+   "max_other_phase_sigma": 21.128912005776215,
+   "min_other_phase_sigma": -17.049942468080978,
+   "n_transits": 308,
+   "single_event_max_frac": 0.009110271489696179,
+   "frac_events_positive": 0.8506493506493507,
+   "per_sector_ppm": [
+    [
+     10,
+     107,
+     58
+    ],
+    [
+     11,
+     408,
+     73
+    ],
+    [
+     37,
+     632,
+     56
+    ],
+    [
+     63,
+     661,
+     56
+    ],
+    [
+     64,
+     554,
+     56
+    ],
+    [
+     90,
+     913,
+     52
+    ],
+    [
+     99,
+     854,
+     64
+    ]
+   ],
+   "sector_chi2_red": 22.214640405150714,
+   "loso_min_sigma": 21.94151281349865,
+   "depth_by_window_ppm": {
+    "0.3": 712,
+    "0.8": 672,
+    "1.2": 636
+   },
+   "centroid_shift_max_sigma": 1.739875043081039,
+   "dur_over_max_central": 2.2772856976093245,
+   "rp_re": 0.3508238435800691,
+   "rotation_alias": true,
+   "flags": [
+    "secondary",
+    "comparable dip at another phase",
+    "sector-inconsistent depth",
+    "rotation alias",
+    "too long for orbit"
+   ]
+  },
+  {
+   "tic": 419692115,
+   "snr_white": 9.99634017644456,
+   "snr_red": 9.700897151642337,
+   "sde": 11.424777608804442,
+   "P": 2.801309652157736,
+   "t0_btjd": 1603.740471565821,
+   "dur_h": 2.1119821461293924,
+   "depth_ppm": 463.8374541195534,
+   "depth_err_ppm": 35.35110834964356,
+   "odd_ppm": 564.2042227026502,
+   "even_ppm": 356.1291026223318,
+   "odd_even_sigma": 2.943203879662981,
+   "sec05_sigma": -9.81579087808773,
+   "max_other_phase_sigma": 10.43212029847413,
+   "min_other_phase_sigma": -11.132917819282266,
+   "n_transits": 58,
+   "single_event_max_frac": 0.04358568387202681,
+   "frac_events_positive": 0.8793103448275862,
+   "per_sector_ppm": [
+    [
+     11,
+     286,
+     109
+    ],
+    [
+     37,
+     644,
+     95
+    ],
+    [
+     38,
+     553,
+     86
+    ],
+    [
+     64,
+     447,
+     85
+    ],
+    [
+     99,
+     84,
+     89
+    ],
+    [
+     100,
+     660,
+     102
+    ],
+    [
+     101,
+     490,
+     88
+    ]
+   ],
+   "sector_chi2_red": 4.895655634661377,
+   "loso_min_sigma": 11.422453044981957,
+   "depth_by_window_ppm": {
+    "0.3": 396,
+    "0.8": 373,
+    "1.2": 410
+   },
+   "centroid_shift_max_sigma": 0.8539207260343868,
+   "dur_over_max_central": 2.255575584843469,
+   "rp_re": 0.4792227557692027,
+   "rotation_alias": true,
+   "flags": [
+    "comparable dip at another phase",
+    "comparable bump at another phase",
+    "sector-inconsistent depth",
+    "rotation alias",
+    "too long for orbit"
+   ]
+  },
+  {
+   "tic": 419692115,
+   "snr_white": 11.0959808918526,
+   "snr_red": 8.741729696853369,
+   "sde": 13.096506123584367,
+   "P": 1.2450506247856925,
+   "t0_btjd": 1602.1703579344176,
+   "dur_h": 1.6152008105327902,
+   "depth_ppm": 505.3738737806719,
+   "depth_err_ppm": 27.424989519523887,
+   "odd_ppm": 500.76130845058304,
+   "even_ppm": 510.15853430870396,
+   "odd_even_sigma": 0.17137110525250757,
+   "sec05_sigma": 12.690552169325434,
+   "max_other_phase_sigma": 16.090340830908076,
+   "min_other_phase_sigma": -16.87431511213937,
+   "n_transits": 120,
+   "single_event_max_frac": 0.028439809243272444,
+   "frac_events_positive": 0.9,
+   "per_sector_ppm": [
+    [
+     11,
+     399,
+     86
+    ],
+    [
+     37,
+     576,
+     75
+    ],
+    [
+     38,
+     561,
+     66
+    ],
+    [
+     64,
+     457,
+     65
+    ],
+    [
+     99,
+     285,
+     81
+    ],
+    [
+     100,
+     754,
+     70
+    ],
+    [
+     101,
+     422,
+     71
+    ]
+   ],
+   "sector_chi2_red": 4.179524497249413,
+   "loso_min_sigma": 15.485820414798583,
+   "depth_by_window_ppm": {
+    "0.3": 432,
+    "0.8": 397,
+    "1.2": 448
+   },
+   "centroid_shift_max_sigma": 1.1668488832171309,
+   "dur_over_max_central": 2.2603986298149588,
+   "rp_re": 0.5002198461981427,
+   "rotation_alias": false,
+   "flags": [
+    "secondary",
+    "comparable dip at another phase",
+    "comparable bump at another phase",
+    "sector-inconsistent depth",
+    "too long for orbit"
+   ]
+  },
+  {
+   "tic": 190138951,
+   "snr_white": 8.155344563887091,
+   "snr_red": 7.057400523253207,
+   "sde": 9.77215681495904,
+   "P": 0.33083615770693703,
+   "t0_btjd": 1628.7319541043667,
+   "dur_h": 0.7940067784966489,
+   "depth_ppm": 463.91215305026844,
+   "depth_err_ppm": 41.299698378362976,
+   "odd_ppm": 464.590181257234,
+   "even_ppm": 463.254382238985,
+   "odd_even_sigma": 0.016173883663850645,
+   "sec05_sigma": 8.467057480632306,
+   "max_other_phase_sigma": 8.467057480632306,
+   "min_other_phase_sigma": -10.153619329972411,
+   "n_transits": 343,
+   "single_event_max_frac": 0.015475513180943602,
+   "frac_events_positive": 0.6938775510204082,
+   "per_sector_ppm": [
+    [
+     12,
+     771,
+     90
+    ],
+    [
+     38,
+     722,
+     94
+    ],
+    [
+     65,
+     237,
+     86
+    ],
+    [
+     102,
+     382,
+     101
+    ],
+    [
+     103,
+     227,
+     87
+    ]
+   ],
+   "sector_chi2_red": 8.553915639638333,
+   "loso_min_sigma": 8.52423159650932,
+   "depth_by_window_ppm": {
+    "0.3": 466,
+    "0.8": 423,
+    "1.2": 444
+   },
+   "centroid_shift_max_sigma": 0.4212799411260704,
+   "dur_over_max_central": 2.2896566161895993,
+   "rp_re": 0.30658078344375583,
+   "rotation_alias": true,
+   "flags": [
+    "secondary",
+    "comparable dip at another phase",
+    "comparable bump at another phase",
+    "sector-inconsistent depth",
+    "rotation alias",
+    "too long for orbit"
+   ]
+  }
+ ]
+}
