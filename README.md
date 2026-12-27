@@ -1,18 +1,39 @@
 ![rpinho/space: Gaia DR4, Exoplanets, Multi-Star Systems & Astrophysics](assets/social_preview.png)
 
-# planet-hunt: ESA Gaia DR4 Multi-Star / Dark-Companion Screening & NASA TESS Transit Pipeline
+# space: ESA Gaia DR4, ESO, GALAH & NASA TESS Open-Science Astronomy Hub
 
-Part of my AI-for-science work: [biology](https://github.com/rpinho/ai-biology) ·
-[math](https://github.com/rpinho/math-certificates) · [physics](https://github.com/rpinho/ai-physics) ·
+Part of my AI-for-science work: [biology](https://github.com/rpinho/biology) ·
+[math](https://github.com/rpinho/math) · [physics](https://github.com/rpinho/physics) ·
+[earth](https://github.com/rpinho/earth) · [ocean](https://github.com/rpinho/ocean) ·
+[aliens](https://github.com/rpinho/aliens) ·
 [Interactive 3D Orbit Explorer](https://rpinho.github.io/planet-hunt/)
+
+## Indexed Astronomy & Space Studies (12 Standalone Releases)
+
+All existing standalone repositories remain live at their original URLs so published links, Skydex PRs, and Zenodo DOIs stay intact. Going forward, new astronomy and space studies will be added as subfolders inside `rpinho/space`.
+
+| Repository | Summary |
+|---|---|
+| [`galah-przybylski-analogs-2026`](https://github.com/rpinho/galah-przybylski-analogs-2026) | Seven refereed Przybylski's Star analogs in GALAH DR3/DR4 1D HERMES spectra and Gaia DR4 (3 novel Skydex targets + 4 held-out PR #1712 peers). |
+| [`gaia-dr4-accreted-halo-planets-2026`](https://github.com/rpinho/gaia-dr4-accreted-halo-planets-2026) | Gaia DR4 x TESS 6D kinematic and transit-vetting census of accreted-halo planet candidates. |
+| [`gaia-dr4-runaway-stars-2026`](https://github.com/rpinho/gaia-dr4-runaway-stars-2026) | Full-sky Gaia DR4 6D kinematic sweep for unreported unbound runaway and hypervelocity stars. |
+| [`gaia-dr4-ellipsoidal-ns-2026`](https://github.com/rpinho/gaia-dr4-ellipsoidal-ns-2026) | Two bright (`G = 11.5`) Gaia DR4 x TESS non-eclipsing ellipsoidal dark compact-companion candidates (`TIC 435074133` & `TIC 100518083`). |
+| [`rsg-great-dimmings-2026`](https://github.com/rpinho/rsg-great-dimmings-2026) | Two unreported Betelgeuse-like episodic Great Dimmings in confirmed Red Supergiants (`2MASS J01340055+3029508` in M33 & `SV* HV 5961` in LMC). |
+| [`gaia-dr4-switching-orbits`](https://github.com/rpinho/gaia-dr4-switching-orbits) | Switching periodic orbits (hypothetical test particles, elliptic restricted three-body problem) across Gaia DR4 binaries; idea by Shane Ross. |
+| [`ucac2-9255556-peer-check-2026`](https://github.com/rpinho/ucac2-9255556-peer-check-2026) | Friendly, pre-registered independent blind peer verification of UCAC2 9255556 (`Gaia DR3 6077537779376095104` / `TIC 15530449`). |
+| [`grb-251115a-251214b-lensing-check`](https://github.com/rpinho/grb-251115a-251214b-lensing-check) | Independent gamma-ray check of the Skydex lensed-GRB claim (`GRB 251115A / 251214B`): ~3.6 sigma under a frozen rule, three blind referee rounds. |
+| [`gaia-dr4-dark-companion-scorecard`](https://github.com/rpinho/gaia-dr4-dark-companion-scorecard) | Scorecard for the 84 Gaia DR4 dark-companion (WD/NS/BH) claims posted on Skydex in the first week: 35 survive the amended battery, 18 with the type secure. |
+| [`paradigma-candidates-check`](https://github.com/rpinho/paradigma-candidates-check) | Independent, pre-registered check of three Paradigma 'Mapping the Universe' astronomy candidates (TESS, ZTF, Gaia DR4), with three blind referee rounds. |
+| [`exotic-star-multiples-2026`](https://github.com/rpinho/exotic-star-multiples-2026) | 18 hidden multi-star systems in Gaia DR4, including a 6-to-8 star system (`PM J10251-3245`) 184 light-years away. Blind AI referee ACCEPT, Zenodo [`10.5281/zenodo.25075218`](https://doi.org/10.5281/zenodo.25075218). |
+| [`eso-planet-eating-twins-2026`](https://github.com/rpinho/eso-planet-eating-twins-2026) | High-resolution ESO Phase 3 differential spectroscopy survey identifying chemically contrastive wide binary `TYC 6068-1392-1 / TYC 6068-1401-1`. |
 
 ## December 2026: ESA Gaia DR4 Discoveries (Unrefereed Open-Science Candidates)
 
 Interactive 3D Keplerian explorer for all three systems: **[rpinho.github.io/planet-hunt](https://rpinho.github.io/planet-hunt/)**
 
-- **`SDSS J023012.18-010106.8` (429 ly):** Uncataloged 5-star `((Aa+Ab)+Ac)+(Ba+Bb)` hierarchical quintuple (`15.06 d` inner wobble nested inside a `3.82 yr` triple, paired with a `307 d` eccentric binary; `11.8x` Mardling & Aarseth stability margin; `0/500` quasar null-control FPR). [Code, TAP receipts & referee audit (`gaia-dr4-wave3-quintuple`)](https://github.com/rpinho/planet-hunt/tree/gaia-dr4-wave3-quintuple/gaia_dr4/wave3_quintuple) · [Independent Gaia DR4 DataLink verification by @EmptySpaceLab](https://github.com/rubleseth/gaia-dr4-quintuple-verification).
-- **`Gaia DR4 7785921009746688` (896 ly):** Dark `1.395 ± 0.058 M☉` compact companion candidate (`e = 0.7288`, `P = 1,761.2 d`, `fluxratio = 0.020`) orbiting a `1.12 M☉` G-star. [Code & referee audit (`gaia-dr4-wave6-ns-and-quintuple`)](https://github.com/rpinho/planet-hunt/tree/gaia-dr4-wave6-ns-and-quintuple/gaia_dr4/wave6_ns_and_quintuple).
-- **`LDS 690` (193 ly):** Five-star `(2+1)+2` red-dwarf quintuple previously cataloged as a 2-star visual pair. [Code & referee audit (`gaia-dr4-wave6-ns-and-quintuple`)](https://github.com/rpinho/planet-hunt/tree/gaia-dr4-wave6-ns-and-quintuple/gaia_dr4/wave6_ns_and_quintuple).
+- **`SDSS J023012.18-010106.8` (429 ly):** Uncataloged 5-star `((Aa+Ab)+Ac)+(Ba+Bb)` hierarchical quintuple (`15.06 d` inner wobble nested inside a `3.82 yr` triple, paired with a `307 d` eccentric binary; `11.8x` Mardling & Aarseth stability margin; `0/500` quasar null-control FPR). [Code, TAP receipts & referee audit (`gaia-dr4-wave3-quintuple`)](https://github.com/rpinho/space/tree/gaia-dr4-wave3-quintuple/gaia_dr4/wave3_quintuple) · [Independent Gaia DR4 DataLink verification by @EmptySpaceLab](https://github.com/rubleseth/gaia-dr4-quintuple-verification).
+- **`Gaia DR4 7785921009746688` (896 ly):** Dark `1.395 ± 0.058 M☉` compact companion candidate (`e = 0.7288`, `P = 1,761.2 d`, `fluxratio = 0.020`) orbiting a `1.12 M☉` G-star. [Code & referee audit (`gaia-dr4-wave6-ns-and-quintuple`)](https://github.com/rpinho/space/tree/gaia-dr4-wave6-ns-and-quintuple/gaia_dr4/wave6_ns_and_quintuple).
+- **`LDS 690` (193 ly):** Five-star `(2+1)+2` red-dwarf quintuple previously cataloged as a 2-star visual pair. [Code & referee audit (`gaia-dr4-wave6-ns-and-quintuple`)](https://github.com/rpinho/space/tree/gaia-dr4-wave6-ns-and-quintuple/gaia_dr4/wave6_ns_and_quintuple).
 
 ---
 
@@ -43,7 +64,7 @@ Start with the [short retro](RETRO.md): what we did, what broke, what I would do
 ## Setup
 
 ```bash
-git clone https://github.com/rpinho/planet-hunt && cd planet-hunt
+git clone https://github.com/rpinho/space && cd space
 uv venv --python 3.12 .venv
 uv pip install --python .venv/bin/python -r requirements.txt
 ```
@@ -286,12 +307,12 @@ year-long orbits that TESS cannot reach.
 
 The kit is glue around other people's tools and archives:
 
-- [Eumemic](https://github.com/eumemic/exoplanets) (@dysmemic) — the open multi-sector TESS search over 4.04M stars and its public candidate table. Our overlap checks and novelty cross-match were done against it.
-- Pavel Rabtsevich (@p_rabtsevich) — the TIC 4206066 search that started the citizen-search wave ([preprint](https://doi.org/10.5281/zenodo.22967456)).
-- [lightkurve](https://lightkurve.github.io/lightkurve/) — TESS light-curve download, flattening and folding.
-- [astropy](https://www.astropy.org/) and its [BoxLeastSquares](https://docs.astropy.org/en/stable/api/astropy.timeseries.BoxLeastSquares.html) — the transit search itself: BLS periodogram, depth, duration.
-- [astroquery](https://astroquery.readthedocs.io/) against [MAST](https://archive.stsci.edu/) — light curves, TESScut FFI cutouts and TIC catalog queries.
-- [transitleastsquares](https://github.com/hippke/tls) — optional alternative search; installed, not used by default.
-- [ExoFOP-TESS](https://exofop.ipac.caltech.edu/tess/) TOI and CTOI tables, the [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/) and [exoplanet.eu](http://exoplanet.eu/) — the known-object cross-match behind every "is this new?" check.
+- [Eumemic](https://github.com/eumemic/exoplanets) (@dysmemic): the open multi-sector TESS search over 4.04M stars and its public candidate table. Our overlap checks and novelty cross-match were done against it.
+- Pavel Rabtsevich (@p_rabtsevich): the TIC 4206066 search that started the citizen-search wave ([preprint](https://doi.org/10.5281/zenodo.22967456)).
+- [lightkurve](https://lightkurve.github.io/lightkurve/): TESS light-curve download, flattening and folding.
+- [astropy](https://www.astropy.org/) and its [BoxLeastSquares](https://docs.astropy.org/en/stable/api/astropy.timeseries.BoxLeastSquares.html): the transit search itself (BLS periodogram, depth, duration).
+- [astroquery](https://astroquery.readthedocs.io/) against [MAST](https://archive.stsci.edu/): light curves, TESScut FFI cutouts and TIC catalog queries.
+- [transitleastsquares](https://github.com/hippke/tls): optional alternative search; installed, not used by default.
+- [ExoFOP-TESS](https://exofop.ipac.caltech.edu/tess/) TOI and CTOI tables, the [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/) and [exoplanet.eu](http://exoplanet.eu/): the known-object cross-match behind every "is this new?" check.
 - Method A (faint red dwarfs in full-frame images) follows [Mehran Jalali's thread](https://x.com/mehran__jalali/status/2108339123669111033), which also pointed at Method B.
-- Method B data: Trifonov et al. 2020, the HARPS RVBank ([arXiv:2001.05942](https://arxiv.org/abs/2001.05942); CDS J/A+A/636/A74) — SERVAL velocities of every public HARPS spectrum, nightly-zero-point corrected, with activity indicators — plus Perdelwitz et al. 2024 Ca II H&K R'HK ([arXiv:2311.12438](https://arxiv.org/abs/2311.12438)), fetched through VizieR.
+- Method B data: Trifonov et al. 2020, the HARPS RVBank ([arXiv:2001.05942](https://arxiv.org/abs/2001.05942); CDS J/A+A/636/A74), SERVAL velocities of every public HARPS spectrum, nightly-zero-point corrected, with activity indicators, plus Perdelwitz et al. 2024 Ca II H&K R'HK ([arXiv:2311.12438](https://arxiv.org/abs/2311.12438)), fetched through VizieR.
