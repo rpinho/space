@@ -1,3 +1,5 @@
+![rpinho/space: Gaia DR4, Exoplanets, Multi-Star Systems & Astrophysics](assets/social_preview.png)
+
 # planet-hunt: ESA Gaia DR4 Multi-Star / Dark-Companion Screening & NASA TESS Transit Pipeline
 
 Part of my AI-for-science work: [biology](https://github.com/rpinho/ai-biology) ·
