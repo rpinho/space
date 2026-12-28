@@ -1,8 +1,11 @@
 # Roots Exoplanet Hunt Wave 3 (2026-12-28)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25702687.svg)](https://doi.org/10.5281/zenodo.25702687)
+
 Circumbinary `SAP_FLUX` + QLP Adaptive-BLS multi-sector search over public NASA MAST HLSP QLP light curves, NASA TESSCut FFI cutouts, STScI TESS PRF models, Prsa et al. (2022) TESS eclipsing binaries, and MAST Gaia DR3.
 
 **Status:** Unrefereed candidate release (adversarial Blue/Red/Blind referee reports included in `court/`). Neither surviving candidate is a confirmed or validated exoplanet.
+**Zenodo Archive:** Version DOI [`10.5281/zenodo.25702687`](https://doi.org/10.5281/zenodo.25702687) (Concept DOI [`10.5281/zenodo.25702686`](https://doi.org/10.5281/zenodo.25702686), CC-BY-4.0)
 
 ## Key Results
 

@@ -1,7 +1,10 @@
 # Roots Exoplanet Hunt Wave 3 (2026-12-28): Circumbinary SAP + QLP Adaptive-BLS Multi-Sector Mega-Swarm
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25702687.svg)](https://doi.org/10.5281/zenodo.25702687)
+
 **Date:** 2026-12-28
 **Repository:** `rpinho/space/exoplanet_hunt_w3_2026`
+**Zenodo DOI:** [`10.5281/zenodo.25702687`](https://doi.org/10.5281/zenodo.25702687) (Concept DOI [`10.5281/zenodo.25702686`](https://doi.org/10.5281/zenodo.25702686))
 **Swarm Stack:** Native `$0` `claude-opus-5-6` (Blue Team) + `codex exec -m gpt-6.3-astra -c model_reasoning_effort="high"` (Red Team) + `claude-fable-5-2` (Blind Arbiter). Strictly `$0.00` OpenRouter spend.
 **Data Provenance:** 100% real public NASA MAST HLSP QLP FFI light curves, NASA TESSCut FFI cutouts, STScI TESS PRF models, Prsa et al. (2022) TESS Eclipsing Binary Catalog, MAST Gaia DR3, ExoFOP-TESS, NASA Exoplanet Archive, and arXiv API.
 **Publication Status:** Public unrefereed candidate release in `rpinho/space/exoplanet_hunt_w3_2026` (see `court/` for Blue/Red/Blind referee reports).
