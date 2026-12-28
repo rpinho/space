@@ -4,7 +4,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 R=Path(__file__).resolve().parents[1]; S=json.load(open(R/'results/sample.json'))
 def tap(url,q,**k):
-    r=requests.post(url,data=dict(REQUEST='doQuery',LANG='ADQL',FORMAT='csv',QUERY=q,**k),timeout=100); r.raise_for_status(); return pd.read_csv(io.StringIO(r.text))
+    r=requests.post(url,data=dict(REQUEST='doQuery',LANG='ADQL',FORMAT='csv',QUERY=q,**k),timeout=100); r.raise_for_status(); return pd.read_csv(io.StringIO(r.text),dtype={'source_id':str})
 GA='https://gea.esac.esa.int/tap-server/tap/sync'; SI='https://simbad.cds.unistra.fr/simbad/sim-tap/sync'
 def one(s):
     out=dict(tic=s['tic'])

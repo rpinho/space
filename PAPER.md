@@ -106,7 +106,7 @@ _Source: [round6-toi4342/runs/round6_toi4342_report.md](https://github.com/rpinh
 
 #### Verdict
 
-**18.908-d candidate ("d18"): STRONG CANDIDATE — not validated.**
+**18.908-d candidate ("d18"): STRONG CANDIDATE - not validated.**
 - The signal is real and periodic. Every one of the 10 TESS windows shows the transit at the predicted time. The S101 "null" from round 5 was a pipeline artifact, not missing signal.
 - It is on the target star to within about 11″. No Gaia neighbour can produce it.
 - The shape matches the star's density and is coplanar with planets b and c. The system is dynamically stable.
@@ -228,7 +228,7 @@ Fit: 2-min PDCSAP, 9 sectors, circular orbit, stellar-density prior ρ★ = 3.86
 | Instrument | Date | Filter | Contrast | File |
 |---|---|---|---|---|
 | Gemini-S/Zorro | 2021-07-23 | 832 nm | Δm = 4.7 at 0.1″, 5.9 at 0.5″, 6.1 at 1.15″ | `exofop/imaging/TOI4342I-ef20210723-832_sensitivity.dat` |
-| SOAR/HRCam | 2021-10-01 | I | — | PDF only. ExoFOP's "6.5 mag at 1″" summary is reached only at ~3″ on the plot. |
+| SOAR/HRCam | 2021-10-01 | I | - | PDF only. ExoFOP's "6.5 mag at 1″" summary is reached only at ~3″ on the plot. |
 
   - The Zorro curve was converted to `tri/zorro832.csv` and passed to TRICERATOPS with `filt=TESS`, since 832 nm sits inside the TESS band.
 - **SG1 ground-based light curves.** There are 8 LCO 1-m i′ observations (2021-05-30 to 2021-09-14), all on b or c. Data are in `exofop/tseries/` (51 files).
@@ -280,7 +280,7 @@ Fit: 2-min PDCSAP, 9 sectors, circular orbit, stellar-density prior ρ★ = 3.86
 | r ≤ 1.5 px | 1.06 ± 0.08 | 1.13 ± 0.10 |
 | r ≤ 2.5 px | 0.99 ± 0.09 | 1.04 ± 0.10 |
 | r ≤ 3.5 px | 0.92 ± 0.11 | 0.99 ± 0.13 |
-| Annulus | 0.58 ± 0.39 | — |
+| Annulus | 0.58 ± 0.39 | - |
 
   - A source off the target would show a shallower core and a deeper outer aperture. The candidate behaves like b and c. d2 behaves the same within its larger errors.
 - Plot: `plots/pixel_localisation.png`.

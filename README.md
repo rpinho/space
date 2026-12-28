@@ -6,7 +6,7 @@ Part of my AI-for-science work: [biology](https://github.com/rpinho/biology) ·
 [math](https://github.com/rpinho/math) · [physics](https://github.com/rpinho/physics) ·
 [earth](https://github.com/rpinho/earth) · [ocean](https://github.com/rpinho/ocean) ·
 [aliens](https://github.com/rpinho/aliens) ·
-[Interactive 3D Orbit Explorer](https://rpinho.github.io/planet-hunt/)
+[Interactive 3D Orbit Explorer](https://rpinho.github.io/space/)
 
 ## Indexed Astronomy & Space Studies (12 Standalone Releases)
 
@@ -29,7 +29,7 @@ All existing standalone repositories remain live at their original URLs so publi
 
 ## December 2026: ESA Gaia DR4 Discoveries (Unrefereed Open-Science Candidates)
 
-Interactive 3D Keplerian explorer for all three systems: **[rpinho.github.io/planet-hunt](https://rpinho.github.io/planet-hunt/)**
+Interactive 3D Keplerian explorer for all three systems: **[rpinho.github.io/space](https://rpinho.github.io/space/)**
 
 - **`SDSS J023012.18-010106.8` (429 ly):** Uncataloged 5-star `((Aa+Ab)+Ac)+(Ba+Bb)` hierarchical quintuple (`15.06 d` inner wobble nested inside a `3.82 yr` triple, paired with a `307 d` eccentric binary; `11.8x` Mardling & Aarseth stability margin; `0/500` quasar null-control FPR). [Code, TAP receipts & referee audit (`gaia-dr4-wave3-quintuple`)](https://github.com/rpinho/space/tree/gaia-dr4-wave3-quintuple/gaia_dr4/wave3_quintuple) · [Independent Gaia DR4 DataLink verification by @EmptySpaceLab](https://github.com/rubleseth/gaia-dr4-quintuple-verification).
 - **`Gaia DR4 7785921009746688` (896 ly):** Dark `1.395 ± 0.058 M☉` compact companion candidate (`e = 0.7288`, `P = 1,761.2 d`, `fluxratio = 0.020`) orbiting a `1.12 M☉` G-star. [Code & referee audit (`gaia-dr4-wave6-ns-and-quintuple`)](https://github.com/rpinho/space/tree/gaia-dr4-wave6-ns-and-quintuple/gaia_dr4/wave6_ns_and_quintuple).
