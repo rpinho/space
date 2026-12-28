@@ -1,0 +1,15 @@
+[
+  {
+    "tic": 71546916,
+    "verdict": "SURVIVOR",
+    "trigger": "mono_sap",
+    "Tmag": 8.87,
+    "p_bin": 9.8599,
+    "p_true": 9.86064,
+    "t0_dip": 3768.1988,
+    "p_dip": 0.0,
+    "dur_h": 7.5,
+    "dep_sap_ppm": 1025.7,
+    "step_ppm": 642.7
+  }
+]

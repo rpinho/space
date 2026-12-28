@@ -1,0 +1,313 @@
+{
+  "tic": 367824039,
+  "mode": "periodic",
+  "gaia_dr3_id": "5922509869683094016",
+  "ra": 260.626399,
+  "dec": -55.285807,
+  "Tmag": 10.307,
+  "Gmag": 10.733,
+  "Vmag_est": 10.88,
+  "Teff_K": 5972.0,
+  "logg": 4.335,
+  "R_star_Rsun": 1.18,
+  "M_star_Msun": 1.1,
+  "ruwe": 0.982,
+  "parallax_mas": 5.067,
+  "sectors_loaded": [
+    12,
+    39,
+    66,
+    93,
+    103,
+    104
+  ],
+  "n_sectors": 6,
+  "ephemeris": {
+    "period_d": 0.422807,
+    "t0_btjd": 1627.36512,
+    "t14_h": 1.319,
+    "t23_h": 0.504,
+    "t23_over_t14": 0.382,
+    "t_circ_max_h": 1.558,
+    "t14_over_tcirc_max": 0.85,
+    "trapezoid_depth_ppm": 566.5,
+    "det_depth_ppm": 536.9,
+    "sap_depth_ppm": 532.4,
+    "snr_nominal": 33.52,
+    "rp_undiluted_rearth": 3.06,
+    "rp_diluted_rearth": 3.16,
+    "odd_depth_ppm": 513.0,
+    "even_depth_ppm": 555.0,
+    "odd_even_sigma": 1.31,
+    "secondary_depth_ppm": -221.9,
+    "secondary_sigma": -13.83,
+    "positive_transits": "273/306"
+  },
+  "raw_pixel_extraction": {
+    "apertures": {
+      "r_1.5px": {
+        "depth_ppm": 483.9,
+        "se_ppm": 19.8,
+        "snr": 24.42,
+        "mad_ppm": 1452.3,
+        "positive_transits": "279/351"
+      },
+      "r_1.8px": {
+        "depth_ppm": 524.6,
+        "se_ppm": 20.2,
+        "snr": 26.0,
+        "mad_ppm": 1479.0,
+        "positive_transits": "283/351"
+      },
+      "r_2.2px": {
+        "depth_ppm": 553.0,
+        "se_ppm": 24.3,
+        "snr": 22.72,
+        "mad_ppm": 1783.6,
+        "positive_transits": "267/351"
+      },
+      "r_3.0px": {
+        "depth_ppm": 528.0,
+        "se_ppm": 36.1,
+        "snr": 14.64,
+        "mad_ppm": 2643.8,
+        "positive_transits": "250/351"
+      }
+    },
+    "depth_ratio_3p0_over_1p5": 1.09,
+    "background_check": {
+      "rim_bg_in_minus_oot_e_s_px": -0.16,
+      "rim_bg_mad_e_s_px": 3.14,
+      "rim_bg_shift_sigma": -3.65
+    }
+  },
+  "gaia_42arcsec_dilution": {
+    "dilution_factor": 1.0651,
+    "n_neighbors_42arcsec": 78,
+    "n_viable_neb_neighbors": 24,
+    "closest_viable_neighbors": [
+      {
+        "source_id": "5922509869677460608",
+        "ra": 260.62607,
+        "dec": -55.284782,
+        "sep_arcsec": 3.75,
+        "pa_deg": 349.6,
+        "dE_arcsec": -0.67,
+        "dN_arcsec": 3.69,
+        "Gmag": 18.204,
+        "bp_rp": 0.772,
+        "Vmag_est": 18.342,
+        "ruwe": 1.048,
+        "parallax_mas": 0.022,
+        "delta_G": 7.471,
+        "flux_ratio": 0.00103,
+        "req_neb_depth_pct": 58.75,
+        "neb_viable": true
+      },
+      {
+        "source_id": "5922509865375670656",
+        "ra": 260.619287,
+        "dec": -55.283962,
+        "sep_arcsec": 16.02,
+        "pa_deg": 294.5,
+        "dE_arcsec": -14.58,
+        "dN_arcsec": 6.64,
+        "Gmag": 17.392,
+        "bp_rp": 1.196,
+        "Vmag_est": 17.686,
+        "ruwe": 1.01,
+        "parallax_mas": 0.653,
+        "delta_G": 6.659,
+        "flux_ratio": 0.00217,
+        "req_neb_depth_pct": 27.81,
+        "neb_viable": true
+      },
+      {
+        "source_id": "5922509865368147072",
+        "ra": 260.62242,
+        "dec": -55.281839,
+        "sep_arcsec": 16.45,
+        "pa_deg": 330.3,
+        "dE_arcsec": -8.16,
+        "dN_arcsec": 14.29,
+        "Gmag": 17.664,
+        "bp_rp": 1.42,
+        "Vmag_est": 18.065,
+        "ruwe": 1.115,
+        "parallax_mas": -0.057,
+        "delta_G": 6.931,
+        "flux_ratio": 0.00169,
+        "req_neb_depth_pct": 35.73,
+        "neb_viable": true
+      },
+      {
+        "source_id": "5922509869683094144",
+        "ra": 260.620027,
+        "dec": -55.283027,
+        "sep_arcsec": 16.46,
+        "pa_deg": 307.5,
+        "dE_arcsec": -13.06,
+        "dN_arcsec": 10.01,
+        "Gmag": 16.019,
+        "bp_rp": 0.968,
+        "Vmag_est": 16.221,
+        "ruwe": 0.987,
+        "parallax_mas": 0.417,
+        "delta_G": 5.286,
+        "flux_ratio": 0.00768,
+        "req_neb_depth_pct": 7.85,
+        "neb_viable": true
+      },
+      {
+        "source_id": "5922512785946147968",
+        "ra": 260.61786,
+        "dec": -55.288329,
+        "sep_arcsec": 19.72,
+        "pa_deg": 242.6,
+        "dE_arcsec": -17.51,
+        "dN_arcsec": -9.08,
+        "Gmag": 18.156,
+        "bp_rp": 1.144,
+        "Vmag_est": 18.428,
+        "ruwe": 1.015,
+        "parallax_mas": 0.214,
+        "delta_G": 7.423,
+        "flux_ratio": 0.00107,
+        "req_neb_depth_pct": 56.2,
+        "neb_viable": true
+      },
+      {
+        "source_id": "5922509869677663488",
+        "ra": 260.631356,
+        "dec": -55.29093,
+        "sep_arcsec": 21.06,
+        "pa_deg": 151.1,
+        "dE_arcsec": 10.16,
+        "dN_arcsec": -18.44,
+        "Gmag": 18.196,
+        "bp_rp": 1.122,
+        "Vmag_est": 18.458,
+        "ruwe": 0.98,
+        "parallax_mas": 0.459,
+        "delta_G": 7.463,
+        "flux_ratio": 0.00103,
+        "req_neb_depth_pct": 58.31,
+        "neb_viable": true
+      },
+      {
+        "source_id": "5922509865368140928",
+        "ra": 260.633255,
+        "dec": -55.290826,
+        "sep_arcsec": 22.89,
+        "pa_deg": 142.1,
+        "dE_arcsec": 14.06,
+        "dN_arcsec": -18.07,
+        "Gmag": 17.613,
+        "bp_rp": 1.086,
+        "Vmag_est": 17.86,
+        "ruwe": 0.987,
+        "parallax_mas": 0.297,
+        "delta_G": 6.88,
+        "flux_ratio": 0.00177,
+        "req_neb_depth_pct": 34.09,
+        "neb_viable": true
+      },
+      {
+        "source_id": "5922509835323240192",
+        "ra": 260.628837,
+        "dec": -55.292299,
+        "sep_arcsec": 23.9,
+        "pa_deg": 167.9,
+        "dE_arcsec": 5.0,
+        "dN_arcsec": -23.37,
+        "Gmag": 18.752,
+        "bp_rp": 1.153,
+        "Vmag_est": 19.027,
+        "ruwe": 0.977,
+        "parallax_mas": 0.204,
+        "delta_G": 8.019,
+        "flux_ratio": 0.00062,
+        "req_neb_depth_pct": 97.31,
+        "neb_viable": true
+      }
+    ]
+  },
+  "prf_photocenter": {
+    "summary": {
+      "n_sectors_fit": 5,
+      "mean_delta_E_arcsec": -16.01,
+      "sem_delta_E_arcsec": 0.49,
+      "mean_delta_N_arcsec": 6.57,
+      "sem_delta_N_arcsec": 0.46,
+      "mean_dip_E_arcsec": -14.85,
+      "mean_dip_N_arcsec": 5.49,
+      "offset_arcsec": 17.31
+    },
+    "per_sector": [
+      {
+        "file": "tpf_367824039_s0012.fits",
+        "n_events": 58,
+        "oot_E_arcsec": -0.43,
+        "oot_N_arcsec": -1.33,
+        "dip_E_arcsec": -14.68,
+        "dip_N_arcsec": 6.34,
+        "delta_E_arcsec": -14.25,
+        "delta_N_arcsec": 7.67
+      },
+      {
+        "file": "tpf_367824039_s0039.fits",
+        "n_events": 62,
+        "oot_E_arcsec": -0.04,
+        "oot_N_arcsec": -0.05,
+        "dip_E_arcsec": -16.98,
+        "dip_N_arcsec": 6.71,
+        "delta_E_arcsec": -16.94,
+        "delta_N_arcsec": 6.76
+      },
+      {
+        "file": "tpf_367824039_s0066.fits",
+        "n_events": 62,
+        "oot_E_arcsec": 0.87,
+        "oot_N_arcsec": -0.87,
+        "dip_E_arcsec": -15.22,
+        "dip_N_arcsec": 5.17,
+        "delta_E_arcsec": -16.09,
+        "delta_N_arcsec": 6.05
+      },
+      {
+        "file": "tpf_367824039_s0093.fits",
+        "n_events": 55,
+        "oot_E_arcsec": 1.59,
+        "oot_N_arcsec": -3.06,
+        "dip_E_arcsec": -14.24,
+        "dip_N_arcsec": 4.22,
+        "delta_E_arcsec": -15.83,
+        "delta_N_arcsec": 7.28
+      },
+      {
+        "file": "tpf_367824039_s0103.fits",
+        "error": "503 Server Error: Service Temporarily Unavailable for url: https://archive.stsci.edu/missions/tess/models/prf_fitsfiles/start_s0004/cam2_ccd3/tess2019107181901-prf-2-3-row1025-col1580.fits"
+      },
+      {
+        "file": "tpf_367824039_s0104.fits",
+        "n_events": 53,
+        "oot_E_arcsec": 3.83,
+        "oot_N_arcsec": -0.1,
+        "dip_E_arcsec": -13.11,
+        "dip_N_arcsec": 5.01,
+        "delta_E_arcsec": -16.94,
+        "delta_N_arcsec": 5.11
+      }
+    ]
+  },
+  "prior_art": {
+    "exofop_toi": false,
+    "exofop_ctoi": false,
+    "exofop_tce": false,
+    "nea_confirmed": false,
+    "prsa_eb": false,
+    "arxiv_hits": 0,
+    "notes": ""
+  },
+  "diagnostic_plot": "plots/vet_TIC367824039.png"
+}

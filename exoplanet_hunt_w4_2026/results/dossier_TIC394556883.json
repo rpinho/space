@@ -1,0 +1,166 @@
+{
+  "tic": 394556883,
+  "mode": "periodic",
+  "gaia_dr3_id": "6404461447167544320",
+  "ra": 335.045882,
+  "dec": -64.826029,
+  "Tmag": 9.745,
+  "Gmag": 10.212,
+  "Vmag_est": 10.367,
+  "Teff_K": 5669.0,
+  "logg": 4.385,
+  "R_star_Rsun": 1.067,
+  "M_star_Msun": 1.007,
+  "ruwe": 1.008,
+  "parallax_mas": 7.858,
+  "sectors_loaded": [
+    1,
+    27,
+    28,
+    67,
+    68,
+    94,
+    95,
+    101,
+    102,
+    104
+  ],
+  "n_sectors": 10,
+  "ephemeris": {
+    "period_d": 34.9826029,
+    "t0_btjd": 1355.99109,
+    "t14_h": 3.534,
+    "t23_h": 3.057,
+    "t23_over_t14": 0.865,
+    "t_circ_max_h": 6.32,
+    "t14_over_tcirc_max": 0.56,
+    "trapezoid_depth_ppm": 401.4,
+    "det_depth_ppm": 383.6,
+    "sap_depth_ppm": 510.0,
+    "snr_nominal": 7.21,
+    "rp_undiluted_rearth": 2.33,
+    "rp_diluted_rearth": 2.33,
+    "odd_depth_ppm": 266.8,
+    "even_depth_ppm": 621.0,
+    "odd_even_sigma": 2.99,
+    "secondary_depth_ppm": -33.7,
+    "secondary_sigma": -0.96,
+    "positive_transits": "4/5"
+  },
+  "raw_pixel_extraction": {
+    "apertures": {
+      "r_1.5px": {
+        "depth_ppm": 564.1,
+        "se_ppm": 82.7,
+        "snr": 6.82,
+        "mad_ppm": 968.4,
+        "positive_transits": "4/4"
+      },
+      "r_1.8px": {
+        "depth_ppm": 253.8,
+        "se_ppm": 74.4,
+        "snr": 3.41,
+        "mad_ppm": 870.5,
+        "positive_transits": "4/4"
+      },
+      "r_2.2px": {
+        "depth_ppm": 108.7,
+        "se_ppm": 75.1,
+        "snr": 1.45,
+        "mad_ppm": 879.5,
+        "positive_transits": "4/4"
+      },
+      "r_3.0px": {
+        "depth_ppm": -31.4,
+        "se_ppm": 88.5,
+        "snr": -0.35,
+        "mad_ppm": 1036.0,
+        "positive_transits": "3/4"
+      }
+    },
+    "depth_ratio_3p0_over_1p5": -0.06,
+    "background_check": {
+      "rim_bg_in_minus_oot_e_s_px": -0.35,
+      "rim_bg_mad_e_s_px": 0.75,
+      "rim_bg_shift_sigma": -5.43
+    }
+  },
+  "gaia_42arcsec_dilution": {
+    "dilution_factor": 1.001,
+    "n_neighbors_42arcsec": 6,
+    "n_viable_neb_neighbors": 0,
+    "closest_viable_neighbors": []
+  },
+  "prf_photocenter": {
+    "summary": {
+      "n_sectors_fit": 4,
+      "mean_delta_E_arcsec": -3.61,
+      "sem_delta_E_arcsec": 6.85,
+      "mean_delta_N_arcsec": -1.08,
+      "sem_delta_N_arcsec": 3.74,
+      "mean_dip_E_arcsec": -3.66,
+      "mean_dip_N_arcsec": -2.63,
+      "offset_arcsec": 3.77
+    },
+    "per_sector": [
+      {
+        "file": "tpf_394556883_s0068.fits",
+        "n_events": 1,
+        "oot_E_arcsec": -0.03,
+        "oot_N_arcsec": -2.12,
+        "dip_E_arcsec": -20.37,
+        "dip_N_arcsec": 7.09,
+        "delta_E_arcsec": -20.35,
+        "delta_N_arcsec": 9.21
+      },
+      {
+        "file": "tpf_394556883_s0094.fits",
+        "n_events": 1,
+        "oot_E_arcsec": -1.96,
+        "oot_N_arcsec": -1.33,
+        "dip_E_arcsec": 10.69,
+        "dip_N_arcsec": -9.63,
+        "delta_E_arcsec": 12.65,
+        "delta_N_arcsec": -8.3
+      },
+      {
+        "file": "tpf_394556883_s0095.fits",
+        "error": "no_clean_events"
+      },
+      {
+        "file": "tpf_394556883_s0101.fits",
+        "n_events": 1,
+        "oot_E_arcsec": 0.93,
+        "oot_N_arcsec": -1.21,
+        "dip_E_arcsec": 0.64,
+        "dip_N_arcsec": -5.5,
+        "delta_E_arcsec": -0.29,
+        "delta_N_arcsec": -4.28
+      },
+      {
+        "file": "tpf_394556883_s0102.fits",
+        "error": "operands could not be broadcast together with shapes (33,33) (117,117) "
+      },
+      {
+        "file": "tpf_394556883_s0104.fits",
+        "n_events": 1,
+        "oot_E_arcsec": 0.84,
+        "oot_N_arcsec": -1.54,
+        "dip_E_arcsec": -5.61,
+        "dip_N_arcsec": -2.47,
+        "delta_E_arcsec": -6.46,
+        "delta_N_arcsec": -0.94
+      }
+    ]
+  },
+  "prior_art": {
+    "exofop_toi": false,
+    "exofop_ctoi": false,
+    "exofop_tce": false,
+    "nea_confirmed": false,
+    "prsa_eb": false,
+    "arxiv_hits": 0,
+    "notes": ""
+  },
+  "diagnostic_plot": "plots/vet_TIC394556883.png"
+}

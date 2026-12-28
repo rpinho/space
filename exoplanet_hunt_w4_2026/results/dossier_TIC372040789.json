@@ -1,0 +1,205 @@
+{
+  "tic": 372040789,
+  "mode": "periodic",
+  "gaia_dr3_id": "6424863538258126336",
+  "ra": 309.609366,
+  "dec": -67.176062,
+  "Tmag": 10.348,
+  "Gmag": 10.799,
+  "Vmag_est": 10.961,
+  "Teff_K": 5387.1,
+  "logg": 4.27,
+  "R_star_Rsun": 1.17,
+  "M_star_Msun": 0.93,
+  "ruwe": 0.865,
+  "parallax_mas": 6.142,
+  "sectors_loaded": [
+    13,
+    27,
+    67,
+    102,
+    103,
+    104
+  ],
+  "n_sectors": 6,
+  "ephemeris": {
+    "period_d": 10.2668229,
+    "t0_btjd": 1661.73641,
+    "t14_h": 2.991,
+    "t23_h": 0.642,
+    "t23_over_t14": 0.215,
+    "t_circ_max_h": 4.728,
+    "t14_over_tcirc_max": 0.63,
+    "trapezoid_depth_ppm": 671.6,
+    "det_depth_ppm": 411.5,
+    "sap_depth_ppm": 463.1,
+    "snr_nominal": 9.53,
+    "rp_undiluted_rearth": 3.31,
+    "rp_diluted_rearth": 3.35,
+    "odd_depth_ppm": 434.3,
+    "even_depth_ppm": 380.0,
+    "odd_even_sigma": 0.61,
+    "secondary_depth_ppm": -15.6,
+    "secondary_sigma": -0.35,
+    "positive_transits": "13/13"
+  },
+  "raw_pixel_extraction": {
+    "apertures": {
+      "r_1.5px": {
+        "depth_ppm": 420.2,
+        "se_ppm": 50.3,
+        "snr": 8.36,
+        "mad_ppm": 1157.7,
+        "positive_transits": "13/15"
+      },
+      "r_1.8px": {
+        "depth_ppm": 549.5,
+        "se_ppm": 50.9,
+        "snr": 10.79,
+        "mad_ppm": 1171.9,
+        "positive_transits": "13/15"
+      },
+      "r_2.2px": {
+        "depth_ppm": 577.6,
+        "se_ppm": 56.0,
+        "snr": 10.31,
+        "mad_ppm": 1290.0,
+        "positive_transits": "13/15"
+      },
+      "r_3.0px": {
+        "depth_ppm": 407.6,
+        "se_ppm": 76.9,
+        "snr": 5.3,
+        "mad_ppm": 1769.9,
+        "positive_transits": "13/15"
+      }
+    },
+    "depth_ratio_3p0_over_1p5": 0.97,
+    "background_check": {
+      "rim_bg_in_minus_oot_e_s_px": -0.05,
+      "rim_bg_mad_e_s_px": 2.83,
+      "rim_bg_shift_sigma": -0.44
+    }
+  },
+  "gaia_42arcsec_dilution": {
+    "dilution_factor": 1.0269,
+    "n_neighbors_42arcsec": 7,
+    "n_viable_neb_neighbors": 3,
+    "closest_viable_neighbors": [
+      {
+        "source_id": "6424863538258126336",
+        "ra": 309.608926,
+        "dec": -67.175994,
+        "sep_arcsec": 0.66,
+        "pa_deg": 291.9,
+        "dE_arcsec": -0.61,
+        "dN_arcsec": 0.25,
+        "Gmag": 10.799,
+        "bp_rp": 0.85,
+        "Vmag_est": 10.961,
+        "ruwe": 0.865,
+        "parallax_mas": 6.142,
+        "delta_G": 0.0,
+        "flux_ratio": 1.0,
+        "req_neb_depth_pct": 0.07,
+        "neb_viable": true
+      },
+      {
+        "source_id": "6424863538257263360",
+        "ra": 309.622049,
+        "dec": -67.175664,
+        "sep_arcsec": 17.77,
+        "pa_deg": 85.4,
+        "dE_arcsec": 17.71,
+        "dN_arcsec": 1.43,
+        "Gmag": 14.832,
+        "bp_rp": 0.864,
+        "Vmag_est": 14.999,
+        "ruwe": 0.98,
+        "parallax_mas": 0.66,
+        "delta_G": 4.033,
+        "flux_ratio": 0.02437,
+        "req_neb_depth_pct": 2.83,
+        "neb_viable": true
+      },
+      {
+        "source_id": "6424863469537786368",
+        "ra": 309.622638,
+        "dec": -67.182082,
+        "sep_arcsec": 28.52,
+        "pa_deg": 139.5,
+        "dE_arcsec": 18.53,
+        "dN_arcsec": -21.67,
+        "Gmag": 17.794,
+        "bp_rp": 1.731,
+        "Vmag_est": 18.369,
+        "ruwe": 0.985,
+        "parallax_mas": 0.787,
+        "delta_G": 6.995,
+        "flux_ratio": 0.00159,
+        "req_neb_depth_pct": 43.31,
+        "neb_viable": true
+      }
+    ]
+  },
+  "prf_photocenter": {
+    "summary": {
+      "n_sectors_fit": 2,
+      "mean_delta_E_arcsec": 18.49,
+      "sem_delta_E_arcsec": 1.99,
+      "mean_delta_N_arcsec": -1.48,
+      "sem_delta_N_arcsec": 3.4,
+      "mean_dip_E_arcsec": 18.32,
+      "mean_dip_N_arcsec": -1.54,
+      "offset_arcsec": 18.55
+    },
+    "per_sector": [
+      {
+        "file": "tpf_372040789_s0013.fits",
+        "n_events": 2,
+        "oot_E_arcsec": -1.31,
+        "oot_N_arcsec": 0.11,
+        "dip_E_arcsec": 19.16,
+        "dip_N_arcsec": -4.77,
+        "delta_E_arcsec": 20.48,
+        "delta_N_arcsec": -4.87
+      },
+      {
+        "file": "tpf_372040789_s0027.fits",
+        "error": "503 Server Error: Service Temporarily Unavailable for url: https://archive.stsci.edu/missions/tess/models/prf_fitsfiles/start_s0004/cam2_ccd1/tess2019107181901-prf-2-1-row1025-col1580.fits"
+      },
+      {
+        "file": "tpf_372040789_s0067.fits",
+        "error": "503 Server Error: Service Temporarily Unavailable for url: https://archive.stsci.edu/missions/tess/models/prf_fitsfiles/start_s0004/cam2_ccd1/tess2019107181901-prf-2-1-row2048-col1580.fits"
+      },
+      {
+        "file": "tpf_372040789_s0102.fits",
+        "error": "503 Server Error: Service Temporarily Unavailable for url: https://archive.stsci.edu/missions/tess/models/prf_fitsfiles/start_s0004/cam3_ccd4/"
+      },
+      {
+        "file": "tpf_372040789_s0103.fits",
+        "error": "503 Server Error: Service Temporarily Unavailable for url: https://archive.stsci.edu/missions/tess/models/prf_fitsfiles/start_s0004/cam3_ccd1/tess2019107181901-prf-3-1-row1025-col2092.fits"
+      },
+      {
+        "file": "tpf_372040789_s0104.fits",
+        "n_events": 2,
+        "oot_E_arcsec": 0.97,
+        "oot_N_arcsec": -0.24,
+        "dip_E_arcsec": 17.48,
+        "dip_N_arcsec": 1.69,
+        "delta_E_arcsec": 16.5,
+        "delta_N_arcsec": 1.92
+      }
+    ]
+  },
+  "prior_art": {
+    "exofop_toi": false,
+    "exofop_ctoi": false,
+    "exofop_tce": false,
+    "nea_confirmed": false,
+    "prsa_eb": false,
+    "arxiv_hits": 0,
+    "notes": ""
+  },
+  "diagnostic_plot": "plots/vet_TIC372040789.png"
+}

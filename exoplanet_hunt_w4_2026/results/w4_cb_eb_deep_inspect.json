@@ -1,0 +1,130 @@
+[
+  {
+    "tic": 99013269,
+    "verdict": "REJECT",
+    "reason": "weak_or_negative_sap_depth(-80ppm)"
+  },
+  {
+    "tic": 160648169,
+    "verdict": "REJECT",
+    "reason": "inconsistent_periodic_events(4/8)"
+  },
+  {
+    "tic": 13092260,
+    "verdict": "REJECT",
+    "reason": "asymmetric_step_or_ramp(step=1595ppm,dep=826ppm)"
+  },
+  {
+    "tic": 363326796,
+    "verdict": "REJECT",
+    "reason": "asymmetric_step_or_ramp(step=10164ppm,dep=7726ppm)"
+  },
+  {
+    "tic": 145586291,
+    "verdict": "REJECT",
+    "reason": "weak_or_negative_sap_depth(-297ppm)"
+  },
+  {
+    "tic": 165976940,
+    "verdict": "REJECT",
+    "reason": "asymmetric_step_or_ramp(step=9157ppm,dep=2071ppm)"
+  },
+  {
+    "tic": 342010156,
+    "verdict": "REJECT",
+    "reason": "weak_or_negative_sap_depth(-13538ppm)"
+  },
+  {
+    "tic": 353129911,
+    "verdict": "REJECT",
+    "reason": "weak_or_negative_sap_depth(-585ppm)"
+  },
+  {
+    "tic": 50528312,
+    "verdict": "REJECT",
+    "reason": "inconsistent_periodic_events(4/6)"
+  },
+  {
+    "tic": 231010756,
+    "verdict": "REJECT",
+    "reason": "weak_or_negative_sap_depth(-24ppm)"
+  },
+  {
+    "tic": 16703161,
+    "verdict": "REJECT",
+    "reason": "asymmetric_step_or_ramp(step=1386ppm,dep=1655ppm)"
+  },
+  {
+    "tic": 22390773,
+    "verdict": "REJECT",
+    "reason": "asymmetric_step_or_ramp(step=3312ppm,dep=2843ppm)"
+  },
+  {
+    "tic": 16805617,
+    "verdict": "REJECT",
+    "reason": "broad_rotational_modulation(wing=1423ppm,dep=1021ppm)"
+  },
+  {
+    "tic": 348759510,
+    "verdict": "REJECT",
+    "reason": "weak_or_negative_sap_depth(-12ppm)"
+  },
+  {
+    "tic": 72782654,
+    "verdict": "REJECT",
+    "reason": "weak_or_negative_sap_depth(-4958ppm)"
+  },
+  {
+    "tic": 191933664,
+    "verdict": "REJECT",
+    "reason": "asymmetric_step_or_ramp(step=1324ppm,dep=1408ppm)"
+  },
+  {
+    "tic": 71546916,
+    "verdict": "SURVIVOR",
+    "trigger": "mono_sap",
+    "Tmag": 8.87,
+    "p_bin": 9.8599,
+    "p_true": 9.86064,
+    "t0_dip": 3768.1988,
+    "p_dip": 0.0,
+    "dur_h": 7.5,
+    "dep_sap_ppm": 1025.7,
+    "step_ppm": 642.7
+  },
+  {
+    "tic": 98064760,
+    "verdict": "REJECT",
+    "reason": "weak_or_negative_sap_depth(463ppm)"
+  },
+  {
+    "tic": 278706358,
+    "verdict": "REJECT",
+    "reason": "weak_or_negative_sap_depth(-799ppm)"
+  },
+  {
+    "tic": 150251466,
+    "verdict": "REJECT",
+    "reason": "prsa_period_error_true_binary_eclipse(P_cat=12.3876,P_true=12.3885,err=0.01%,ph_true=0.502)"
+  },
+  {
+    "tic": 55489734,
+    "verdict": "REJECT",
+    "reason": "weak_or_negative_sap_depth(272ppm)"
+  },
+  {
+    "tic": 459278502,
+    "verdict": "REJECT",
+    "reason": "asymmetric_step_or_ramp(step=13642ppm,dep=7571ppm)"
+  },
+  {
+    "tic": 252791409,
+    "verdict": "REJECT",
+    "reason": "weak_or_negative_sap_depth(-59ppm)"
+  },
+  {
+    "tic": 196433833,
+    "verdict": "REJECT",
+    "reason": "weak_or_negative_sap_depth(282ppm)"
+  }
+]
