@@ -1,0 +1,16 @@
+{
+  "benchmark_tic": 124102183,
+  "baseline_d": 49.32,
+  "p_injected_d": 14.995993,
+  "dur_h": 1.92,
+  "depth_ppm": 800,
+  "n_grid_wave2_coarse": 3500,
+  "n_grid_wave3_adaptive": 118892,
+  "snr_exact_true_period": 19.56,
+  "snr_wave2_coarse": 14.89,
+  "p_wave2_coarse": 7.49254,
+  "snr_wave3_adaptive": 19.45,
+  "p_wave3_adaptive": 14.99524,
+  "recovery_fraction_wave2": 0.761,
+  "recovery_fraction_wave3": 0.994
+}

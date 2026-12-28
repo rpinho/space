@@ -1,0 +1,111 @@
+{
+  "tic": 197887879,
+  "mode": "cb",
+  "gaia_dr3_id": "4731308799016928128",
+  "ra": 57.385108,
+  "dec": -55.348746,
+  "Tmag": 9.328,
+  "Gmag": 10.377,
+  "Vmag_est": 10.466,
+  "Teff_K": -1.0,
+  "logg": -1.0,
+  "R_star_Rsun": -1.0,
+  "M_star_Msun": -1.0,
+  "ruwe": 1.379,
+  "parallax_mas": 3.323,
+  "sectors_loaded": [
+    30,
+    69,
+    96
+  ],
+  "n_sectors": 3,
+  "ephemeris": {
+    "period_d": 0.0,
+    "t0_btjd": 2168.1456,
+    "t14_h": 3.0,
+    "t23_h": NaN,
+    "t23_over_t14": NaN,
+    "trapezoid_depth_ppm": 2000.0,
+    "det_depth_ppm": NaN,
+    "sap_depth_ppm": NaN,
+    "snr_nominal": NaN,
+    "rp_undiluted_rearth": -4.88,
+    "rp_diluted_rearth": -7.17,
+    "odd_depth_ppm": NaN,
+    "even_depth_ppm": NaN,
+    "odd_even_sigma": NaN,
+    "secondary_depth_ppm": NaN,
+    "secondary_sigma": NaN,
+    "positive_transits": "1/1"
+  },
+  "gaia_42arcsec_dilution": {
+    "dilution_factor": 2.1598,
+    "n_neighbors_42arcsec": 2,
+    "n_viable_neb_neighbors": 2,
+    "closest_viable_neighbors": [
+      {
+        "source_id": "4731308799016928128",
+        "ra": 57.384885,
+        "dec": -55.349032,
+        "sep_arcsec": 1.13,
+        "pa_deg": 203.9,
+        "dE_arcsec": -0.46,
+        "dN_arcsec": -1.03,
+        "Gmag": 10.377,
+        "bp_rp": 0.583,
+        "Vmag_est": 10.466,
+        "ruwe": 1.379,
+        "parallax_mas": 3.323,
+        "delta_G": 0.0,
+        "flux_ratio": 1.0,
+        "req_neb_depth_pct": 0.2,
+        "neb_viable": true
+      },
+      {
+        "source_id": "4731308794721190912",
+        "ra": 57.385383,
+        "dec": -55.348453,
+        "sep_arcsec": 1.2,
+        "pa_deg": 28.1,
+        "dE_arcsec": 0.56,
+        "dN_arcsec": 1.06,
+        "Gmag": 10.216,
+        "bp_rp": 0.632,
+        "Vmag_est": 10.316,
+        "ruwe": 1.225,
+        "parallax_mas": 3.286,
+        "delta_G": -0.161,
+        "flux_ratio": 1.15985,
+        "req_neb_depth_pct": 0.17,
+        "neb_viable": true
+      }
+    ]
+  },
+  "prf_photocenter": {
+    "summary": {},
+    "per_sector": [
+      {
+        "file": "tpf_197887879_s0030.fits",
+        "error": "no_transit_in_tpf"
+      },
+      {
+        "file": "tpf_197887879_s0069.fits",
+        "error": "no_transit_in_tpf"
+      },
+      {
+        "file": "tpf_197887879_s0096.fits",
+        "error": "no_transit_in_tpf"
+      }
+    ]
+  },
+  "prior_art": {
+    "exofop_toi": false,
+    "exofop_ctoi": false,
+    "exofop_tce": false,
+    "nea_confirmed": false,
+    "prsa_eb": true,
+    "arxiv_hits": 0,
+    "notes": ""
+  },
+  "diagnostic_plot": "plots/vet_TIC197887879.png"
+}

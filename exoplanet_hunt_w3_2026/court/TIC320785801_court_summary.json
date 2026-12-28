@@ -1,0 +1,7 @@
+{
+  "tic": 320785801,
+  "verdict_line": "VERDICT: CONDITIONAL_CANDIDATE",
+  "blue_file": "court/TIC320785801_blue_opus56.md",
+  "red_file": "court/TIC320785801_red_astra.md",
+  "arbiter_file": "court/TIC320785801_arbiter_fable52.md"
+}

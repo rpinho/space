@@ -1,0 +1,37 @@
+[
+  {
+    "tic": 197887879,
+    "Tmag": 9.328,
+    "p_bin": 14.5286,
+    "n_sec": 4,
+    "mad_sap_ppm": 398.0,
+    "mad_det_ppm": 395.8,
+    "mono_sap_snr": 121.69,
+    "mono_sap_inv_snr": 6.28,
+    "mono_sap_depth_ppm": 11416.9,
+    "mono_sap_t0": 2168.1456,
+    "mono_sap_dur_h": 3.0,
+    "mono_det_snr": 122.55,
+    "bls_sap_snr": 128.11,
+    "bls_sap_inv_snr": 15.73,
+    "bls_sap_p": 15.1143,
+    "bls_sap_t0": 1412.455,
+    "bls_sap_dur_h": 3.65,
+    "bls_sap_depth_ppm": 6504.5,
+    "status": "ok",
+    "trigger": "mono_sap",
+    "diag": {
+      "d_sap": 11440.2,
+      "d_sml": 10975.1,
+      "d_lag": 11610.2,
+      "ph_dip": 0.127
+    },
+    "t0_dip": 2168.1456,
+    "dur_h_dip": 3.0,
+    "p_dip": 0.0,
+    "depth_clean_ppm": 11431.3,
+    "dist_edge_d": 1.73,
+    "step_frac": 0.01,
+    "n_deep": 16
+  }
+]

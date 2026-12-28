@@ -1,0 +1,156 @@
+{
+  "tic": 260128333,
+  "sectors_loaded": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    34
+  ],
+  "sap_transits": [
+    {
+      "sector": 6,
+      "t_expected": 1483.88,
+      "t_measured": 1483.86,
+      "dur_h": 7.5,
+      "n_in": 15,
+      "depth_ppm": 3468.4,
+      "snr": 14.77,
+      "blind_boxcar_recovered": true
+    },
+    {
+      "sector": 10,
+      "t_expected": 1579.06,
+      "t_measured": 1579.06,
+      "dur_h": 10.5,
+      "n_in": 20,
+      "depth_ppm": 2973.8,
+      "snr": 14.62,
+      "blind_boxcar_recovered": true
+    },
+    {
+      "sector": 34,
+      "t_expected": 2238.2,
+      "t_measured": 2238.19,
+      "dur_h": 10.5,
+      "n_in": 63,
+      "depth_ppm": 2515.3,
+      "snr": 19.79,
+      "blind_boxcar_recovered": true
+    }
+  ],
+  "det_transits": [
+    {
+      "sector": 6,
+      "t_expected": 1483.88,
+      "t_measured": 1483.94,
+      "dur_h": 7.5,
+      "n_in": 15,
+      "depth_ppm": 881.1,
+      "snr": 3.73,
+      "blind_boxcar_recovered": false
+    },
+    {
+      "sector": 10,
+      "t_expected": 1579.06,
+      "t_measured": 1579.27,
+      "dur_h": 10.5,
+      "n_in": 20,
+      "depth_ppm": 208.1,
+      "snr": 1.02,
+      "blind_boxcar_recovered": false
+    },
+    {
+      "sector": 34,
+      "t_expected": 2238.2,
+      "t_measured": 2237.91,
+      "dur_h": 10.5,
+      "n_in": 63,
+      "depth_ppm": 128.6,
+      "snr": 0.9,
+      "blind_boxcar_recovered": false
+    }
+  ],
+  "sap_mad_ppm": 909.7,
+  "det_mad_ppm": 914.5,
+  "sap_blind_peaks_top5": [
+    {
+      "snr": 20.62,
+      "t0": 2238.1955,
+      "dur_h": 10.5,
+      "depth_ppm": 2469.0,
+      "n_in": 63
+    },
+    {
+      "snr": 17.5,
+      "t0": 1644.4044,
+      "dur_h": 7.5,
+      "depth_ppm": 16475.7,
+      "n_in": 15
+    },
+    {
+      "snr": 15.77,
+      "t0": 1630.522,
+      "dur_h": 3.0,
+      "depth_ppm": 7439.8,
+      "n_in": 5
+    },
+    {
+      "snr": 14.64,
+      "t0": 1483.8784,
+      "dur_h": 7.5,
+      "depth_ppm": 3438.7,
+      "n_in": 15
+    },
+    {
+      "snr": 14.62,
+      "t0": 1579.06,
+      "dur_h": 10.5,
+      "depth_ppm": 2973.8,
+      "n_in": 20
+    }
+  ],
+  "det_blind_peaks_top5": [
+    {
+      "snr": 16.62,
+      "t0": 2249.1707,
+      "dur_h": 5.0,
+      "depth_ppm": 3528.3,
+      "n_in": 30
+    },
+    {
+      "snr": 16.29,
+      "t0": 1562.6644,
+      "dur_h": 7.5,
+      "depth_ppm": 3846.6,
+      "n_in": 15
+    },
+    {
+      "snr": 16.08,
+      "t0": 1547.9254,
+      "dur_h": 7.5,
+      "depth_ppm": 3796.1,
+      "n_in": 15
+    },
+    {
+      "snr": 15.96,
+      "t0": 1641.9936,
+      "dur_h": 3.0,
+      "depth_ppm": 11333.6,
+      "n_in": 6
+    },
+    {
+      "snr": 15.61,
+      "t0": 1445.6932,
+      "dur_h": 10.5,
+      "depth_ppm": 3114.9,
+      "n_in": 21
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,166 @@
+[
+  [
+    458199516,
+    "saturated_Tmag<6"
+  ],
+  [
+    153834085,
+    "noisy_OOT(3203.1ppm)"
+  ],
+  [
+    158660631,
+    "weak_mono_vs_inv(45.12 vs 36.92)"
+  ],
+  [
+    399832376,
+    "weak_mono_vs_inv(23.33 vs 16.69)"
+  ],
+  [
+    299096773,
+    "saturated_Tmag<6"
+  ],
+  [
+    66602813,
+    "weak_mono_vs_inv(30.98 vs 26.51)"
+  ],
+  [
+    377192675,
+    "unmasked_eccentric_secondary(other_depth=3202ppm)"
+  ],
+  [
+    3815360,
+    "binary_harmonic(P=9.371031 vs Pbin=19.581)"
+  ],
+  [
+    288027491,
+    "weak_vs_inv(33.84 vs 27.38)"
+  ],
+  [
+    57232909,
+    "binary_harmonic(P=3.262251 vs Pbin=3.4099)"
+  ],
+  [
+    278289141,
+    "weak_mono_vs_inv(26.38 vs 19.2)"
+  ],
+  [
+    165453878,
+    "weak_vs_inv(31.7 vs 24.63)"
+  ],
+  [
+    377190161,
+    "weak_vs_inv(28.16 vs 23.25)"
+  ],
+  [
+    219096494,
+    "binary_harmonic(P=13.58846 vs Pbin=8.0742)"
+  ],
+  [
+    81604794,
+    "weak_mono_vs_inv(16.46 vs 12.06)"
+  ],
+  [
+    198181552,
+    "binary_harmonic(P=2.168031 vs Pbin=2.8224)"
+  ],
+  [
+    231972938,
+    "noisy_OOT(5957.1ppm)"
+  ],
+  [
+    470152814,
+    "weak_vs_inv(24.62 vs 22.09)"
+  ],
+  [
+    141333573,
+    "binary_harmonic(P=23.651119 vs Pbin=4.2473)"
+  ],
+  [
+    167983141,
+    "binary_harmonic(P=15.38338 vs Pbin=10.4099)"
+  ],
+  [
+    59091000,
+    "weak_mono_vs_inv(22.3 vs 18.03)"
+  ],
+  [
+    299135660,
+    "saturated_Tmag<6"
+  ],
+  [
+    285233646,
+    "sparse_event"
+  ],
+  [
+    255350388,
+    "weak_vs_inv(21.21 vs 13.65)"
+  ],
+  [
+    89045042,
+    "weak_mono_vs_inv(11.3 vs 8.06)"
+  ],
+  [
+    233569141,
+    "weak_mono_vs_inv(16.58 vs 13.36)"
+  ],
+  [
+    202442982,
+    "weak_vs_inv(20.17 vs 17.64)"
+  ],
+  [
+    378275454,
+    "unmasked_eccentric_secondary(other_depth=3020ppm)"
+  ],
+  [
+    137136194,
+    "weak_mono_vs_inv(15.0 vs 11.85)"
+  ],
+  [
+    300446210,
+    "binary_harmonic(P=5.549871 vs Pbin=7.8659)"
+  ],
+  [
+    170749770,
+    "weak_vs_inv(16.98 vs 11.6)"
+  ],
+  [
+    290476605,
+    "weak_mono_vs_inv(16.32 vs 10.9)"
+  ],
+  [
+    167671107,
+    "weak_vs_inv(15.21 vs 9.68)"
+  ],
+  [
+    406336313,
+    "weak_vs_inv(14.43 vs 10.81)"
+  ],
+  [
+    259373684,
+    "weak_vs_inv(14.32 vs 11.64)"
+  ],
+  [
+    199662929,
+    "weak_mono_vs_inv(13.2 vs 10.0)"
+  ],
+  [
+    256327585,
+    "binary_harmonic(P=16.555757 vs Pbin=13.4948)"
+  ],
+  [
+    279081935,
+    "weak_vs_inv(11.94 vs 7.8)"
+  ],
+  [
+    92774987,
+    "weak_vs_inv(11.56 vs 7.89)"
+  ],
+  [
+    349308842,
+    "weak_vs_inv(11.46 vs 8.38)"
+  ],
+  [
+    354246759,
+    "weak_vs_inv(10.91 vs 7.67)"
+  ]
+]
