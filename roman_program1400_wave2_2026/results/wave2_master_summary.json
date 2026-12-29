@@ -1,0 +1,24 @@
+{
+  "n_skycells": 60,
+  "n_dithered_catalogs": 568,
+  "unique_area_deg2": 0.3225,
+  "unique_area_arcmin2": 1161.0,
+  "pitch_arcsec": [
+    263.95,
+    263.92
+  ],
+  "track2_unique_stationary_sources": 132285,
+  "track2_catalog_lrds": 12,
+  "track2_rejected_hot_pixels": 1,
+  "track2_verified_lrds_total": 11,
+  "track2_verified_lrds_new": 9,
+  "track2_verified_lrds_both_cuts": 9,
+  "track2_density_per_deg2": 34.11,
+  "track1_confirmed_tnos_dithered": 2,
+  "track1_confirmed_ids": [
+    "R1400-K003 (XMM35B)",
+    "R1400-S027"
+  ],
+  "track1_new_unclaimed_tnos": 0,
+  "track1_new_unclaimed_mbas_dithered": 0
+}

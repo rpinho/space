@@ -1,0 +1,17 @@
+All the items you listed match the pasted CSV contents at the report's displayed precision. I had no file access here, so I haven't checked the files on disk.
+
+| Check | REPORT.md | CSV | Result |
+|---|---|---|---|
+| `F087` (`0.30"`) magnitudes and S/N, 10 detections | table values | the two CSVs agree with each other on all 12 rows | Match |
+| `W2-LRD-04` 3σ limit | `>28.15` | `28.149` | Match |
+| `W2-LRD-10` 3σ limit | `>28.29` | `28.290` | Match |
+| `W2-LRD-04` limit color | `>+2.14` | `28.149 - 26.009 = 2.140` | Match |
+| `W2-LRD-10` limit color | `>+2.87` | `28.290 - 25.416 = 2.874` | Match |
+| Point-estimate S/N at `0.30"` (04, 10) | `2.7`, `1.9` | `2.7`, `1.9` in both CSVs | Match |
+| `r = 0.15"` S/N (04, 10) | `6.5`, `5.1` | `6.5`, `5.1` | Match |
+
+The photometry excerpt had no header row, so I confirmed the `r = 0.15"` columns from the numbers. For `W2-LRD-04`, `10^(-0.4 × (28.100 - 28.264)) = 1.163`, which matches its listed compactness of `1.1636`.
+
+**Optional fix, not blocking:** `W2-LRD-02`'s `F087 - F146` is `+0.17` in the table but `+0.18` in the SED Diversity text. The CSV value is `0.175`, so this is only a rounding tie. Use the same value in both places.
+
+VERDICT: ACCEPT
