@@ -98,6 +98,18 @@ Cross-matching all `9` deep ecliptic-retrograde tracklets against Skydex's `245`
 
 ---
 
+---
+
+## 4. Pure-Data Cinema Animations & Seamless Loop (100% Real NASA Roman Pixels)
+
+All motion graphics are rendered directly from calibrated STScI MAST Roman Program 1400 `5000 x 5000` `*_coadd.asdf` pixels (`scripts/11_extract_roman_cinema_assets.py` + `scripts/12_render_roman_cinema_videos.py`, logged in `figures/provenance.json`, zero AI b-roll):
+
+- **16:9 Cinema Cut (`27.0s`, `162.2 WPM` Charon VO, `1920x1080`):** [`figures/roman_program1400_wave2_cinema_16x9.mp4`](figures/roman_program1400_wave2_cinema_16x9.mp4): Continuous zoom from the real `035m03x47y38` Roman starfield into `W2-LRD-02`, side-by-side `0.87 um -> 2.13 um` blink comparison (`W2-LRD-04` vs normal field star), pixel-by-pixel audit showing the rejected `+7.97 sigma` detector glitch (`W2-LRD-01`), and multi-epoch real Roman tracking of Kuiper Belt object `XMM35B` (`R1400-K003`) over its `82.5 h` arc.
+- **9:16 Vertical Reels/TikTok Cut (`27.0s`, `162.2 WPM` Charon VO, `1080x1920`, `99.4%` vertical fill):** [`figures/roman_program1400_wave2_cinema_9x16.mp4`](figures/roman_program1400_wave2_cinema_9x16.mp4)
+- **12s Seamless Silent Loop (`1920x1080`, 30 fps):** [`figures/roman_wave2_lrd_blink_loop_16x9.mp4`](figures/roman_wave2_lrd_blink_loop_16x9.mp4): Cycles smoothly through `W2-LRD-02`, `W2-LRD-03`, `W2-LRD-04`, `W2-LRD-08` (3-band RGB + live `0.87 um <-> 2.13 um` blink) and the moving Kuiper Belt object `XMM35B`.
+
+---
+
 ## Reproducibility & AI Disclosure
 
 All scripts (`scripts/01_select_and_download_60_skycells.py` through `scripts/10_unified_final_rebuild.py`) and derived tables (`results/`) are reproducible from public STScI MAST Roman Program 1400 products. This analysis was conducted with AI-assisted coding and verification (Gemini, Claude, Codex) under human scientific supervision; all catalog queries, GWCS aperture photometry, PSF compactness controls, and pixel verifications were executed deterministically on primary STScI MAST calibrated ASDF and Parquet data.

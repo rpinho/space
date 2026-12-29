@@ -1,0 +1,22 @@
+{
+  "study_id": "roman_program1400_wave2_2026",
+  "version": "v1",
+  "media": [
+    "figures/roman_program1400_wave2_cinema_16x9.mp4",
+    "figures/roman_program1400_wave2_cinema_9x16.mp4",
+    "figures/roman_wave2_lrd_blink_loop_16x9.mp4"
+  ],
+  "ai_broll": false,
+  "renderer": "scripts/11_extract_roman_cinema_assets.py + scripts/12_render_roman_cinema_videos.py (100% real calibrated NASA Nancy Grace Roman Space Telescope Program 1400 5000x5000 *_coadd.asdf pixels; Lupton asinh RGB F087/F146/F213 + real multi-epoch KBO coadds; zero AI imagery)",
+  "narration": {
+    "voice": "Charon",
+    "speed": "1.0x natural (ffmpeg silencedetect pause-trim only, zero atempo)",
+    "script": "video_work/vo_script.txt",
+    "soundscape": "Procedural Python/NumPy 55/82.4/110 Hz ambient space pad ducked -23 dB under Charon VO"
+  },
+  "sources": [
+    "STScI MAST NASA Nancy Grace Roman Space Telescope WFI Program 1400 calibrated 5000x5000 *_coadd.asdf images (F087, F146, F213 across skycells 035m03x47y38, 035m03x47y31, 035m03x52y35, 035m03x49y32, 035m03x51y38)",
+    "STScI MAST NASA Roman Program 1400 multi-epoch calibrated *_coadd.asdf images on skycell 035m03x47y32 for moving Kuiper Belt Object XMM35B / R1400-K003 (2026-12-23 to 2026-12-25 UT)",
+    "Dual-refereed Wave 2 catalog and photometry tables (results/wave2_lrd_master_table.csv, results/track1_deep_tnos.json; Zenodo DOI 10.5281/zenodo.25755605)"
+  ]
+}
