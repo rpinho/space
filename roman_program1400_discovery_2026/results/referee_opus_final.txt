@@ -1,0 +1,39 @@
+# Final Referee Check: Program 1400 REPORT.md
+
+I checked REPORT.md and the CSV as text only. I did not open the ASDF or Parquet files, re-run any scripts, or view the figures.
+
+## Status of the five previous fixes
+
+| Fix | Status | Check |
+|---|---|---|
+| WCS pixel scale | **Resolved** | `0.054975"/px` gives `71.036 nJy/(MJy/sr·px)`. CSV fluxes, magnitudes, S/N and `C` match the table. |
+| LRD-2 single-exposure F106 | **Resolved** | Omitted, with the reason stated. |
+| "Optical dropout" wording | **Resolved** | Replaced by "visually undetected/absent", with the unmeasured depth limits disclosed. |
+| Track B summary vs §3 | **Resolved** | Both give 54 coadds, 4 lower-amplitude hits and zero above 1.5 mag. The artifact is "strongly favored", not proven. |
+| Redshift, compactness, astrometry | **Resolved** | The redshift ranges fit the F213 bandpass. The offsets `+0.07σ` and `+0.30σ` reproduce. `0.128"` is 2.33 px, and the lack of proper-motion propagation is stated. |
+
+Track A is also consistent: the three F213 positions give about `-1.41"/h` in RA, and 82.63 h equals 3.443 d.
+
+## Required fixes
+The recalibrated photometry exposes two problems. Both need text changes only.
+
+1. **The Kron agreement claim in §2 is false for LRD-2 F129.**
+   - The report says `r = 0.40"` magnitudes agree with Kron to `0.01–0.15 mag` across all four bands. LRD-2 F129 is `25.30` Kron against `25.95` in the aperture, a **0.65 mag** difference.
+   - This changes the SED shape: `F129 − F146` is `-0.10` in Kron but `+0.65` at `r = 0.30"`.
+   - **Fix:** limit the claim to the other measured pairs, disclose the F129 discrepancy, and say its cause is undetermined unless you have checked it.
+
+2. **LRD-2 `F087 − F213 = +4.82` is quoted as a measured color, but its F087 flux is only 1.7σ.**
+   - The CSV gives `snr30 = 1.71` for F087. The table shows only the 5.4σ value at `0.15"`.
+   - The F087 flux falls from 15.5 to 10.5 nJy between `0.15"` and `0.30"`, giving an unphysical `C = 1.47`. The color ranges from `+3.83` (`0.15"`) to `+4.31` (`0.40"`) to `+4.82` (`0.30"`).
+   - **Fix:** quote a 3σ limit at `0.30"`, `F087 − F213 > 4.2`, or the `0.15"` color of `+3.83` with its 5.4σ F087 detection. Add the 1.7σ (`0.30"`) and 2.4σ (`0.40"`) values to the table.
+
+## Minor, non-blocking
+- LRD-2's `0.30"` color (`+1.37`) is below the 1.5 mag selection threshold. State that it passes in Kron only.
+- LRD-1's `0.30"` color is `+1.84` from unrounded CSV values, not `+1.85`.
+- LRD-2 (`23.84`) is just outside the `20.5–23.8` control range, not at its faint end.
+- Confirm that `roman_p1400_lrd_discovery_v1.png` was regenerated with the corrected photometry and has no old magnitudes or "dropout" labels. I could not check this.
+
+## Conclusion
+All five original fixes are resolved, and the main conclusions stand: two photometric compact red candidates, a detector-artifact warning, and a credited recovery of XMM35B. The two required fixes need no new analysis. Once they are made as described, I would have no remaining objection to the text.
+
+VERDICT: REVISE
