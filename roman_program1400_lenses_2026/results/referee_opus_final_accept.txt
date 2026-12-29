@@ -1,0 +1,3 @@
+VERDICT: ACCEPT
+
+All the remaining items are fixed: `scripts/09_render_cinema_videos.py` now says "3,426 extended galaxies scanned", "1.42" radius" and "Sub-Arcsecond Candidates Below Ground Seeing", sampled frames of the re-rendered 16:9 video show the same text, and `results/provenance.json` points to the v2 videos and v2 voice-over script (I did not view frames of the 9:16 video, which the same script rendered after the fix).

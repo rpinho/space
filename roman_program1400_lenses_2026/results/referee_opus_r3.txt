@@ -1,0 +1,28 @@
+**VERDICT: REVISE**
+
+The science holds up. Two of the claimed fixes don't: the NED status and the v1 withdrawal. Neither needs new analysis.
+
+## Blocking
+1. **The NED "HTTP 200: `NO_MATCH`" entries for RLENS-02, 04 and 05 are failed queries.**
+   - **Evidence:** your own `raw_sources/novelty_audit_v3.json` holds the response for all three: `Error:We can't start the database search program … nedexec`. NED sends that error with HTTP 200. I got the same error for the control and RLENS-01, so NED's search is down at the moment.
+   - **Cause:** `query_ned_clean` only checks for status 200 and "Results from query", and the error page passes both. This is the Round-2 defect again.
+   - **Contradiction:** the report's own note lists NED photometric redshifts near these three (1.239, 0.879 and 0.995).
+   - **Fix:** treat `Error:` in the body as `QUERY_FAILED`, then rerun when NED recovers or publish it as failed. Regenerate the CSV and table, and update the report.
+
+2. **The v1 claims are still in the current graphics.**
+   - **`figures/social_preview.png`** (rendered 18:23 today) says "5 Uncataloged Strong Gravitational Lenses", "Grade A / A-", "3,426 red ellipticals" and "0/19" catalogs.
+   - **The v2 16:9 video** says "NEW DISCOVERY #1" and labels RLENS-03 "GRADE B-/C+ | 0.9" ARC". The 9:16 version uses the same script text.
+   - **Fix:** correct the text in `08_render_showcase_card.py` and `09_render_cinema_videos.py`, then re-render.
+
+## Resolved
+I reran the photometry without changing project files, and every photometric value in the CSV reproduced.
+- **RLENS-02:** the SW arc is confirmed at 0.64", PA 221°, Δ = +2.34. It is stable from 4σ to 15σ, and the special 1.35" radius limit makes no difference.
+- **RLENS-03:** the span is 339°, correctly flagged as not an isolated arc, Grade C+.
+- **Table:** the report table is identical to the generated one.
+- **Other items:** the 1.0 px kernel, the report wording and the main v2 card are fine. The v1 card and video files are gone from `figures/`.
+
+## Minor, not blocking
+- **RLENS-04:** its "Yes" for isolated arc is fragile. The span is 175° against a 180° limit, and the PA moves from 358° to 30° at 4σ. Add a caveat.
+- **RLENS-01:** `sigma_v` at z_s = 2.5 is 389 in the report and 388 in the CSV, which is only rounding.
+
+Once both blocking items are fixed, I'd accept this as a preliminary candidate release.

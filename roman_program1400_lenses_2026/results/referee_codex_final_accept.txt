@@ -1,0 +1,3 @@
+VERDICT: ACCEPT
+
+All three wording fixes are present, and both video paths and the narration script path consistently reference v2 in the renderer and provenance JSON.

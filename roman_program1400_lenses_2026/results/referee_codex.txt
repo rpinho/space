@@ -1,0 +1,588 @@
+# Independent referee report
+
+**VERDICT: REVISE**
+
+**Recommendation: Major revision before public release or journal submission.**
+
+The search has identified genuinely interesting morphological lens candidates. RLENS-01, in particular, deserves serious follow-up. However, the current report overstates the strength of the evidence, the reliability of the photometry, the completeness of the novelty audit, and the statistical significance of the discovery yield.
+
+I read all four requested files, inspected the six-panel diagnostic images, audited the supporting scripts, independently recomputed the measurements from the saved cutouts, and verified all 18 candidate/control band cutouts against their original ASDF coadds. I did not consult the existing referee reports.
+
+Several problems are demonstrable numerical or implementation errors, rather than differences of scientific interpretation.
+
+---
+
+## 1. Candidate grades and scientific calibration
+
+### Independent morphological assessment
+
+I use Grade A for convincing lensing, Grade B for probable lensing, and Grade C for plausible but ambiguous morphology. These are subjective assessments pending independent classification.
+
+| Candidate | Reported | My grade | Assessment |
+|---|---|---|---|
+| **RLENS-01** | A | **B+** | Strongest candidate. Convincing detached tangential feature, but no secure counter-image and compromised F213 photometry. |
+| **RLENS-02** | A− | **B** | Interesting curvature, but severe blending and demonstrably contaminated arc measurements. |
+| **RLENS-03** | A− | **B− / C+** | Plausible partial ring. Considerable susceptibility to PSF mismatch, color gradients and subtraction residuals. |
+| **RLENS-04** | B | **C** | Marginal feature whose photometric and morphological detections correspond to different locations. |
+| **RLENS-05** | B | **C** | Multiple-component galaxy system with uncertain deflector center. An interacting system remains a compelling explanation. |
+
+### RLENS-01
+
+The western feature is genuinely interesting. Its curvature is visible in the original F087 and F146 images, independently of the subtraction rendering.
+
+Nevertheless:
+
+- The deflector is visibly elongated.
+- No convincing counter-image is demonstrated.
+- A projected blue galaxy, tidal feature or asymmetric companion remains possible.
+- The F213 image contains invalid pixels affecting the reported color measurements.
+
+I would prioritize this object for follow-up. I would remove “unmistakable,” “zero connecting spiral structure,” and “Einstein arc” as established physical descriptions.
+
+### RLENS-02
+
+This is the most consequential photometric problem in the candidate sample.
+
+I independently segmented the saved color-difference mask into connected components. The reported measurements combine six separate components.
+
+| Component | Pixels | Mean radius | F087−F213 | Peak statistic |
+|---|---:|---:|---:|---:|
+| Southwestern arc-like feature | 217 | 0.692″ | −0.49 | 25.9 |
+| Northwestern neighboring source | 138 | 1.780″ | +0.68 | 27.5 |
+| Northern component | 125 | 0.784″ | +1.34 | 13.1 |
+| **Published combined mask** | **529** | **1.005″** | **+0.54** | **27.5** |
+
+**The published peak of 27.5 belongs to the northwestern neighboring source.** The source is also separately detected in the Roman photometric catalogs.
+
+The reported integrated significance, color, radius and velocity dispersion therefore cannot be attributed to the proposed southwestern arc alone.
+
+The substantial color differences between the possible multiple images also require investigation. Foreground contamination and differential extinction could contribute, but the current measurements do not establish a common background source.
+
+### RLENS-03
+
+The quoted 190.6° span is constructed by adding separate angular spans of approximately 83.1°, 74.3° and 33.3°.
+
+The code does not establish a continuous 190° Einstein arc.
+
+The native images show a nearly round galaxy with relatively weak extended structure. Its appearance is consistent with a lens candidate, but also with a blue outer stellar population, asymmetric ring, faint spiral structure or chromatic subtraction residual.
+
+Grade A− is too confident.
+
+### RLENS-04
+
+This object has a particularly serious identification inconsistency.
+
+- The automated scorer's strongest component is at **1.078″**, approximately west of the deflector.
+- The final color-difference photometry primarily measures a **northeastern component at 0.756″**.
+- Only 23 pixels satisfy the final threshold.
+- No pixels survive a threshold of 4 in the same smoothed statistic.
+
+An independent random-aperture check gives an F213 residual flux of approximately **36 nJy**, against a robust local aperture scatter of approximately **21 nJy**.
+
+Consequently, the published arc color of −0.55 mag and extraordinary contrast of +3.11 mag are poorly constrained. F213 should probably be reported as a limit.
+
+### RLENS-05
+
+The native imaging strongly suggests a multiple-component system.
+
+The recovered F213 deflector center differs from the adopted photometric center by approximately **5.95 pixels, or 0.327″**. This is substantial relative to the reported 1.05″ arc radius.
+
+The northern component is independently cataloged in multiple Roman bands. This observation is compatible with a lensed source, but equally warrants an explicit interacting-galaxy hypothesis.
+
+The quoted NED redshift cannot yet be securely assigned to the deflector.
+
+---
+
+## 2. Mathematical, photometric and coordinate audit
+
+### Summary of numerical checks
+
+| Quantity | Finding |
+|---|---|
+| Candidate coordinates | **Pass** |
+| East–west image orientation | **Pass**, with qualifications |
+| Skycell dimensions | **Pass** |
+| Nominal skycell area | **Pass** |
+| Effective search area | **Needs correction** |
+| AB magnitude zeropoint | **Pass** |
+| MJy/sr to nJy conversion | **Pass** |
+| Exact pixel solid angle | **Minor correction** |
+| SIS numerical coefficient | **Pass** |
+| SIS distance ratio | **Incorrect for standard cosmology** |
+| Einstein-radius interpretation | **Major problem** |
+| Integrated and peak significance | **Major problem** |
+| Arc photometry segmentation | **Major implementation bug** |
+| PSF treatment | **Major omission** |
+
+### 2.1 Skycell area
+
+The nominal calculation is correct.
+
+\[
+A_{\rm cell}=
+\left(\frac{5000\times0.054975}{3600}\right)^2
+=0.005830\ {\rm deg}^2.
+\]
+
+For 22 skycells,
+
+\[
+A_{\rm gross}=0.128259\ {\rm deg}^2.
+\]
+
+Applying an assumed 10% reduction gives 0.11543 deg², consistent with the report's arithmetic.
+
+However, Roman skycells contain overlapping borders. STScI documents a nominal 4,800-pixel cell within a 5,000-pixel delivered image. [Roman skymap tessellation documentation](https://roman-docs.stsci.edu/data-handbook/wfi-data-levels-and-products/skymap-tessellation).
+
+I independently calculated the area using the actual 22 coadds, their TAN projections, the 110-pixel border exclusion, and the finite-pixel acceptance criteria from the scan scripts.
+
+| Area definition | Area (deg²) |
+|---|---:|
+| Gross, nominal pixel scale | 0.12826 |
+| After 110-pixel border exclusions, WCS corrected | 0.11727 |
+| After F087/F213 finite-cutout requirements | 0.11105 |
+| Additionally requiring finite F146 center | 0.11035 |
+
+The report's 0.115 deg² is a reasonable preliminary approximation. Calling it the measured effective unmasked area is unjustified.
+
+The resulting approximate morphological candidate density would be 45 deg⁻² for five candidates. This possesses little cosmological significance given the selection biases.
+
+### 2.2 SIS velocity dispersion
+
+The governing equation is correct:
+
+\[
+\theta_E=4\pi\left(\frac{\sigma_v}{c}\right)^2
+\frac{D_{ls}}{D_s}.
+\]
+
+In arcseconds,
+
+\[
+\theta_E=28.8399''
+\left(\frac{\sigma_v}{1000\ {\rm km\,s^{-1}}}\right)^2
+\frac{D_{ls}}{D_s}.
+\]
+
+The coefficient 28.8 in `scripts/07_full_novelty_and_photometry.py:173–175` is valid.
+
+**The adopted distance ratio is inaccurate.** For \(z_l=0.6\), \(z_s=2.0\), I obtain:
+
+- Planck18 cosmology, \(D_{ls}/D_s=0.5719\).
+- Flat ΛCDM with \(\Omega_m=0.3\), \(D_{ls}/D_s=0.5740\).
+
+The report uses 0.62, underestimating the corresponding velocity dispersions by approximately 4%.
+
+| Object | Published km/s | Planck18 km/s |
+|---|---:|---:|
+| Control | 290 | 302 |
+| RLENS-01 | 297 | 309 |
+| RLENS-02 | 237 | 246 |
+| RLENS-03 | 217 | 226 |
+| RLENS-04 | 203 | 210 |
+| RLENS-05 | 243 | 252 |
+
+These corrected values retain the published radii solely to isolate the cosmological calculation. They remain hypothetical.
+
+### 2.3 AB photometry and pixel scale
+
+The conversion is mathematically sound:
+
+\[
+F_\nu[\mathrm{nJy}]
+=10^{15}\sum I_\nu[\mathrm{MJy/sr}]
+\left(\frac{0.054975}{206264.806}\right)^2.
+\]
+
+This gives approximately 71.0363 nJy per pixel per MJy/sr.
+
+The relation
+
+\[
+m_{\rm AB}=31.4-2.5\log_{10}(F_{\rm nJy})
+\]
+
+is correct. I reproduced all six sets of deflector aperture magnitudes.
+
+The word “exact” should be removed. The measured local WCS pixel scales differ slightly between skycells and directions. The associated photometric difference is below approximately 0.001 mag here.
+
+The more important issue is the absence of PSF matching, aperture corrections and realistic flux uncertainties.
+
+### 2.4 Orientation and coordinates
+
+I verified the local WCS derivatives from the original coadds.
+
+- Increasing image \(x\) decreases RA.
+- Increasing image \(y\) increases declination.
+- The plotting code uses `origin="lower"`.
+
+The displayed images therefore have **north up and east left**, to excellent approximation.
+
+The control's eastern arc and western counter-image are correctly described. RLENS-01's principal arc is correctly identified as western. RLENS-02's main southwestern structure is also correctly oriented.
+
+There is no general east–west reversal.
+
+However, `lens_utils.py:201` computes a mathematical image-plane angle measured counterclockwise from positive image \(x\), corresponding approximately to west. It is not an astronomical position angle measured east of north. Record this convention explicitly and add WCS-derived compass arrows.
+
+The 0.055″ value describes the **coadd sampling**, not the optical resolution. Roman WFI detector pixels are approximately 0.11″, and the effective PSF depends on wavelength and image reconstruction. [STScI WFI instrument description](https://roman-docs.stsci.edu/roman-instruments/the-wide-field-instrument/description-of-the-wfi).
+
+---
+
+## 3. Critical pipeline and photometry defects
+
+### 3.1 Disconnected arc photometry
+
+**Severity: Critical**
+
+`scripts/07_full_novelty_and_photometry.py:152–171`
+
+The report claims contiguous arc photometry. The implementation selects every pixel in a radial annulus exceeding a threshold.
+
+```python
+arc_mask = (
+    (rr >= (0.55 / PIX_SCALE))
+    & (rr <= (2.2 / PIX_SCALE))
+    & (snr_col > 3.0)
+)
+```
+
+There is no connected-component selection here.
+
+My independent segmentation found:
+
+| Object | Selected pixels | Disconnected components |
+|---|---:|---:|
+| Control | 390 | 2 |
+| RLENS-01 | 193 | 5 |
+| RLENS-02 | 529 | 6 |
+| RLENS-03 | 589 | 8 |
+| RLENS-04 | 23 | 3 |
+| RLENS-05 | 244 | 5 |
+
+The code also contains an undocumented fallback to 2.2 when fewer than eight pixels survive. None of these six objects required that fallback.
+
+The final measurements combine potential arcs, counter-images, neighboring galaxies and unrelated residuals.
+
+### 3.2 Invalid pixels create artificial blue residuals
+
+**Severity: Critical**
+
+`lens_utils.py:123–125, 211`
+
+```python
+img_sub = np.nan_to_num(img_raw - med, nan=0.0)
+```
+
+The subsequent color subtraction treats invalid red-band measurements as zero sky-subtracted flux.
+
+For RLENS-01, I found:
+
+- Two invalid F213 pixels inside the deflector aperture.
+- Nine invalid F213 pixels inside the published arc mask.
+
+These nine pixels form a separate selected component near the deflector.
+
+The main western arc remains visible independently, which is reassuring. The published integrated photometry is nevertheless contaminated.
+
+Invalid pixels must be excluded through a common validity mask, including an appropriate buffer for convolution.
+
+### 3.3 The reported sigma values are statistically uncalibrated
+
+**Severity: Critical**
+
+`lens_utils.py:219–250` and `scripts/07_full_novelty_and_photometry.py:152–171`
+
+Several problems coexist:
+
+1. Gaussian smoothing changes the noise variance without subsequent normalization.
+2. Resampled coadd pixels have correlated noise.
+3. The detection map takes the maximum of two correlated statistics.
+4. The arc mask is selected from the same noisy measurements used to estimate flux.
+5. Deflector-model uncertainty, source Poisson noise and uncertainty in \(\alpha\) are omitted.
+6. Thousands of galaxies and multiple possible residual structures were searched.
+
+I measured adjacent-pixel correlations of approximately **0.58–0.68** in the outer regions of the saved color-difference cutouts.
+
+I also translated each published aperture to thousands of randomly selected nearby positions in the original coadds. The robust scatter in aperture sums exceeded the pipeline's nominal independent-pixel noise estimate by the following factors.
+
+| Candidate | Empirical / nominal aperture scatter |
+|---|---:|
+| RLENS-01 | 3.06 |
+| RLENS-02 | 3.53 |
+| RLENS-03 | 3.65 |
+| RLENS-04 | 2.16 |
+| RLENS-05 | 2.92 |
+
+These are diagnostic measurements incorporating local background variation and source confusion. They should not simply be used as correction factors for the published SNRs.
+
+The reported 95.1σ, 184.1σ and 108.4σ values are not defensible as calibrated detection significances. Even a genuine high-significance detection of blue emission would provide no corresponding probability that the emission is gravitationally lensed.
+
+### 3.4 The Einstein-radius uncertainties are misidentified
+
+**Severity: Major**
+
+The code computes a weighted mean radial distance and weighted radial standard deviation.
+
+The latter measures the radial distribution of selected pixels. It includes arc thickness, ellipticity, multiple components, PSF broadening and contamination.
+
+It does not estimate the uncertainty of a fitted Einstein radius.
+
+Furthermore, the scorer uses an F213-derived center, while the final photometry uses the integer center of the cutout. The center discrepancy is approximately 0.242″ for the control and 0.327″ for RLENS-05.
+
+The control illustrates the distinction. The pipeline obtains 1.50″, whereas published HST-based modeling gives \(1.27\pm0.06''\). [Gavazzi et al. 2012](https://iopscience.iop.org/article/10.1088/0004-637X/761/2/170).
+
+Use `r_arc` and `radial_rms` until physical lens modeling supports an Einstein-radius measurement.
+
+### 3.5 Deflector subtraction and PSF mismatch
+
+**Severity: Major**
+
+The implementation fits a two-component radial profile with fixed elliptical geometry. It uses the 45th percentile inside six pixels and the 35th percentile farther out.
+
+The claim that this procedure prevents full Einstein rings from being absorbed is mathematically false. A complete ring contributes to essentially every azimuthal percentile at its radius.
+
+Additional concerns include:
+
+- No PSF-convolved galaxy model.
+- No cross-band PSF homogenization.
+- No explicit radial color-gradient model.
+- No validation of subpixel registration using field stars.
+- No propagation of model-fit failures into quality flags.
+
+The assumption that passive ellipticals possess nearly uniform F087−F213 color is especially hazardous across this wavelength baseline.
+
+### 3.6 The negative-residual veto is weakened by construction
+
+`lens_utils.py:224, 259–263`
+
+The detection map is formed with:
+
+```python
+snr_map = np.maximum(snr_col, 0.70 * snr_b + 0.30 * snr_g)
+```
+
+The quadrupole veto subsequently searches for negative troughs in this maximum map.
+
+A negative residual in one channel can be hidden by the other channel. The veto should operate independently on the signed residual maps.
+
+Similarly, `has_counter=True` requires only a broad radial agreement and angular separation exceeding 100°. It tests neither lensing parity nor common source morphology.
+
+---
+
+## 4. Prior-art and novelty audit
+
+### Assessment: Incomplete and insufficiently reliable
+
+The archived JSON does show zero returned VizieR tables for the five candidates, seven returned tables for the control, and explicit SIMBAD failures.
+
+I independently reproduced the nearest-local-catalog separations to within rounding precision.
+
+These are useful preliminary checks. They do not establish the claimed universal novelty.
+
+### 4.1 A demonstrable NED audit inconsistency
+
+**This requires immediate correction.**
+
+`raw_sources/novelty_audit_all5.json:193–194` reports no NED entries for RLENS-01.
+
+However, the earlier archived response in `raw_sources/batch1_novelty_audit.json:15–20` contains:
+
+| Property | Archived value |
+|---|---|
+| Object | WISEA J021856.23−035538.5 |
+| RA | 34.73426 |
+| Dec | −3.92747 |
+| Separation | Approximately 0.36″ |
+| Redshift | 1.147830 |
+| Redshift flag | PUN |
+| Object type | G |
+
+The P flag denotes a photometric redshift estimate according to the [NED database documentation](https://ned.ipac.caltech.edu/Documents/Guides/Database).
+
+This is not evidence of a previously identified gravitational lens. It is relevant information about the putative foreground galaxy that disappeared from the final audit.
+
+If this redshift belongs to the deflector, assuming \(z_s=2\) and \(r_{\rm arc}=1.57''\) gives an indicative SIS dispersion near **430 km/s**. That would warrant a substantially more careful mass-plausibility investigation.
+
+The same earlier archive records an HTTP 503 error for RLENS-04.
+
+### 4.2 Failed NED queries can become apparent non-detections
+
+`scripts/07_full_novelty_and_photometry.py:87–109`
+
+The code initializes an empty list and populates it only when the server responds with HTTP 200 and suitable text.
+
+An HTTP 503 response therefore leaves an empty list, indistinguishable from a successful zero-result query.
+
+This is a concrete implementation defect. The final NED non-detections cannot be trusted without fresh receipts.
+
+### 4.3 The VizieR denominator is unverified
+
+The script submits 19 catalog identifiers in a single request. It does not establish successful access, coordinate indexing and relevant coverage for every requested catalog.
+
+Seven successful control-table matches establish that some catalogs work.
+
+They do not validate the other twelve.
+
+The catalog annotations also contain errors. For example, `J/A+A/668/A73` is described in the initial script as an HSC Cañameras catalog, whereas CDS identifies it as a DES lens search by Rojas et al. [CDS catalog record](https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A%2BA/668/A73).
+
+The audit omits at least one highly relevant newer search, the 2025 HOLISMOKES XVI HSC-PDR3 catalog, [J/A+A/699/A350](https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A%2BA/699/A350).
+
+### 4.4 The local known-lens catalog has coverage problems
+
+The 92-entry local compilation draws its archived non-manual rows from only four distinct VizieR catalog families.
+
+Moreover, `scripts/01_query_known_lenses.py:114–126` declares a lens inside the footprint when its distance from the nearest skycell center is below 130″.
+
+Skycells are square. This circular approximation excludes their corners.
+
+Using the actual archived `s_region` polygons, I found:
+
+| Footprint criterion | Catalog entries inside |
+|---|---:|
+| Published center-distance test | 51 |
+| Actual ≥3-band skycell polygons | 70 |
+| Actual polygons containing all three search filters | 66 |
+
+These are geometric coverage counts, before pixel-level masking.
+
+The local compilation also includes previously reported candidates of varying confidence. SuGOHI VI explicitly includes Grade C possibilities. [CDS SuGOHI VI documentation](https://cdsarc.cds.unistra.fr/viz-bin/ReadMe/J/A%2BA/642/A148?format=html&tex=true).
+
+Calling all 92 entries known strong lenses is misleading.
+
+### Defensible novelty statement
+
+I recommend language along these lines:
+
+> We found no positional match for the five candidates in the returned tables of our targeted VizieR search. The archival search remains incomplete because of service failures, unverified catalog coverage and the possibility of prior identifications outside the queried databases. We therefore regard these systems as potentially previously unreported lens candidates.
+
+I have not independently established exhaustive worldwide priority for any candidate.
+
+---
+
+## 5. Selection function and discovery yield
+
+### 5.1 The 3,426-object description is inaccurate
+
+The counts are reproducible. The selection description is inconsistent with the scripts.
+
+| Selection | Batch 1 | Batch 2 |
+|---|---|---|
+| Objects scanned | 1,973 | 1,453 |
+| F146 Kron upper limit | 22.8 | 22.6 |
+| Initial F087−F213 cut | >0.5 or unmatched | >1.15 |
+| Missing colors accepted | Yes | No |
+| Subsequent ranking | Additional strict cuts | Separate ranking criteria |
+
+Batch 1 contains **237 objects with missing colors**. Only 964 of its 1,973 entries have catalog colors above 1.30 mag.
+
+The description of all 3,426 objects as bright, compact red elliptical galaxies is therefore inaccurate. The selection establishes a population of potential deflectors, including extended contaminants.
+
+RLENS-05's reported F146 magnitude of 23.24 does not itself violate the selection criterion. Its selection magnitude is a Kron magnitude of 22.47, while 23.24 is the smaller-aperture measurement. This distinction should be explicit.
+
+### 5.2 Batch 2 field selection is not reproducible
+
+The file `raw_sources/ls_dr10_xmmlss_massive_lrgs.csv` contains an XML database connection error.
+
+The intended `results/top_lrg_skycells.csv` is absent.
+
+The subsequent scan script hardcodes the twelve selected skycells.
+
+The claim that these represent the twelve richest fields from the available catalog sample needs the actual ranking calculation and its successful output.
+
+### 5.3 The surface-density comparison is unsupported
+
+The report cites Collett (2015) for a Roman prediction of 30–40 strong lenses per square degree.
+
+That paper models DES, LSST and Euclid. It does not provide the cited Roman forecast. [Collett 2015](https://arxiv.org/abs/1507.02657).
+
+A directly relevant Roman forecast is [The Roman View of Strong Gravitational Lenses, 2025](https://arxiv.org/abs/2506.03390).
+
+Even with a suitable citation, the present candidate density cannot validate a survey forecast because of:
+
+- Deliberate field enrichment.
+- Heterogeneous selection thresholds.
+- Unknown completeness.
+- Unknown candidate purity.
+- Small-number statistics.
+- Different observing depths and selection functions.
+
+For illustration, even if all five objects were genuine and independently sampled, the fractional Poisson uncertainty alone would be approximately 45%.
+
+The statement that the search demonstrates hundreds of undiscovered lenses in the full footprint must be removed.
+
+---
+
+## 6. Hidden false-positive risks
+
+The following effects deserve explicit treatment in the manuscript.
+
+| Risk | Severity | Particularly affected |
+|---|---|---|
+| Unrelated neighboring galaxies entering arc masks | Critical | 02, 05 |
+| Missing red-band pixels producing blue residuals | Critical | 01 |
+| Chromatic PSF mismatch | High | 02, 03, 04 |
+| Stellar-population gradients | High | 03, 04 |
+| Star-forming rings and spiral structure | High | 02, 03 |
+| Interactions and tidal structures | High | 01, 02, 05 |
+| Uncertain deflector centroid | High | 05 |
+| Correlated coadd noise | High | All |
+| Threshold-selected color bias | High | All |
+| Chance alignments | High | 01, 02, 05 |
+| Subjective post-selection and grading | High | All |
+| Misidentified archival redshifts | High | 01, 05 |
+
+One successful positive control demonstrates that the algorithm can recover an interesting known lens. It provides no quantitative false-positive rate, completeness estimate or grade calibration.
+
+The heading **“Zero-False-Positive Vetting”** is scientifically indefensible.
+
+---
+
+## 7. Required revisions
+
+### Essential before public discovery claims
+
+1. **Retitle the report** as a search for five morphological strong-lens candidates. Remove categorical novelty and confirmation language.
+
+2. **Regrade the candidates** using an explicit rubric and preferably multiple independent classifiers. Preserve RLENS-01 as the highest-priority target.
+
+3. **Replace the annulus-wide photometry mask** with identified connected components. Publish separate measurements for proposed arcs, counter-images and neighboring objects.
+
+4. **Propagate invalid-pixel masks** through convolution, subtraction, scoring and aperture measurements. Recompute RLENS-01.
+
+5. **PSF-match the bands or forward-model their individual PSFs.** Verify subpixel alignment using stars.
+
+6. **Recalculate photometric uncertainties** using local, identically shaped blank apertures, covariance-aware noise estimates and deflector-model perturbations. Remove the existing sigma claims until calibrated.
+
+7. **Rename empirical radii and radial dispersions.** Eliminate the interpretation of weighted radial RMS as an Einstein-radius uncertainty. Use consistent centroids.
+
+8. **Correct the SIS distance ratio** using a specified cosmology. Clearly distinguish hypothetical velocity dispersions from physical measurements.
+
+9. **Repeat the archival audit** with individual catalog validation, timestamps, HTTP status codes, original responses, match separations, redshift flags and explicit distinctions between errors and successful non-detections.
+
+10. **Resolve the conflicting NED records**, particularly the RLENS-01 photometric-redshift counterpart and the ambiguous RLENS-05 association.
+
+11. **Expand the prior-art search** to newer HSC searches, relevant public lens compilations, publications, supplementary tables and recent Roman discoveries. Document incomplete coverage.
+
+12. **Recalculate the actual footprint** using WCS polygons and pixel-level acceptance masks. Correct the 51-object coverage statement.
+
+13. **Document both selection functions accurately** and restore the missing field-ranking provenance. Distinguish the 84 contact-sheet inspections from the nine detailed six-panel inspections.
+
+14. **Remove the unsupported forecast agreement and full-footprint extrapolation.** Replace the incorrect Collett citation with appropriate Roman literature where relevant.
+
+15. **Perform explicit contamination tests**, including negative controls, injected synthetic lenses, ordinary red galaxies, blue companions, rings and mergers. Report recovery and false-positive rates.
+
+16. **Use the available F106 and F129 imaging** for independent color and morphology checks, particularly for proposed multiple images. The archived program inventory indicates both additional filters are available for all 22 searched skycells.
+
+17. **Attempt PSF-convolved lens modeling** of at least RLENS-01 and RLENS-02 before assigning high-confidence grades. Test whether multiple features can be mapped to a common source with physically plausible deflector parameters.
+
+---
+
+## Final assessment
+
+There is sufficient evidence to justify continued investigation and potentially a useful preliminary candidate release. RLENS-01 is scientifically promising. RLENS-02 deserves careful deblending and renewed assessment.
+
+The strongest numerical findings against acceptance are the contaminated arc masks, invalid F213 pixels, uncalibrated significances, incorrect footprint membership calculation, conflicting archival receipts and unsupported novelty claims.
+
+None establishes that the candidates are false lenses. They establish that the current evidence cannot sustain the manuscript's confidence level.
+
+**VERDICT: REVISE**

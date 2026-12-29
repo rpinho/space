@@ -1,0 +1,92 @@
+**VERDICT: REVISE (major).** RLENS-01 is a real, interesting candidate. The report overstates the other four, and the novelty audit doesn't support what it claims. I re-ran the photometry on the saved cutouts, checked the image coordinates, and re-queried NED and VizieR. I changed no project files.
+
+## 1. Novelty audit: fails as written
+
+- **Six of the 19 catalogues don't exist on the VizieR mirror used.** It returns "Table or Catalog not found" for these, and the script counts that as zero hits:
+  - `J/PASJ/70/S29`
+  - `J/A+A/636/A87`
+  - `J/MNRAS/535/1625`
+  - `J/ApJS/274/16`
+  - `J/MNRAS/512/5960`
+  - `J/ApJ/932/107`
+- **SuGOHI I, IV and X and Storfer+2024 were therefore never searched.** [SuGOHI X](https://arxiv.org/abs/2312.07333) matters most, because it is a large HSC search.
+- **Two more catalogues have no entries in the field:** Rojas (`J/A+A/668/A73`) and KiDS (`J/MNRAS/484/3879`). The honest count is 0 hits in 13 existing catalogues, 11 of which have entries in the XMM-LSS box.
+- **Four of the five NED receipts are wrong.** They are blank for RLENS-01 to 04, but NED lists a galaxy or source at every position:
+
+| ID | NED source | z (flag PUN, photometric) |
+|---|---|---|
+| 01 | WISEA J021856.23-035538.5 | 1.148 |
+| 02 | WISEA J021823.27-035827.9 | 1.239 |
+| 03 | WISEA J021814.81-035512.2 | 0.811 |
+| 04 | WISEA J021859.42-035154.3 | 0.879 |
+| 05 | SSTSL2 J021843.83-034310.6 | 0.995 |
+
+- **The likely cause is in script 07, lines 100–109.** Any non-200 NED reply is saved as an empty list, and I got intermittent 503s myself. The project's own `batch1_novelty_audit.json` already held the RLENS-01 match.
+- **None of these NED entries is typed as a lens.** "No NED lens entry" survives, but the archived receipts don't show it.
+- **The SIMBAD outage is disclosed**, which is good. SIMBAD is still an unfinished check.
+
+## 2. Calculations
+
+**Correct**
+- **AB zeropoint:** the conversion is right (26.77 for summed MJy/sr pixels).
+- **SIS coefficient:** 28.8 is right.
+- **Orientation:** +x is west and +y is north, so RLENS-01 west, RLENS-02 southwest and the control's eastern arc are correct.
+- **Area:** about 0.115 deg² is fair. I get 0.126 deg² for the union and 0.117 deg² inside the 110 px border. Overlap is only about 2%, so the "10% edge/overlap" explanation needs rewording.
+
+**Wrong or misleading**
+- **`sigma_v` uses the wrong inputs.** For z_l = 0.6 and z_s = 2.0, D_ls/D_s is 0.574 (flat ΛCDM, Ωm = 0.3), not 0.62. NED also puts all five deflectors at z = 0.81–1.24.
+- **RLENS-01 then becomes demanding.** At z_l = 1.148, `theta_E` = 1.57" needs about 429 km/s for z_s = 2, or 357 km/s for z_s = 3, not 297.
+- **`theta_E` is really the mean arc radius, and its "±" is the arc's radial spread.** The control gives 1.50" against the quoted 1.27–1.4", so the method runs high.
+- **The RLENS-02 photometry is contaminated.** Its 27.5 peak SNR comes from a separate galaxy 1.78" to the west-northwest. The arc itself peaks at 25.9, at r ≈ 0.69", with colour −0.49 rather than +0.54. The CSV's 1.0 ± 0.5" and 237 km/s inherit the error.
+- **RLENS-01 has 22 missing F213 pixels beside the core.** They are zero-filled, which creates a false blue component at 0.61" west. The main arc alone has colour 0.00, so Δ is 2.00, not 2.14.
+- **The SNRs are not true sigmas.** Peak SNR divides a smoothed map by unsmoothed noise. Integrated SNR ignores correlated noise, which is about 2.4–2.6 times white noise in 8×8 px blocks. RLENS-01's 95 is nearer 40.
+- **No PSF matching between F087 and F213.** This can leave false blue rings at small radii.
+
+## 3. Candidate grades
+
+| ID | Claimed | My grade | Reason |
+|---|---|---|---|
+| 01 | A | B, the lead candidate | Convincing detached arc, but no confirmed counter-image |
+| 02 | A- | B/C | Three F146 peaks within about 0.5"; a clumpy merger or star-forming ring fits too |
+| 03 | A- | C | Diffuse blue excess in every direction, stronger to the west; fits a colour gradient, PSF mismatch or a disk |
+| 04 | B | C | Only a 20-pixel feature, to the **northeast**, not north; the 0.73" and 1.08" radii seem to be different features |
+| 05 | B | C or reject | Three sources of similar F146 brightness, like a compact group; the second knot is **west**, not south |
+
+- **RLENS-01's arc could be singly imaged.** For an SIS, that allows a `theta_E` as low as about half the arc radius.
+- **There is a weak residual 0.61" to the east, opposite the arc.** If it is a real counter-image, `theta_E` is about 1.1" and the required mass is more plausible. This is the most valuable test to run.
+- **RLENS-05's radius is measured from the wrong point.** The catalogue position is about 0.3" from the red galaxy's peak.
+
+## 4. Claims and false-positive risk
+
+- **"Zero-False-Positive Vetting" is indefensible.** There were no injected lenses, no blank-field or non-lens test, and no independent graders.
+- **The scores don't separate lenses from non-lenses.** Rejected B2-05 (80.9) and B2-14 (71.9) outscore four of the five accepted candidates. Half of the red sample reaches RLENS-03's peak SNR.
+- **"3,426 red ellipticals" is wrong.** Batch 1 allowed colours above 0.5 or missing. Only about 2,560 entries exceed 1.15, and 12 entries are in duplicate pairs.
+- **Only 84 of about 410 objects passing the automated cuts are reported as inspected.** The search is incomplete by an unknown amount.
+- **The forecast comparison fails.**
+  - To my knowledge, Collett (2015) covers DES, LSST and Euclid, not Roman.
+  - Roman forecasts run from about 8.5/deg² ([Weiner+2020](https://arxiv.org/abs/2010.15173)) to about 94/deg² ([Wedig+2025](https://arxiv.org/abs/2506.03390)), dividing their totals by survey area.
+  - Your rates are 26 (+25/−14) and 43 (+29/−19) per deg² from 3 and 5 unconfirmed objects, so "agrees closely" means nothing.
+- **The control's counter-image was not flagged automatically** (`has_counter = False`).
+- **The LRG ranking can't be reproduced.** The saved query result is a database error, and the Batch 2 skycells are hard-coded.
+
+## Required fixes
+
+1. Remove the six missing catalogues from the count. Search their published tables directly, plus the SuGOHI database, and state each catalogue's coverage.
+2. Make failed queries stop the script or record an error. Re-run NED and SIMBAD, and archive the raw replies.
+3. Add the five NED matches and photometric redshifts, and label RLENS-05's z = 0.995 as photometric.
+4. Recompute `sigma_v` over a range of z_s with the correct distance ratio, or drop it.
+5. Rename `theta_E` to "arc radius" until there is a lens model, and relabel the "±".
+6. Measure only the arc component, mask neighbours and missing pixels, and centre on the deflector peak. Regenerate the table and CSV.
+7. Recompute the SNRs with empirical, correlated noise.
+8. PSF-match the bands and redo the subtraction, especially for RLENS-02, 03 and 04.
+9. Fit an SIE model to RLENS-01 and test the eastern residual as a counter-image.
+10. Regrade as above, using several blind graders and a published grading scale.
+11. Run injection-recovery and non-lens tests. Report completeness and purity.
+12. Delete "Zero-False-Positive", "unmistakable", "ruthlessly", "brand-new" and "hundreds await". Use "candidate not found in the catalogues searched", and retitle the report to match.
+13. Correct the sample size, duplicates, inspected fraction, area wording and the RLENS-04 and 05 directions.
+14. Replace the Collett comparison with Roman forecasts and Poisson errors, or remove it.
+15. Document how the Batch 2 skycells were chosen, and disclose the failed LRG query.
+
+**A defensible claim today:** one promising lens candidate (RLENS-01) and up to four lower-confidence ones, all without spectroscopy or lens models. Novelty is still provisional.
+
+**VERDICT: REVISE**

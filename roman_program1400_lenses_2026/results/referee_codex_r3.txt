@@ -1,0 +1,7 @@
+VERDICT: REVISE
+
+- **Photometry verified.** Reproduced all six objects, including RLENS-02 at 10σ, 0.64″, PA 221°, Δ +2.34, and RLENS-03 at 339°, diffuse/ring, Grade C+.
+- **Table verified.** CSV-generated Markdown matches REPORT.md byte for byte. Grades and provisional novelty wording are appropriate.
+- **PSF verified.** The 1.00 px kernel and boundary-normalized detection are correct. Normalizing the sky patches also leaves every reported SNR unchanged.
+- **NED discrepancy remains.** RLENS-05 is reported as `NO_MATCH`, despite an archived same-radius 6″ query returning SSTSL2 at z = 0.995262. Reconcile this and preserve the successful retry receipts.
+- **Minor wording correction.** The script docstring still describes 8σ and 0.65″ instead of 10σ and 0.64″.

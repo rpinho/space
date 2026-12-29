@@ -1,0 +1,901 @@
+{
+  "timestamp_utc": "2026-12-29T23:14:02Z",
+  "catalog_validation": [
+    {
+      "catalog": "J/ApJ/749/38",
+      "desc": "SL2S (More+2012)",
+      "exists_on_mirror": true,
+      "has_xmmlss_entries": true
+    },
+    {
+      "catalog": "J/ApJ/777/97",
+      "desc": "SL2S (Sonnenfeld+2013)",
+      "exists_on_mirror": true,
+      "has_xmmlss_entries": true
+    },
+    {
+      "catalog": "J/ApJ/867/107",
+      "desc": "SuGOHI II (Wong+2018)",
+      "exists_on_mirror": true,
+      "has_xmmlss_entries": true
+    },
+    {
+      "catalog": "J/MNRAS/495/1291",
+      "desc": "SuGOHI V (Jaelani+2020)",
+      "exists_on_mirror": true,
+      "has_xmmlss_entries": true
+    },
+    {
+      "catalog": "J/A+A/642/A148",
+      "desc": "SuGOHI VI (Sonnenfeld+2020)",
+      "exists_on_mirror": true,
+      "has_xmmlss_entries": true
+    },
+    {
+      "catalog": "J/ApJ/894/78",
+      "desc": "DESI Legacy (Huang+2020)",
+      "exists_on_mirror": true,
+      "has_xmmlss_entries": true
+    },
+    {
+      "catalog": "J/ApJ/909/27",
+      "desc": "DESI Legacy (Huang+2021)",
+      "exists_on_mirror": true,
+      "has_xmmlss_entries": true
+    },
+    {
+      "catalog": "J/A+A/644/A163",
+      "desc": "HOLISMOKES IV / HSC (Canameras+2020)",
+      "exists_on_mirror": true,
+      "has_xmmlss_entries": true
+    },
+    {
+      "catalog": "J/A+A/653/L6",
+      "desc": "HOLISMOKES VI / HSC (Canameras+2021)",
+      "exists_on_mirror": true,
+      "has_xmmlss_entries": true
+    },
+    {
+      "catalog": "J/A+A/668/A73",
+      "desc": "DES Strong Lenses (Rojas+2022)",
+      "exists_on_mirror": true,
+      "has_xmmlss_entries": false
+    },
+    {
+      "catalog": "J/ApJS/243/17",
+      "desc": "DES Strong Lenses (Jacobs+2019)",
+      "exists_on_mirror": true,
+      "has_xmmlss_entries": true
+    },
+    {
+      "catalog": "J/MNRAS/484/3879",
+      "desc": "KiDS Strong Lenses (Petrillo+2019)",
+      "exists_on_mirror": true,
+      "has_xmmlss_entries": false
+    },
+    {
+      "catalog": "J/A+A/662/A4",
+      "desc": "DESI/Legacy Lenses (Stein+2022)",
+      "exists_on_mirror": true,
+      "has_xmmlss_entries": true
+    },
+    {
+      "catalog": "J/A+A/699/A350",
+      "desc": "HOLISMOKES XVI / HSC-PDR3 (Canameras+2025)",
+      "exists_on_mirror": true,
+      "has_xmmlss_entries": true
+    }
+  ],
+  "verified_catalogs_total": 14,
+  "verified_catalogs_xmmlss": 12,
+  "candidates": {
+    "CTRL-SL2S": {
+      "ned": {
+        "http_status": 200,
+        "hits": [
+          {
+            "name": "SSTSL2 J021737.14-051329.4",
+            "ra": "34.40479",
+            "dec": "-5.22485",
+            "type": "IrS",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "WISEA J021737.15-051329.4",
+            "ra": "34.40483",
+            "dec": "-5.22484",
+            "type": "IrS",
+            "z": "0.647350",
+            "z_flag": "SLS",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "SL2S J0217-0513 FG",
+            "ra": "34.40483",
+            "dec": "-5.22487",
+            "type": "G",
+            "z": "0.646156",
+            "z_flag": "SLS",
+            "sep_arcmin": "20.8V"
+          },
+          {
+            "name": "SL2S J0217-0513 BG",
+            "ra": "34.40483",
+            "dec": "-5.22472",
+            "type": "G",
+            "z": "1.850000",
+            "z_flag": "UUN",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "SSTSL2 J021737.14-051329.6",
+            "ra": "34.40478",
+            "dec": "-5.22490",
+            "type": "IrS",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "SL2S J02176-0513:[TGL2009] R2'",
+            "ra": "34.40461",
+            "dec": "-5.22484",
+            "type": "G_Lens",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "SL2S J02176-0513:[TGL2009] R2",
+            "ra": "34.40463",
+            "dec": "-5.22493",
+            "type": "G_Lens",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "SL2S J02176-0513:[TGL2009] Q4",
+            "ra": "34.40449",
+            "dec": "-5.22481",
+            "type": "G_Lens",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "SL2S J02176-0513:[TGL2009] Q1'",
+            "ra": "34.40510",
+            "dec": "-5.22472",
+            "type": "G_Lens",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "SL2S J02176-0513:[TGL2009] Q2'",
+            "ra": "34.40511",
+            "dec": "-5.22491",
+            "type": "G_Lens",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "SL2S J02176-0513:[TGL2009] Q4'",
+            "ra": "34.40449",
+            "dec": "-5.22481",
+            "type": "G_Lens",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "SL2S J02176-0513:[TGL2009] Q1",
+            "ra": "34.40503",
+            "dec": "-5.22453",
+            "type": "G_Lens",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "SL2S J02176-0513:[TGL2009] Q2",
+            "ra": "34.40509",
+            "dec": "-5.22498",
+            "type": "G_Lens",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "SL2S J02176-0513:[TGL2009] Q3",
+            "ra": "34.40503",
+            "dec": "-5.22511",
+            "type": "G_Lens",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "[MSC2017] J021737.24-051329.6",
+            "ra": "34.40517",
+            "dec": "-5.22489",
+            "type": "G",
+            "z": "1.843900",
+            "z_flag": "SUN",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "SL2S J02176-0513:[TGL2009] Q3'",
+            "ra": "34.40498",
+            "dec": "-5.22516",
+            "type": "G_Lens",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "SL2S J02176-0513:[TGL2009] R1",
+            "ra": "34.40509",
+            "dec": "-5.22419",
+            "type": "G_Lens",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "SL2S J02176-0513:[TGL2009] R1'",
+            "ra": "34.40516",
+            "dec": "-5.22424",
+            "type": "G_Lens",
+            "z": "0.647000",
+            "z_flag": "UUN",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "[GGF2013] 09060",
+            "ra": "34.40557",
+            "dec": "-5.22552",
+            "type": "G",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "SSTSL2 J021737.42-051330.2",
+            "ra": "34.40584",
+            "dec": "-5.22503",
+            "type": "VisS",
+            "z": "0.770000",
+            "z_flag": "PUN",
+            "sep_arcmin": "24.8B"
+          },
+          {
+            "name": "[GGF2013] 09415",
+            "ra": "34.40485",
+            "dec": "-5.22374",
+            "type": "G",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "SSTSL2 J021737.43-051329.4",
+            "ra": "34.40603",
+            "dec": "-5.22467",
+            "type": "IrS",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "[GGF2013] 09417",
+            "ra": "34.40609",
+            "dec": "-5.22438",
+            "type": "G",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "[KCG2024] 52581",
+            "ra": "34.40539",
+            "dec": "-5.22353",
+            "type": "G",
+            "z": "6.170000",
+            "z_flag": "PUN",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "[GGF2013] 09449",
+            "ra": "34.40336",
+            "dec": "-5.22439",
+            "type": "G",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "[GGF2013] 09399",
+            "ra": "34.40444",
+            "dec": "-5.22326",
+            "type": "G",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          }
+        ],
+        "primary_match": {
+          "name": "SSTSL2 J021737.14-051329.4",
+          "ra": "34.40479",
+          "dec": "-5.22485",
+          "type": "IrS",
+          "z": "",
+          "z_flag": "",
+          "sep_arcmin": ""
+        }
+      },
+      "vizier_hits": [
+        {
+          "table": "J/ApJ/777/97/table4",
+          "n": 1
+        },
+        {
+          "table": "J/ApJ/867/107/sample",
+          "n": 1
+        },
+        {
+          "table": "J/MNRAS/495/1291/tablea2",
+          "n": 1
+        },
+        {
+          "table": "J/A+A/642/A148/sugohi",
+          "n": 1
+        },
+        {
+          "table": "J/A+A/653/L6/table1",
+          "n": 1
+        },
+        {
+          "table": "J/ApJS/243/17/table1",
+          "n": 1
+        },
+        {
+          "table": "J/A+A/662/A4/tableb2",
+          "n": 1
+        },
+        {
+          "table": "J/A+A/699/A350/table2",
+          "n": 1
+        }
+      ],
+      "metrics": {
+        "id": "CTRL-SL2S",
+        "grade": "Control (Known)",
+        "skycell": "035m06x53y59",
+        "ra": 34.4048,
+        "dec": -5.2248,
+        "r_arc_arcsec": 1.42,
+        "r_rms_arcsec": 0.11,
+        "arc_pa_deg": 101.0,
+        "arc_npix": 469,
+        "bad_f213_px": 0,
+        "def_f146": 19.94,
+        "def_087_213": 1.51,
+        "arc_f087": 22.13,
+        "arc_f213": "22.40",
+        "arc_087_213": -0.27,
+        "delta_col_mag": 1.78,
+        "emp_snr_col_psfmatch": 69.5,
+        "emp_snr_f087": 73.9,
+        "emp_snr_f213": 33.2,
+        "ned_name": "SSTSL2 J021737.14-051329.4",
+        "ned_type": "IrS",
+        "ned_z_phot": "N/A",
+        "ned_z_flag": "",
+        "vizier_hits_verified": 8,
+        "sis_sigv_zs25_kms": 288.0
+      },
+      "ned_v3": {
+        "http_status": 200,
+        "hits": [
+          {
+            "name": "SSTSL2 J021737.14-051329.4",
+            "ra": "34.40479",
+            "dec": "-5.22485",
+            "type": "IrS",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "WISEA J021737.15-051329.4",
+            "ra": "34.40483",
+            "dec": "-5.22484",
+            "type": "IrS",
+            "z": "0.647350",
+            "z_flag": "SLS",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "SL2S J0217-0513 FG",
+            "ra": "34.40483",
+            "dec": "-5.22487",
+            "type": "G",
+            "z": "0.646156",
+            "z_flag": "SLS",
+            "sep_arcmin": "20.8V"
+          },
+          {
+            "name": "SL2S J0217-0513 BG",
+            "ra": "34.40483",
+            "dec": "-5.22472",
+            "type": "G",
+            "z": "1.850000",
+            "z_flag": "UUN",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "SSTSL2 J021737.14-051329.6",
+            "ra": "34.40478",
+            "dec": "-5.22490",
+            "type": "IrS",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "SL2S J02176-0513:[TGL2009] R2'",
+            "ra": "34.40461",
+            "dec": "-5.22484",
+            "type": "G_Lens",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "SL2S J02176-0513:[TGL2009] R2",
+            "ra": "34.40463",
+            "dec": "-5.22493",
+            "type": "G_Lens",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "SL2S J02176-0513:[TGL2009] Q4",
+            "ra": "34.40449",
+            "dec": "-5.22481",
+            "type": "G_Lens",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "SL2S J02176-0513:[TGL2009] Q1'",
+            "ra": "34.40510",
+            "dec": "-5.22472",
+            "type": "G_Lens",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "SL2S J02176-0513:[TGL2009] Q2'",
+            "ra": "34.40511",
+            "dec": "-5.22491",
+            "type": "G_Lens",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "SL2S J02176-0513:[TGL2009] Q4'",
+            "ra": "34.40449",
+            "dec": "-5.22481",
+            "type": "G_Lens",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "SL2S J02176-0513:[TGL2009] Q1",
+            "ra": "34.40503",
+            "dec": "-5.22453",
+            "type": "G_Lens",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "SL2S J02176-0513:[TGL2009] Q2",
+            "ra": "34.40509",
+            "dec": "-5.22498",
+            "type": "G_Lens",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "SL2S J02176-0513:[TGL2009] Q3",
+            "ra": "34.40503",
+            "dec": "-5.22511",
+            "type": "G_Lens",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "[MSC2017] J021737.24-051329.6",
+            "ra": "34.40517",
+            "dec": "-5.22489",
+            "type": "G",
+            "z": "1.843900",
+            "z_flag": "SUN",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "SL2S J02176-0513:[TGL2009] Q3'",
+            "ra": "34.40498",
+            "dec": "-5.22516",
+            "type": "G_Lens",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "SL2S J02176-0513:[TGL2009] R1",
+            "ra": "34.40509",
+            "dec": "-5.22419",
+            "type": "G_Lens",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "SL2S J02176-0513:[TGL2009] R1'",
+            "ra": "34.40516",
+            "dec": "-5.22424",
+            "type": "G_Lens",
+            "z": "0.647000",
+            "z_flag": "UUN",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "[GGF2013] 09060",
+            "ra": "34.40557",
+            "dec": "-5.22552",
+            "type": "G",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "SSTSL2 J021737.42-051330.2",
+            "ra": "34.40584",
+            "dec": "-5.22503",
+            "type": "VisS",
+            "z": "0.770000",
+            "z_flag": "PUN",
+            "sep_arcmin": "24.8B"
+          },
+          {
+            "name": "[GGF2013] 09415",
+            "ra": "34.40485",
+            "dec": "-5.22374",
+            "type": "G",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "SSTSL2 J021737.43-051329.4",
+            "ra": "34.40603",
+            "dec": "-5.22467",
+            "type": "IrS",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "[GGF2013] 09417",
+            "ra": "34.40609",
+            "dec": "-5.22438",
+            "type": "G",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "[KCG2024] 52581",
+            "ra": "34.40539",
+            "dec": "-5.22353",
+            "type": "G",
+            "z": "6.170000",
+            "z_flag": "PUN",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "[GGF2013] 09449",
+            "ra": "34.40336",
+            "dec": "-5.22439",
+            "type": "G",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          },
+          {
+            "name": "[GGF2013] 09399",
+            "ra": "34.40444",
+            "dec": "-5.22326",
+            "type": "G",
+            "z": "",
+            "z_flag": "",
+            "sep_arcmin": ""
+          }
+        ],
+        "raw_snippet": ""
+      }
+    },
+    "RLENS-01": {
+      "ned": {
+        "http_status": 200,
+        "hits": [
+          {
+            "name": "WISEA J021856.23-035538.5",
+            "ra": "34.73426",
+            "dec": "-3.92747",
+            "type": "G",
+            "z": "1.147830",
+            "z_flag": "PUN",
+            "sep_arcmin": "24.0r"
+          }
+        ],
+        "primary_match": {
+          "name": "WISEA J021856.23-035538.5",
+          "ra": "34.73426",
+          "dec": "-3.92747",
+          "type": "G",
+          "z": "1.147830",
+          "z_flag": "PUN",
+          "sep_arcmin": "24.0r"
+        }
+      },
+      "vizier_hits": [],
+      "metrics": {
+        "id": "RLENS-01",
+        "grade": "B+ (Lead)",
+        "skycell": "035m03x48y37",
+        "ra": 34.734359,
+        "dec": -3.927481,
+        "r_arc_arcsec": 1.61,
+        "r_rms_arcsec": 0.13,
+        "arc_pa_deg": 282.0,
+        "arc_npix": 255,
+        "bad_f213_px": 166,
+        "def_f146": 21.4,
+        "def_087_213": 2.0,
+        "arc_f087": 23.57,
+        "arc_f213": "23.57",
+        "arc_087_213": 0.0,
+        "delta_col_mag": 2.0,
+        "emp_snr_col_psfmatch": 27.6,
+        "emp_snr_f087": 30.2,
+        "emp_snr_f213": 10.0,
+        "ned_name": "WISEA J021856.23-035538.5",
+        "ned_type": "G",
+        "ned_z_phot": "1.147830",
+        "ned_z_flag": "PUN",
+        "vizier_hits_verified": 0,
+        "sis_sigv_zs25_kms": 388.0
+      },
+      "ned_v3": {
+        "http_status": 200,
+        "hits": [
+          {
+            "name": "WISEA J021856.23-035538.5",
+            "ra": "34.73426",
+            "dec": "-3.92747",
+            "type": "G",
+            "z": "1.147830",
+            "z_flag": "PUN",
+            "sep_arcmin": "24.0r"
+          }
+        ],
+        "raw_snippet": ""
+      }
+    },
+    "RLENS-02": {
+      "ned": {
+        "http_status": 503,
+        "hits": [],
+        "primary_match": null
+      },
+      "vizier_hits": [],
+      "metrics": {
+        "id": "RLENS-02",
+        "grade": "B",
+        "skycell": "035m03x50y36",
+        "ra": 34.596967,
+        "dec": -3.974421,
+        "r_arc_arcsec": 0.7,
+        "r_rms_arcsec": 0.16,
+        "arc_pa_deg": 244.0,
+        "arc_npix": 616,
+        "bad_f213_px": 0,
+        "def_f146": 21.6,
+        "def_087_213": 1.94,
+        "arc_f087": 22.88,
+        "arc_f213": "22.38",
+        "arc_087_213": 0.5,
+        "delta_col_mag": 1.44,
+        "emp_snr_col_psfmatch": 41.6,
+        "emp_snr_f087": 34.4,
+        "emp_snr_f213": 19.8,
+        "ned_name": "None",
+        "ned_type": "None",
+        "ned_z_phot": "N/A",
+        "ned_z_flag": "",
+        "vizier_hits_verified": 0,
+        "sis_sigv_zs25_kms": 203.0
+      },
+      "ned_v3": {
+        "http_status": 503,
+        "hits": [],
+        "raw_snippet": "NED query failed after 3 attempts"
+      }
+    },
+    "RLENS-03": {
+      "ned": {
+        "http_status": 200,
+        "hits": [
+          {
+            "name": "WISEA J021814.81-035512.2",
+            "ra": "34.56170",
+            "dec": "-3.92008",
+            "type": "VisS",
+            "z": "0.811340",
+            "z_flag": "PUN",
+            "sep_arcmin": "22.2r"
+          }
+        ],
+        "primary_match": {
+          "name": "WISEA J021814.81-035512.2",
+          "ra": "34.56170",
+          "dec": "-3.92008",
+          "type": "VisS",
+          "z": "0.811340",
+          "z_flag": "PUN",
+          "sep_arcmin": "22.2r"
+        }
+      },
+      "vizier_hits": [],
+      "metrics": {
+        "id": "RLENS-03",
+        "grade": "B-/C+",
+        "skycell": "035m03x51y37",
+        "ra": 34.561744,
+        "dec": -3.920039,
+        "r_arc_arcsec": 0.88,
+        "r_rms_arcsec": 0.23,
+        "arc_pa_deg": 296.0,
+        "arc_npix": 1077,
+        "bad_f213_px": 0,
+        "def_f146": 20.85,
+        "def_087_213": 2.17,
+        "arc_f087": 23.95,
+        "arc_f213": "23.66",
+        "arc_087_213": 0.29,
+        "delta_col_mag": 1.88,
+        "emp_snr_col_psfmatch": 26.4,
+        "emp_snr_f087": 10.7,
+        "emp_snr_f213": 5.7,
+        "ned_name": "WISEA J021814.81-035512.2",
+        "ned_type": "VisS",
+        "ned_z_phot": "0.811340",
+        "ned_z_flag": "PUN",
+        "vizier_hits_verified": 0,
+        "sis_sigv_zs25_kms": 243.0
+      },
+      "ned_v3": {
+        "http_status": 200,
+        "hits": [
+          {
+            "name": "WISEA J021814.81-035512.2",
+            "ra": "34.56170",
+            "dec": "-3.92008",
+            "type": "VisS",
+            "z": "0.811340",
+            "z_flag": "PUN",
+            "sep_arcmin": "22.2r"
+          }
+        ],
+        "raw_snippet": ""
+      }
+    },
+    "RLENS-04": {
+      "ned": {
+        "http_status": 503,
+        "hits": [],
+        "primary_match": null,
+        "error": "HTTPSConnectionPool(host='ned.ipac.caltech.edu', port=443): Read timed out. (read timeout=25)"
+      },
+      "vizier_hits": [],
+      "metrics": {
+        "id": "RLENS-04",
+        "grade": "C",
+        "skycell": "035m03x48y37",
+        "ra": 34.747692,
+        "dec": -3.864994,
+        "r_arc_arcsec": 0.71,
+        "r_rms_arcsec": 0.17,
+        "arc_pa_deg": 348.0,
+        "arc_npix": 244,
+        "bad_f213_px": 0,
+        "def_f146": 21.99,
+        "def_087_213": 2.59,
+        "arc_f087": 24.88,
+        "arc_f213": "24.52",
+        "arc_087_213": 0.36,
+        "delta_col_mag": 2.23,
+        "emp_snr_col_psfmatch": 14.7,
+        "emp_snr_f087": 13.2,
+        "emp_snr_f213": 6.6,
+        "ned_name": "None",
+        "ned_type": "None",
+        "ned_z_phot": "N/A",
+        "ned_z_flag": "",
+        "vizier_hits_verified": 0,
+        "sis_sigv_zs25_kms": 203.0
+      },
+      "ned_v3": {
+        "http_status": 503,
+        "hits": [],
+        "raw_snippet": "NED query failed after 3 attempts"
+      }
+    },
+    "RLENS-05": {
+      "ned": {
+        "http_status": 503,
+        "hits": [],
+        "primary_match": null
+      },
+      "vizier_hits": [],
+      "metrics": {
+        "id": "RLENS-05",
+        "grade": "C",
+        "skycell": "035m03x49y39",
+        "ra": 34.682628,
+        "dec": -3.719797,
+        "r_arc_arcsec": 0.85,
+        "r_rms_arcsec": 0.17,
+        "arc_pa_deg": 352.0,
+        "arc_npix": 285,
+        "bad_f213_px": 11,
+        "def_f146": 23.18,
+        "def_087_213": 1.58,
+        "arc_f087": 23.23,
+        "arc_f213": "22.91",
+        "arc_087_213": 0.32,
+        "delta_col_mag": 1.26,
+        "emp_snr_col_psfmatch": 32.4,
+        "emp_snr_f087": 51.3,
+        "emp_snr_f213": 20.1,
+        "ned_name": "None",
+        "ned_type": "None",
+        "ned_z_phot": "N/A",
+        "ned_z_flag": "",
+        "vizier_hits_verified": 0,
+        "sis_sigv_zs25_kms": 223.0
+      },
+      "ned_v3": {
+        "http_status": 503,
+        "hits": [],
+        "raw_snippet": "NED query failed after 3 attempts"
+      }
+    }
+  }
+}

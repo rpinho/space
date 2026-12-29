@@ -1,0 +1,59 @@
+**VERDICT: REVISE (targeted; no new observations or lens modelling needed)**
+
+Most Round-1 defects are fixed, and RLENS-01 holds up. But connected-component isolation fails for RLENS-02 and RLENS-03, so their published measurements don't describe the arcs in the text. I reran the photometry from the saved cutouts and coadds, and changed no project files.
+
+## Blocking
+
+**1. RLENS-02's row does not measure the southwestern arc.**
+- Removing the 1.78" neighbour worked. However, the 3σ component (616 px) still spans about 330° around the galaxy, merging the arc with other clumps.
+- At 10σ the southwestern arc separates cleanly, and its colour changes sign:
+
+| | Published | Arc alone (10σ) |
+|---|---|---|
+| Pixels | 616 | 161 |
+| Radius | 0.70" | 0.65" |
+| PA | 244° | 221° |
+| Arc F087−F213 | +0.50 | about −0.41 |
+| Δ colour | +1.44 | about +2.35 |
+
+- The published SNR of 41.6 also belongs to the merged structure. The fix probably strengthens this candidate.
+
+**2. RLENS-03 has no isolated arc.**
+- Its component (1,077 px) covers all 360°, so a PA of 296° is not an arc direction.
+- The excess is positive in every 30° sector and about twice as strong to the west. That fits a colour gradient or disk.
+- Call it a "diffuse asymmetric blue excess", grade it C or C+, and remove "blue arc" from the v2 card.
+
+**3. The report and CSV disagree.**
+- **Deflector F146:** the report still uses v1 values in 5 of 6 rows. For example, the control is 20.07 against 19.94 in the v2 CSV, and RLENS-05 is 23.24 against 23.18.
+- **RLENS-01 `sigma_v`:** at 1.61" I get 436, 387 and 363 km/s for z_s = 2, 2.5 and 3. The report says 430, 382 and 357, while the CSV says 388.
+
+**4. Failed NED queries still look like non-detections in the CSV.**
+- RLENS-02, 04 and 05 returned HTTP 503 but appear as `None` / `N/A`. This is the Round-1 defect again, now only in the CSV.
+- Their `sigma_v` values silently assume z_l = 0.65, although the report lists z_phot of 1.239, 0.879 and 0.995.
+- Add a query-status column and a `z_l` source column, or retry the queries.
+
+## Wording to correct
+- **PSF matching:** only the colour-difference map and `SNR_col` are matched. Arc magnitudes and Δ colours come from unmatched images, so "all final measurements" is wrong.
+- **PSF widths:** the script calls 0.09" and 0.19" "empirical", but they are hard-coded. My rough star fits give about 0.16–0.17" and 0.21", so the kernel may be too broad. A 1.0 px kernel barely changes most candidates, but RLENS-04 loses about 16% of its flux.
+- **Noise:** the 300 draws are attempts within one 33" patch, with sources not masked. In my rerun, 217–300 were valid per patch. RLENS-01 still gives SNR 22–30 across four patches, so its detection is secure.
+- **Centring:** the code uses a flux-weighted centroid within about 1 px of the F213 peak, not the peak itself.
+- **RLENS-04:** its component spans about 220° and has 34% of its flux near the inner cutoff. Don't call it an arc.
+- **RLENS-05:** the listed position is about 0.33" from the measured deflector. Give the deflector's coordinates.
+- **v2 card:** change "uncataloged" to "not found in the 12 catalogs searched". Withdraw the v1 card and videos, which claim "Brand-New Gravitational Lenses" and Grade A.
+
+## Resolved
+- **RLENS-01:** invalid-pixel masking works, and the arc is stable at 1.61", PA 282° and about 250 px under every kernel I tried. Grade B+ is acceptable as the lead candidate. The faint eastern residual at 0.59" also survives.
+- **Control:** the arc is recovered cleanly at 1.42".
+- **Catalogues:** the audit file supports 14 verified, 12 with XMM-LSS entries. HOLISMOKES XVI is included, and it recovers the control. The result is 0 hits for all five candidates and 8 for the control.
+- **Sample counts:** 1,973, 1,453, 2,560, 964, 237 and 175 all reproduce.
+- **SIS formula, area and claims:** the formula and Planck18 setup are correct. The area, provisional novelty, uncalibrated completeness and lack of a yield claim are stated honestly.
+
+## To reach ACCEPT
+1. Re-segment RLENS-02 at a higher threshold or with deblending, and apply the same rule to every object.
+2. Add azimuthal span to the table, and flag anything over about 180° as "not an isolated arc".
+3. Generate the report table directly from the CSV.
+4. Fix the NED and `z_l` fields and the wording above.
+
+Injection tests, spectroscopy and SIE modelling can stay as disclosed limitations for a preliminary release.
+
+**VERDICT: REVISE**
