@@ -1,0 +1,23 @@
+{
+  "video_16x9": "figures/roman_lenses_16x9_v3.mp4",
+  "video_9x16": "figures/roman_lenses_9x16_v3.mp4",
+  "ai_broll_used": false,
+  "sources": [
+    {
+      "kind": "real_telescope_data",
+      "description": "NASA Roman Space Telescope WFI Program 1400 calibrated skycell coadds (F087, F146, F213) via STScI MAST",
+      "ai_generated": false
+    },
+    {
+      "kind": "real_telescope_data",
+      "description": "Legacy Surveys DR10 ground-based optical cutout (RLENS-01) via legacysurvey.org",
+      "ai_generated": false
+    }
+  ],
+  "narration": {
+    "engine": "gemini-3.8-flash-tts",
+    "voice": "Charon",
+    "style_override": null,
+    "script_path": "results/vo_script_v3.txt"
+  }
+}
