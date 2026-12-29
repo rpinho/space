@@ -1,0 +1,22 @@
+{
+  "study_id": "interstellar_black_hole_audit_2026",
+  "version": "v1",
+  "media": [
+    "figures/interstellar_bh_reel_v1_9x16.mp4",
+    "figures/interstellar_nolan_vs_real_16x9.mp4"
+  ],
+  "ai_broll": false,
+  "renderer": "scripts/nolan_kerr_cinema.c (16-thread C exact Kerr Boyer-Lindquist Hamiltonian + Painleve-Gullstrand null geodesic ray-tracer, Planck CIE 1931 blackbody + g^4 Doppler beaming, Keplerian sheared turbulent plasma, optical Gaussian bloom + ACES filmic tonemapping; zero AI imagery) + scripts/compose_nolan_cinema.py",
+  "narration": {
+    "voice": "Charon",
+    "speed": "1.0x natural (ffmpeg silence-trimmed pauses only, zero atempo)",
+    "script": "launch_v1/reel_vo_script.txt",
+    "soundscape": "Procedural Python/NumPy 42 Hz + 63 Hz sub-bass drone and 1 Hz tick ducked -18 dB under Charon VO"
+  },
+  "sources": [
+    "Exact General Relativity Kerr Boyer-Lindquist & Painleve-Gullstrand C ray-tracer (scripts/nolan_kerr_cinema.c; max |H| = 7.76e-11, horizon shadow half-angle error = 1.06e-6 deg)",
+    "Event Horizon Telescope 2017 VLBI primary data (M87* 6.5e9 M_sun, Sgr A* 4.297e6 M_sun)",
+    "LIGO/Virgo/KAGRA GWOSC GWTC catalog (340 unique non-marginal BBH remnants, GW150914 61.5 M_sun, GW190521 147.4 M_sun)",
+    "James, von Tunzelmann, Franklin & Thorne (2015), Class. Quantum Grav. 32, 065001 (arXiv:1502.03808)"
+  ]
+}

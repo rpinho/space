@@ -14,6 +14,7 @@ All existing standalone repositories remain live at their original URLs so publi
 
 | Repository | Summary |
 |---|---|
+| [`interstellar_black_hole_audit_2026`](interstellar_black_hole_audit_2026/) | Exact Kerr & Painleve-Gullstrand C ray-tracing and tidal survival audit comparing *Interstellar*'s Gargantua against primary EHT VLBI (`M87*`, `Sgr A*`) and LIGO GWOSC (340 BBHs) data. Dual cross-lab blind referee ACCEPT, Zenodo [`10.5281/zenodo.25733774`](https://doi.org/10.5281/zenodo.25733774). |
 | [`galah-przybylski-analogs-2026`](https://github.com/rpinho/galah-przybylski-analogs-2026) | Seven refereed Przybylski's Star analogs in GALAH DR3/DR4 1D HERMES spectra and Gaia DR4 (3 novel Skydex targets + 4 held-out PR #1712 peers). |
 | [`gaia-dr4-accreted-halo-planets-2026`](https://github.com/rpinho/gaia-dr4-accreted-halo-planets-2026) | Gaia DR4 x TESS 6D kinematic and transit-vetting census of accreted-halo planet candidates. |
 | [`gaia-dr4-runaway-stars-2026`](https://github.com/rpinho/gaia-dr4-runaway-stars-2026) | Full-sky Gaia DR4 6D kinematic sweep for unreported unbound runaway and hypervelocity stars. |
