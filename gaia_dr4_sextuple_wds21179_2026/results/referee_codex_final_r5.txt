@@ -1,0 +1,743 @@
+OpenAI Codex v0.177.1
+--------
+workdir: .
+model: gpt-6.3-astra
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: high
+reasoning summaries: none
+session id: 01a2c227-33a6-71b2-bd15-3931c63674f1
+--------
+user
+Final sign-off check: Read scripts/09_final_audit_builder.py, results/sextuple_full_physics_audit.json, and REPORT.md. Verify that WDS (B/wds/wds), El-Badry+21 (J/MNRAS/506/2269), and MSC (J/ApJS/235/6) are now all queried live via VizieR ASU (asserting HTTP 200) and archived directly without hardcoded WDS/El-Badry rows, and that the script docstring accurately distinguishes live VizieR + cached Gaia CSVs from curated literature citations. End with a single line: VERDICT: ACCEPT or VERDICT: REVISE.
+codex
+I’ll trace each catalog from the request code to the archived JSON, then check the docstring and report against what the script actually does.
+exec
+/bin/zsh -lc 'wc -lc scripts/09_final_audit_builder.py results/sextuple_full_physics_audit.json REPORT.md
+cat scripts/09_final_audit_builder.py' in .
+ succeeded in 0ms:
+     448   26427 scripts/09_final_audit_builder.py
+    1422   48155 results/sextuple_full_physics_audit.json
+     108   24748 REPORT.md
+    1978   99330 total
+#!/usr/bin/env python3
+"""
+Reproducible Audit Builder: builds audit={} from scratch using cached primary Gaia DR4/DR3 CSVs,
+live VizieR ASU queries (J/ApJS/235/6 MSC, B/wds/wds WDS, J/MNRAS/506/2269 El-Badry+21),
+and curated literature citation metadata; NEVER reads any pre-existing audit JSON.
+"""
+import json
+import math
+import time
+from pathlib import Path
+import numpy as np
+import pandas as pd
+import requests
+from scipy.spatial import cKDTree
+
+OUT_DIR = Path(".")
+
+
+def thiele_innes_to_campbell(A, B, F, G):
+    u = 0.5 * (A*A + B*B + F*F + G*G)
+    v = A*G - B*F
+    disc = math.sqrt(max(0.0, u*u - v*v))
+    a = math.sqrt(max(0.0, u + disc))
+    cos_i = float(np.clip(v / max(a*a, 1e-12), -1.0, 1.0))
+    wpO = math.atan2(B - F, A + G)
+    wmO = math.atan2(-B - F, A - G)
+    omega, Omega = 0.5 * (wpO + wmO), 0.5 * (wpO - wmO)
+    if Omega < 0:
+        Omega += math.pi
+        omega += math.pi
+    return {
+        "a_mas": round(a, 4),
+        "inc_deg": round(math.degrees(math.acos(cos_i)), 2),
+        "omega_deg": round(math.degrees(omega) % 360.0, 2),
+        "Omega_deg": round(math.degrees(Omega) % 360.0, 2),
+    }
+
+
+def mardling_aarseth(P_out, P_in, e_out, q_out=0.2):
+    if P_out is None or P_in is None or P_in <= 0:
+        return None
+    if P_out < P_in:
+        P_out, P_in = P_in, P_out
+    a_crit = 2.8 * ((1.0 + q_out)**0.4) * ((1.0 + e_out)**0.4) / (max(1.0 - e_out, 0.01)**1.2)
+    P_crit = (a_crit**1.5) / math.sqrt(1.0 + q_out)
+    return {
+        "P_out_d": round(P_out, 3), "P_in_d": round(P_in, 4),
+        "P_ratio": round(P_out / P_in, 2), "P_ratio_crit_MA01": round(P_crit, 2),
+        "stability_margin": round((P_out / P_in) / P_crit, 2),
+        "stable": bool((P_out / P_in) > P_crit),
+    }
+
+
+def parse_corr_matrix(corr_str):
+    vals = [float(x) for x in str(corr_str).strip("()[] ").split(",")]
+    n_p = int((1 + math.sqrt(1 + 8 * len(vals))) / 2)
+    R = np.eye(n_p)
+    k = 0
+    for i in range(n_p):
+        for j in range(i):
+            R[i, j] = R[j, i] = vals[k]
+            k += 1
+    return R
+
+
+def mahalanobis_2d(v1, e1, v2, e2, rho):
+    C = np.array([[e1*e1, rho*e1*e2], [rho*e1*e2, e2*e2]], dtype=float)
+    v = np.array([v1, v2], dtype=float)
+    return float(math.sqrt(v @ np.linalg.inv(C) @ v))
+
+
+def query_vizier_live(catalog, coord_str, radius_as="60"):
+    r = requests.get(
+        "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+        params={"-source": catalog, "-c": coord_str, "-c.rs": radius_as, "-out.max": "5"},
+        timeout=20,
+    )
+    assert r.status_code == 200, f"VizieR {catalog} query failed: HTTP {r.status_code}"
+    lines = [ln for ln in r.text.splitlines() if ln.strip() and not ln.startswith("#")]
+    data_rows = lines[3:] if len(lines) > 3 else []
+    return {"catalog": catalog, "http_status": r.status_code, "n_rows": len(data_rows), "raw_rows": data_rows}
+
+
+def query_msc_live(coord_str):
+    return query_vizier_live("J/ApJS/235/6", coord_str, "60")
+
+
+def run_null_control(df_multi, n_trials=1000, seed=42):
+    ra0, dec0 = df_multi["ra"].values, df_multi["dec"].values
+    plx, plxe = df_multi["parallax"].values, df_multi["parallax_error"].values
+    pmra, pmdec = df_multi["pmra"].values, df_multi["pmdec"].values
+    pm_tot = np.hypot(pmra, pmdec)
+    rv = df_multi["radial_velocity"].values
+    ra0_r, dec0_r = np.radians(ra0), np.radians(dec0)
+    xyz0 = np.column_stack([np.cos(dec0_r)*np.cos(ra0_r), np.cos(dec0_r)*np.sin(ra0_r), np.sin(dec0_r)])
+    tree0 = cKDTree(xyz0)
+    max_chord = 2.0 * math.sin(math.radians(5.0 / 60.0) / 2.0)
+
+    obs = {"50k": 0, "50k_rv5": 0, "15k": 0, "15k_rv5": 0, "1500": 0, "1500_rv5": 0}
+    real_pairs = []
+    for i, j in tree0.query_pairs(r=max_chord):
+        dpm = math.hypot(pmra[i] - pmra[j], pmdec[i] - pmdec[j])
+        if dpm >= max(3.0, 0.12 * pm_tot[i]):
+            continue
+        plx_sig = abs(plx[i] - plx[j]) / math.hypot(plxe[i], plxe[j])
+        if plx_sig >= 4.0:
+            continue
+        dot = float(np.clip(np.dot(xyz0[i], xyz0[j]), -1.0, 1.0))
+        sep_as = math.degrees(math.acos(dot)) * 3600.0
+        dist_pc = 1000.0 / (0.5 * (plx[i] + plx[j]))
+        sep_au = sep_as * dist_pc
+        if sep_au >= 50000.0:
+            continue
+        rv_ok = np.isfinite(rv[i]) and np.isfinite(rv[j]) and abs(rv[i] - rv[j]) < 5.0
+        obs["50k"] += 1
+        if rv_ok: obs["50k_rv5"] += 1
+        if sep_au < 15000.0:
+            obs["15k"] += 1
+            if rv_ok: obs["15k_rv5"] += 1
+        if sep_au < 1500.0:
+            obs["1500"] += 1
+            if rv_ok: obs["1500_rv5"] += 1
+        real_pairs.append({
+            "sid1": int(df_multi.loc[i, "source_id"]), "sid2": int(df_multi.loc[j, "source_id"]),
+            "ra1": round(float(ra0[i]), 6), "dec1": round(float(dec0[i]), 6),
+            "ra2": round(float(ra0[j]), 6), "dec2": round(float(dec0[j]), 6),
+            "dist_pc": round(dist_pc, 1), "sep_arcsec": round(sep_as, 2), "sep_au": round(sep_au, 0),
+            "pm1": round(float(pm_tot[i]), 2), "dpm": round(dpm, 3), "plx_sig": round(plx_sig, 2),
+            "rv1": round(float(rv[i]), 2) if np.isfinite(rv[i]) else None,
+            "rv2": round(float(rv[j]), 2) if np.isfinite(rv[j]) else None,
+        })
+
+    rng = np.random.default_rng(seed)
+    sim = {"50k": 0, "50k_rv5": 0, "15k": 0, "15k_rv5": 0, "1500": 0, "1500_rv5": 0}
+    for _ in range(n_trials):
+        dra = rng.choice([-1.0, 1.0]) * rng.uniform(0.3, 2.5)
+        ddec = rng.uniform(-0.4, 0.4)
+        ra_s = np.radians((ra0 + dra / np.clip(np.cos(dec0_r), 0.1, 1.0)) % 360.0)
+        dec_s = np.radians(np.clip(dec0 + ddec, -89.9, 89.9))
+        xyz_s = np.column_stack([np.cos(dec_s)*np.cos(ra_s), np.cos(dec_s)*np.sin(ra_s), np.sin(dec_s)])
+        tree_s = cKDTree(xyz_s)
+        for i, nbrs in enumerate(tree_s.query_ball_point(xyz0, r=max_chord)):
+            if not nbrs:
+                continue
+            for j in nbrs:
+                if i == j:
+                    continue
+                dpm = math.hypot(pmra[i] - pmra[j], pmdec[i] - pmdec[j])
+                if dpm >= max(3.0, 0.12 * pm_tot[i]):
+                    continue
+                plx_sig = abs(plx[i] - plx[j]) / math.hypot(plxe[i], plxe[j])
+                if plx_sig >= 4.0:
+                    continue
+                dot = float(np.clip(np.dot(xyz0[i], xyz_s[j]), -1.0, 1.0))
+                sep_as = math.degrees(math.acos(dot)) * 3600.0
+                sep_au = sep_as * (1000.0 / (0.5 * (plx[i] + plx[j])))
+                if sep_au >= 50000.0:
+                    continue
+                rv_ok = np.isfinite(rv[i]) and np.isfinite(rv[j]) and abs(rv[i] - rv[j]) < 5.0
+                sim["50k"] += 1
+                if rv_ok: sim["50k_rv5"] += 1
+                if sep_au < 15000.0:
+                    sim["15k"] += 1
+                    if rv_ok: sim["15k_rv5"] += 1
+                if sep_au < 1500.0:
+                    sim["1500"] += 1
+                    if rv_ok: sim["1500_rv5"] += 1
+
+    null_summary = {
+        "n_trials": n_trials, "seed": seed, "n_catalog_stars": len(df_multi),
+        "observed_real_pairs": obs,
+        "simulated_directed_matches_total_1000_trials": sim,
+        "normalized_unordered_false_pairs_per_sky": {k: round((v / 2.0) / n_trials, 5) for k, v in sim.items()},
+        "poisson_95pct_upper_limit_for_zero_compact_matches": round(-math.log(0.05) / n_trials, 5),
+    }
+    return real_pairs, null_summary
+
+
+def main():
+    t0 = time.time()
+    df_multi = pd.read_csv(OUT_DIR / "results/pilot_b_nss_multi.csv").drop_duplicates("source_id").reset_index(drop=True)
+    df_orb = pd.read_csv(OUT_DIR / "results/sextuple_21pairs_orbits.csv")
+    df_gs = pd.read_csv(OUT_DIR / "results/top5_gaia_source.csv")
+    df_ap = pd.read_csv(OUT_DIR / "results/top5_astrophysical_params.csv")
+    df_mass = pd.read_csv(OUT_DIR / "results/top5_nss_masses.csv")
+    df_dr4_2 = pd.read_csv(OUT_DIR / "results/sext3_dr4_two_body.csv")
+    df_dr3_2 = pd.read_csv(OUT_DIR / "results/sext3_dr3_two_body.csv")
+    df_dr3_a = pd.read_csv(OUT_DIR / "results/sext3_dr3_accel.csv")
+    df_ac = pd.read_csv(OUT_DIR / "results/sext3_cone12as_gaia_dr4.csv")
+
+    # 1. Run full pair search + 1,000-trial null control from scratch
+    real_pairs, null_summary = run_null_control(df_multi, n_trials=1000, seed=42)
+    real_pairs.sort(key=lambda x: x["sep_au"])
+
+    # Filter the 5 pairs that have at least one OrbitalAlternativeMultiple
+    orb_types = {int(r.source_id): r.solution_type for r in df_orb.itertuples()}
+    top5 = [p for p in real_pairs if orb_types.get(p["sid1"]) == "OrbitalAlternativeMultiple" or orb_types.get(p["sid2"]) == "OrbitalAlternativeMultiple"]
+
+    # 2. Live VizieR queries (assert HTTP 200) for MSC (with Mizar control), WDS, and El-Badry+21
+    msc_mizar = query_msc_live("200.9814 +54.9254")
+    msc_sext3 = query_msc_live("319.746254 +26.550862")
+    msc_sext2 = query_msc_live("233.931993 -52.970205")
+    wds_sext3 = query_vizier_live("B/wds/wds", "319.746254 +26.550862", "30")
+    eb21_sext3 = query_vizier_live("J/MNRAS/506/2269", "319.746254 +26.550862", "30")
+    with open(OUT_DIR / "results/msc_query_responses.json", "w") as f:
+        json.dump({"mizar_positive_control": msc_mizar, "sext3_wds21179": msc_sext3, "sext2_tyc8696": msc_sext2,
+                   "wds_sext3": wds_sext3, "el_badry_2021_sext3": eb21_sext3}, f, indent=2)
+
+    # 3. Build every candidate record from scratch (audit = {})
+    candidates = []
+    for idx, p in enumerate(top5, 1):
+        rec = dict(p)
+        rec["candidate_id"] = f"SEXT-{idx}"
+        rec["components"] = {}
+        for tag, sid in [("A", p["sid1"]), ("B", p["sid2"])]:
+            orow = df_orb[df_orb["source_id"] == sid].iloc[0]
+            gsrow = df_gs[df_gs["source_id"] == sid].iloc[0]
+            aprows = df_ap[df_ap["source_id"] == sid]
+            aprow = aprows.iloc[0] if len(aprows) else None
+            mrows = df_mass[df_mass["source_id"] == sid]
+
+            c1 = thiele_innes_to_campbell(orow["a_thiele_innes"], orow["b_thiele_innes"], orow["f_thiele_innes"], orow["g_thiele_innes"])
+            c2 = stab = None
+            if pd.notna(orow.get("period2")):
+                c2 = thiele_innes_to_campbell(orow["a_thiele_innes2"], orow["b_thiele_innes2"], orow["f_thiele_innes2"], orow["g_thiele_innes2"])
+                p_out, p_in = max(float(orow["period"]), float(orow["period2"])), min(float(orow["period"]), float(orow["period2"]))
+                e_out = float(orow["eccentricity"]) if float(orow["period"]) >= float(orow["period2"]) else float(orow["eccentricity2"])
+                stab = mardling_aarseth(p_out, p_in, e_out)
+
+            acc_tot = acc_snr_diag = acc_ratio = None
+            if pd.notna(orow.get("acceleration_ra")):
+                ara, are = float(orow["acceleration_ra"]), float(orow["acceleration_ra_error"])
+                adec, adece = float(orow["acceleration_dec"]), float(orow["acceleration_dec_error"])
+                acc_tot = math.hypot(ara, adec)
+                acc_snr_diag = math.sqrt((ara / are)**2 + (adec / adece)**2)
+                a_max_wide = (4 * math.pi**2 * 3.0 / (max(p["sep_au"], 1.0)**2)) / p["dist_pc"] * 1000.0
+                acc_ratio = round(acc_tot / a_max_wide, 1)
+
+            jerk_tot = jerk_snr_diag = jerk_p = None
+            if pd.notna(orow.get("derivative_acceleration_ra")):
+                jra, jre = float(orow["derivative_acceleration_ra"]), float(orow["derivative_acceleration_ra_error"])
+                jde, jdee = float(orow["derivative_acceleration_dec"]), float(orow["derivative_acceleration_dec_error"])
+                jerk_tot = math.hypot(jra, jde)
+                jerk_snr_diag = math.sqrt((jra / jre)**2 + (jde / jdee)**2)
+                jerk_p = round(2.0 * math.pi * acc_tot / jerk_tot, 2)
+
+            masses_list = [{
+                "m1": round(float(mr.m1), 3) if pd.notna(mr.m1) else None,
+                "m2": round(float(mr.m2), 3) if pd.notna(mr.m2) else None,
+                "m2_range": [round(float(mr.m2_lower), 3) if pd.notna(mr.m2_lower) else None,
+                             round(float(mr.m2_upper), 3) if pd.notna(mr.m2_upper) else None],
+                "fluxratio": round(float(mr.fluxratio), 4) if pd.notna(mr.fluxratio) else None,
+                "method": mr.combination_method, "m1_ref": mr.m1_ref,
+            } for mr in mrows.itertuples()]
+
+            rec["components"][tag] = {
+                "source_id": sid, "solution_type": orow["solution_type"],
+                "period1_d": round(float(orow["period"]), 4), "period1_err": round(float(orow["period_error"]), 4),
+                "ecc1": round(float(orow["eccentricity"]), 4), "ecc1_err": round(float(orow["eccentricity_error"]), 4),
+                "a1_mas": round(float(orow["semi_major_axis"]), 4), "a1_err_mas": round(float(orow["semi_major_axis_error"]), 4),
+                "inc1_deg": round(float(orow["inclination"]), 2) if pd.notna(orow.get("inclination")) else c1["inc_deg"],
+                "period2_d": round(float(orow["period2"]), 4) if pd.notna(orow.get("period2")) else None,
+                "period2_err": round(float(orow["period2_error"]), 4) if pd.notna(orow.get("period2_error")) else None,
+                "ecc2": round(float(orow["eccentricity2"]), 4) if pd.notna(orow.get("eccentricity2")) else None,
+                "ecc2_err": round(float(orow["eccentricity2_error"]), 4) if pd.notna(orow.get("eccentricity2_error")) else None,
+                "a2_mas": round(float(orow["semi_major_axis2"]), 4) if pd.notna(orow.get("semi_major_axis2")) else None,
+                "a2_err_mas": round(float(orow["semi_major_axis2_error"]), 4) if pd.notna(orow.get("semi_major_axis2_error")) else None,
+                "inc2_deg": round(float(orow["inclination2"]), 2) if pd.notna(orow.get("inclination2")) else (c2["inc_deg"] if c2 else None),
+                "inc2_err_deg": round(float(orow["inclination2_error"]), 2) if pd.notna(orow.get("inclination2_error")) else None,
+                "significance": round(float(orow["significance"]), 2),
+                "gof": round(float(orow["gof"]), 3) if pd.notna(orow.get("gof")) else None,
+                "flags": int(orow["flags"]), "rv_used": int(orow["rv_used"]),
+                "campbell_1": c1, "campbell_2": c2, "stability_MA01": stab,
+                "accel_tot_mas_yr2": round(acc_tot, 4) if acc_tot is not None else None,
+                "accel_snr_diag": round(acc_snr_diag, 2) if acc_snr_diag is not None else None,
+                "accel_ratio_to_wide_companion": acc_ratio,
+                "jerk_tot_mas_yr3": round(jerk_tot, 4) if jerk_tot is not None else None,
+                "jerk_snr_diag": round(jerk_snr_diag, 2) if jerk_snr_diag is not None else None,
+                "jerk_P_char_yr": jerk_p,
+                "gmag": round(float(gsrow["phot_g_mean_mag"]), 3),
+                "M_G": round(float(gsrow["phot_g_mean_mag"]) - 5.0 * math.log10(p["dist_pc"] / 10.0), 2),
+                "teff_K": round(float(aprow["teff_gspphot"]), 0) if (aprow is not None and pd.notna(aprow.get("teff_gspphot"))) else None,
+                "nss_masses": masses_list,
+            }
+
+        dv_tan = 4.74047 * p["dpm"] * (p["dist_pc"] / 1000.0)
+        v_esc = math.sqrt(2.0 * 887.128 * 2.5 / max(p["sep_au"], 1.0))
+        rec["dv_tan_kms"] = round(dv_tan, 3)
+        rec["v_esc_2p5msun_kms"] = round(v_esc, 3)
+        candidates.append(rec)
+
+    # 4. Compute ALL deep SEXT-3 details directly from CSVs + correlation matrix
+    sidA, sidB = 1847647484240503808, 1847647479943626752
+    s3 = candidates[2]
+    oA = df_orb[df_orb["source_id"] == sidA].iloc[0]
+    oB = df_orb[df_orb["source_id"] == sidB].iloc[0]
+    gsA = df_gs[df_gs["source_id"] == sidA].iloc[0]
+    gsB = df_gs[df_gs["source_id"] == sidB].iloc[0]
+    dr3_a = df_dr3_a[df_dr3_a["source_id"] == sidA].iloc[0]
+    dr3_sb1_A = df_dr3_2[df_dr3_2["source_id"] == sidA].iloc[0]
+    dr4_sb1_B = df_dr4_2[df_dr4_2["solution_type"] == "SB1"].iloc[0]
+    dr4_orb_B = df_dr4_2[df_dr4_2["solution_type"] == "Orbital"].iloc[0]
+    dr3_orb_B = df_dr3_2[df_dr3_2["source_id"] == sidB].iloc[0]
+
+    # Exact correlation matrix extraction for A's accel (5,6) and jerk (7,8)
+    R_A = parse_corr_matrix(oA["correlations"])
+    rho_acc = float(R_A[5, 6])
+    rho_jerk = float(R_A[7, 8])
+    aA_ra, aA_ra_e = float(oA["acceleration_ra"]), float(oA["acceleration_ra_error"])
+    aA_dec, aA_dec_e = float(oA["acceleration_dec"]), float(oA["acceleration_dec_error"])
+    jA_ra, jA_ra_e = float(oA["derivative_acceleration_ra"]), float(oA["derivative_acceleration_ra_error"])
+    jA_dec, jA_dec_e = float(oA["derivative_acceleration_dec"]), float(oA["derivative_acceleration_dec_error"])
+    s_acc_cov = mahalanobis_2d(aA_ra, aA_ra_e, aA_dec, aA_dec_e, rho_acc)
+    s_jerk_cov = mahalanobis_2d(jA_ra, jA_ra_e, jA_dec, jA_dec_e, rho_jerk)
+
+    plxA, plxeA = float(gsA["parallax"]), float(gsA["parallax_error"])
+    plxB, plxeB = float(gsB["parallax"]), float(gsB["parallax_error"])
+    d_mean = 1000.0 / (0.5 * (plxA + plxB))
+
+    # J2000 propagation for WDS offset
+    dt_yr = -17.5
+    ra_j2000 = float(gsA["ra"]) + (float(gsA["pmra"]) * dt_yr / 3600000.0) / math.cos(math.radians(float(gsA["dec"])))
+    dec_j2000 = float(gsA["dec"]) + (float(gsA["pmdec"]) * dt_yr / 3600000.0)
+    wds_ra, wds_dec = (21 + 18/60 + 59.11/3600) * 15.0, 26 + 33/60 + 3.9/3600
+    wds_off_j2017 = math.hypot((float(gsA["ra"]) - wds_ra) * math.cos(math.radians(wds_dec)), float(gsA["dec"]) - wds_dec) * 3600.0
+    wds_off_j2000 = math.hypot((ra_j2000 - wds_ra) * math.cos(math.radians(wds_dec)), dec_j2000 - wds_dec) * 3600.0
+
+    # DR3->DR4 drift
+    drift_ra = (aA_ra - float(dr3_a["accel_ra"])) / 1.5
+    drift_ra_e = math.hypot(aA_ra_e, float(dr3_a["accel_ra_error"])) / 1.5
+    drift_dec = (aA_dec - float(dr3_a["accel_dec"])) / 1.5
+    drift_dec_e = math.hypot(aA_dec_e, float(dr3_a["accel_dec_error"])) / 1.5
+    ra_tens = abs(drift_ra - jA_ra) / math.hypot(drift_ra_e, jA_ra_e)
+    dec_tens = abs(drift_dec - jA_dec) / math.hypot(drift_dec_e, jA_dec_e)
+
+    # Heuristic Ac mass + 41.12d predicted K1 + B dark companion mass & outer reflex K_out
+    a_tot, j_tot = math.hypot(aA_ra, aA_dec), math.hypot(jA_ra, jA_dec)
+    aj_deg = math.degrees(math.acos(float(np.clip((aA_ra*jA_ra + aA_dec*jA_dec)/(a_tot*j_tot), -1, 1))))
+    P_char = 2.0 * math.pi * a_tot / j_tot
+    a_phot_mas = a_tot * (P_char / (2.0 * math.pi))**2
+    a_phot_au = a_phot_mas * d_mean / 1000.0
+    def solve_m_ac(M_in):
+        rhs = a_phot_au / (P_char**(2.0 / 3.0))
+        m = 0.08
+        for _ in range(30): m = rhs * ((M_in + m)**(2.0 / 3.0))
+        return round(m, 4)
+
+    incA_deg = float(s3["components"]["A"]["inc1_deg"])
+    a41_km = (float(oA["semi_major_axis"]) * d_mean / 1000.0) * 1.4959787e8
+    K1_41_pred = (2.0 * math.pi * a41_km * math.sin(math.radians(incA_deg))) / (float(oA["period"]) * 86400.0 * math.sqrt(1.0 - float(oA["eccentricity"])**2))
+
+    # B outer reflex semi-amplitude K_out (a1=1.3155 mas, P1=686.01d, i1=133.73, e1=0.0737)
+    aB1_km = (float(oB["semi_major_axis"]) * d_mean / 1000.0) * 1.4959787e8
+    K_B_out = (2.0 * math.pi * aB1_km * math.sin(math.radians(float(s3["components"]["B"]["inc1_deg"])))) / (float(oB["period"]) * 86400.0 * math.sqrt(1.0 - float(oB["eccentricity"])**2))
+    # B inner dark companion mass from a2=0.0894 mas, P2=9.3534d, M_Ba=0.765
+    aB2_au = float(oB["semi_major_axis2"]) * d_mean / 1000.0
+    P_B2_yr = float(oB["period2"]) / 365.25
+    m_Bb_dark = 0.15
+    for _ in range(30): m_Bb_dark = (aB2_au / (P_B2_yr**(2.0/3.0))) * ((0.765 + m_Bb_dark)**(2.0/3.0))
+    # Transit depth for 0.15 R_sun M-dwarf across 0.72 R_sun K-dwarf: (0.15/0.72)^2 * 1.086 mag
+    transit_depth_mag = round(((0.15 / 0.72)**2) * 1.0857, 3)
+
+    gA, gAe = float(dr3_sb1_A["center_of_mass_velocity"]), float(dr3_sb1_A["center_of_mass_velocity_error"])
+    gB, gBe = float(dr4_sb1_B["center_of_mass_velocity"]), float(dr4_sb1_B["center_of_mass_velocity_error"])
+    dg, dge = abs(gA - gB), math.hypot(gAe, gBe)
+
+    cB1, cB2 = s3["components"]["B"]["campbell_1"], s3["components"]["B"]["campbell_2"]
+    i1, O1 = math.radians(cB1["inc_deg"]), math.radians(cB1["Omega_deg"])
+    i2, O2 = math.radians(cB2["inc_deg"]), math.radians(cB2["Omega_deg"])
+    im_same = math.degrees(math.acos(float(np.clip(math.cos(i1)*math.cos(i2) + math.sin(i1)*math.sin(i2)*math.cos(O1 - O2), -1, 1))))
+    im_flip = math.degrees(math.acos(float(np.clip(math.cos(i1)*math.cos(i2) + math.sin(i1)*math.sin(i2)*math.cos(O1 - (O2 + math.pi)), -1, 1))))
+
+    s3["wds_live_query"] = wds_sext3
+    s3["wds_gaia_offset"] = {"gaia_offset_j2017_arcsec": round(wds_off_j2017, 2), "gaia_offset_j2000_propagated_arcsec": round(wds_off_j2000, 2)}
+    s3["el_badry_2021_live_query"] = eb21_sext3
+    s3["msc_live_query"] = msc_sext3
+    s3["dr4_gaia_source_astrometry"] = {
+        "A_parallax_mas": round(plxA, 4), "A_parallax_err_mas": round(plxeA, 4), "A_dist_pc": round(1000.0 / plxA, 2),
+        "B_parallax_mas": round(plxB, 4), "B_parallax_err_mas": round(plxeB, 4), "B_dist_pc": round(1000.0 / plxB, 2),
+        "mean_dist_pc": round(d_mean, 2), "parallax_diff_sigma": round(abs(plxA - plxB) / math.hypot(plxeA, plxeB), 2),
+        "A_rv_kms": round(float(gsA["radial_velocity"]), 3), "A_rv_err_kms": round(float(gsA["radial_velocity_error"]), 3),
+        "B_rv_kms": round(float(gsB["radial_velocity"]), 3), "B_rv_err_kms": round(float(gsB["radial_velocity_error"]), 3),
+        "dv_tan_kms": s3["dv_tan_kms"],
+        "dv_3d_literal_kms": round(math.hypot(s3["dv_tan_kms"], abs(float(gsA["radial_velocity"]) - float(gsB["radial_velocity"]))), 3),
+        "gamma_A_dr3_sb1_kms": round(gA, 3), "gamma_A_dr3_sb1_err_kms": round(gAe, 3),
+        "gamma_B_dr4_sb1_kms": round(gB, 3), "gamma_B_dr4_sb1_err_kms": round(gBe, 3),
+        "delta_gamma_kms": round(dg, 3), "delta_gamma_err_kms": round(dge, 3), "delta_gamma_sigma": round(dg / dge, 2),
+        "dv_3d_conditional_gamma_kms": round(math.hypot(s3["dv_tan_kms"], dg), 3),
+    }
+    s3["subsystem_A_exact_dr4_dr3_audit"] = {
+        "accel_ra_mas_yr2": round(aA_ra, 4), "accel_ra_err": round(aA_ra_e, 4),
+        "accel_dec_mas_yr2": round(aA_dec, 4), "accel_dec_err": round(aA_dec_e, 4),
+        "accel_corr_rho_5_6": round(rho_acc, 5), "accel_snr_cov_corrected": round(s_acc_cov, 2),
+        "jerk_ra_mas_yr3": round(jA_ra, 4), "jerk_ra_err": round(jA_ra_e, 4),
+        "jerk_dec_mas_yr3": round(jA_dec, 4), "jerk_dec_err": round(jA_dec_e, 4),
+        "jerk_corr_rho_7_8": round(rho_jerk, 5), "jerk_snr_cov_corrected": round(s_jerk_cov, 2),
+        "dr3_accel_ra": round(float(dr3_a["accel_ra"]), 4), "dr3_accel_ra_err": round(float(dr3_a["accel_ra_error"]), 4),
+        "dr3_accel_dec": round(float(dr3_a["accel_dec"]), 4), "dr3_accel_dec_err": round(float(dr3_a["accel_dec_error"]), 4),
+        "dr3_accel_gof": round(float(dr3_a["goodness_of_fit"]), 2), "dr3_accel_flags": int(dr3_a["flags"]),
+        "dr3_to_dr4_drift_ra_mas_yr3": round(drift_ra, 4), "dr3_to_dr4_drift_ra_err": round(drift_ra_e, 4),
+        "dr3_to_dr4_drift_dec_mas_yr3": round(drift_dec, 4), "dr3_to_dr4_drift_dec_err": round(drift_dec_e, 4),
+        "drift_vs_jerk_ra_tension_sigma": round(ra_tens, 2), "drift_vs_jerk_dec_tension_sigma": round(dec_tens, 2),
+        "accel_jerk_angle_deg": round(aj_deg, 2), "P_char_yr": round(P_char, 2),
+        "a_phot_mas_faceon_circ": round(a_phot_mas, 3),
+        "m_Ac_Msun_if_Min_0p94": solve_m_ac(0.94), "m_Ac_Msun_if_Min_1p59": solve_m_ac(1.59),
+        "inner_41d_predicted_dark_K1_kms": round(K1_41_pred, 2),
+    }
+    s3["subsystem_B_exact_dr4_dr3_audit"] = {
+        "dr4_sb1_period_d": round(float(dr4_sb1_B["period"]), 4), "dr4_sb1_K1_kms": round(float(dr4_sb1_B["semi_amplitude_primary"]), 2),
+        "dr4_sb1_sig": round(float(dr4_sb1_B["significance"]), 2), "dr4_sb1_gof": round(float(dr4_sb1_B["gof"]), 3), "dr4_sb1_flags": int(dr4_sb1_B["flags"]),
+        "dr4_orbital_period_d": round(float(dr4_orb_B["period"]), 2), "dr4_orbital_sig": round(float(dr4_orb_B["significance"]), 2),
+        "dr4_orbital_gof": round(float(dr4_orb_B["gof"]), 2), "dr4_orbital_flags": int(dr4_orb_B["flags"]),
+        "dr3_orbital_period_d": round(float(dr3_orb_B["period"]), 2), "dr3_orbital_period_err_d": round(float(dr3_orb_B["period_error"]), 2),
+        "dr3_orbital_gof": round(float(dr3_orb_B["goodness_of_fit"]), 2), "dr3_orbital_flags": int(dr3_orb_B["flags"]),
+        "outer_reflex_K_kms": round(K_B_out, 2),
+        "inner_dark_companion_mass_Msun": round(m_Bb_dark, 3),
+        "expected_mdwarf_transit_depth_mag": transit_depth_mag,
+        "mutual_inclination_deg": {"same_node": round(im_same, 2), "flipped_node": round(im_flip, 2)},
+    }
+    s3["sext3_dr4_two_body_rows"] = json.loads(df_dr4_2.to_json(orient="records"))
+    s3["sext3_dr3_two_body_rows"] = json.loads(df_dr3_2.to_json(orient="records"))
+    s3["sext3_dr3_accel_rows"] = json.loads(df_dr3_a.to_json(orient="records"))
+    s3["sext3_cone12as_neighbors_dr4"] = json.loads(df_ac.to_json(orient="records"))
+    candidates[1]["msc_live_query"] = msc_sext2
+
+    audit = {
+        "generated_from_scratch_by": "scripts/09_final_audit_builder.py",
+        "candidates": candidates,
+        "msc_positive_control_mizar": msc_mizar,
+        "shifted_sky_null_control": null_summary,
+        "prior_art_records": {
+            "russell_2026_12_09_as047": {
+                "url": "https://slopdealer.com/research/papers/as-047/",
+                "repo": "https://github.com/slopdealer/space-dealer-dr4-wide-triple-remnant-quintuples-and-persp-trap",
+                "scope": "16,527-star Gaia DR4 nss_multiple_orbits census with wide-companion acceleration veto; flagged WDS 21179+2630 B (four +0.13 mag eclipse-like dips) and listed SEXT-1 as GOLD QUINTUPLE with 2:1 harmonic note.",
+            },
+            "skydex_community_notes": {
+                "systems_noted": ["SEXT-4 (TYC 7188-1606-1 / 5448465052078103040)", "SEXT-5 (4309207796949093632)"],
+            },
+        },
+    }
+    with open(OUT_DIR / "results/sextuple_full_physics_audit.json", "w") as f:
+        json.dump(audit, f, indent=2)
+    print(f"Built 100% from-scratch audit JSON in {time.time()-t0:.1f}s: accel_cov={s_acc_cov:.2f}s (rho={rho_acc:.5f}), jerk_cov={s_jerk_cov:.2f}s (rho={rho_jerk:.5f}), K_B_out={K_B_out:.2f} km/s, m_Bb_dark={m_Bb_dark:.3f} Msun, depth={transit_depth_mag} mag")
+
+
+if __name__ == "__main__":
+    main()
+
+exec
+/bin/zsh -lc 'cat -n REPORT.md
+cat results/msc_query_responses.json' in .
+ succeeded in 0ms:
+     1	# WDS 21179+2630 AB: A Candidate Compact 960 AU (3+3) Six-Body Hierarchical System in Gaia DR4
+     2	
+     3	**Author:** Ricardo Pinho, PhD (ORCID: 0009-0006-2744-2599)  
+     4	**Date:** December 29, 2026  
+     5	**Data:** ESA Gaia Data Release 4 (`gaiadr4.gaia_source`, `gaiadr4.nss_multiple_orbits`, `gaiadr4.nss_two_body_orbit`, `gaiadr4.nss_masses`), Gaia DR3 (`gaiadr3.nss_two_body_orbit`, `gaiadr3.nss_acceleration_astro`), Washington Double Star Catalog (`B/wds/wds`), Tokovinin Multiple Star Catalog (`J/ApJS/235/6`), El-Badry et al. (2021, `J/MNRAS/506/2269`)
+     6	
+     7	---
+     8	
+     9	## 1. Abstract
+    10	
+    11	We conduct an all-sky search of all 12,422 nearby (`parallax > 2.5 mas`, `parallax_over_error > 8`, proper motion `> 15 mas/yr`) Gaia DR4 `nss_multiple_orbits` sources for resolved co-moving pairs in which both resolved components exhibit multi-body hierarchical signals (`3 + 3` candidate six-body systems). Across all 12,422 sources, we identify 21 co-moving `nss_multiple_orbits` pairs within `50,000 AU` (all 21 also lie within `15,000 AU`), of which five pair a two-period `OrbitalAlternativeMultiple` triple with an `OrbitalAlternativeAcceleration` or `OrbitalAlternativeJerk` companion.
+    12	
+    13	Applying Mardling & Aarseth (2001) dynamical stability, wide-companion gravitational acceleration exclusion, velocity-consistency, and catalog/literature prior-art gates, we:
+    14	1. **Identify `WDS 21179+2630 AB` (`Gaia DR4 1847647484240503808` + `1847647479943626752`; `SEXT-3`)** as a **candidate compact 960 AU `(2+1) + (2+1)` six-body hierarchical system** at `165.7 pc` (`540 light-years`) in Vulpecula. Recorded in WDS (`J 3134 AB`, first-measure epoch 1897) purely as a visual double and verified absent from Tokovinin's Multiple Star Catalog (`J/ApJS/235/6`, confirmed with a Mizar positive control), both resolved K-dwarf components now show multi-body Gaia DR4 orbital/astrometric structure:
+    15	   - **Subsystem B (`1847647479943626752`)**: A strongly corroborated 3-star hierarchical triple recovered across two Gaia DR4 tables (`nss_two_body_orbit` and `nss_multiple_orbits`, fitting the same underlying astrometry plus RVs): a standalone spectroscopic binary (`SB1`: `P = 9.3640 ± 0.0025 d`, `K1 = 13.68 ± 0.78 km/s`, `17.63 sigma`, `gof = 0.638`, `flags = 0`, `gamma_B = -42.511 ± 0.619 km/s`, 20 RV epochs), a standalone astrometric orbit (`Orbital`: `P = 682.48 ± 1.78 d`, `significance = 75.95`, `gof = 10.97`, `flags = 1` [`LARGE_GOF`, expected when fitting a single orbit to a triple]), and a joint two-period `OrbitalAlternativeMultiple` solution (`flags = 0`, `gof = null`) with `P_in = 9.3534 ± 0.0048 d` (`e_in = 0.088 ± 0.362`, unconstrained in astrometry; `e_SB1 = 0.290 ± 0.073` in RVs; `m_Ba = 0.765 ± 0.012 M_sun`, `m_Bb = 0.123 ± 0.008 M_sun`) and `P_out = 686.01 ± 1.30 d` (`e_out = 0.0737 ± 0.0137`, `a_out = 1.3155 ± 0.0108 mas`, `122 sigma`; `m_Bc = 0.143-0.147 M_sun`; quantitatively consistent at `1.83 sigma` with Gaia DR3 `Orbital` `P = 704.43 ± 10.01 d`, `gof = 12.39`, `flags = 192`). The period ratio `P_out / P_in = 73.34` exceeds the Mardling-Aarseth stability threshold (`5.71`) by **`12.83x`**.
+    16	   - **Subsystem A (`1847647484240503808`)**: Shows a **`55.93 sigma` covariance-corrected astrometric acceleration** (`|a| = 0.769 mas/yr^2`) and a **`16.45 sigma` covariance-corrected astrometric jerk** (`|da/dt| = 0.512 mas/yr^3`; diagonal-only `16.4 sigma`) in `OrbitalAlternativeJerk` (`flags = 0`, `gof = null`). Comparing Gaia DR3 `Acceleration7` (`gof = 13.16`, `flags = 192`, sharing the first 34 months of observations) to DR4 over the 1.5 yr reference-epoch shift yields an acceleration drift of `(-0.371 ± 0.037, +0.175 ± 0.034) mas/yr^3`, sharing the same signs as DR4's jerk `(-0.390 ± 0.029, +0.332 ± 0.036) mas/yr^3` (`0.4 sigma` agreement in RA, `3.2 sigma` tension in Dec). The measured acceleration is **`991.5x` larger** than the maximum possible gravitational acceleration (`0.000776 mas/yr^2`) from a `3 M_sun` Subsystem B at `960 AU`, excluding B as its physical cause. Assuming the polynomial curvature is physical, it implies an unresolved outer body (`Ac`) whose heuristic `P_char = 2 pi |a| / |da/dt| ~ 9.43 yr` timescale allows either a very-low-mass M-dwarf or a brown dwarf (`~0.065-0.091 M_sun` under face-on circular assumptions). Because DR4's `41.120 ± 0.058 d` astrometric inner orbit (`significance = 7.50`, predicting `K1 ~ 7.06 km/s` for a dark companion yet lacking a DR4 `SB1`) conflicts with Gaia DR3's `4.3619 ± 0.0023 d` `SB1` (`K1 = 4.74 ± 0.45 km/s`, `10.54 sigma`), we explicitly classify `WDS 21179+2630 AB` as a **candidate `(3+3)` six-body system** pending epoch-RV resolution of Subsystem A's inner period.
+    17	2. **Directly exclude visual star `DAM 228 AC` (`Gaia DR4 1847647484240504448`, `G = 15.10`)** using its Gaia DR4 astrometry (`parallax = 0.795 ± 0.027 mas`, `d = 1,257 pc`, `pm = (-4.01, -5.02) mas/yr`), showing it is an unrelated background star.
+    18	3. **Classify the remaining four pairs transparently**: `SEXT-2` (known MSC 3-star triple `15357-5258`, fails `|Delta RV| < 5 km/s` and allows a `0.029 M_sun` substellar companion), `SEXT-4` (previously listed in community/Skydex DR4 notes as `TYC 7188-1606-1`), `SEXT-5` (**rejected** for failing both MA01 stability `0.96x` and binding), and `SEXT-1` (**rejected** as a dynamically unstable `P1/P2 = 2.002` harmonic alias). We also credit prior public work by Russell (2026-12-09, AS-047), who ran a 16,527-star `nss_multiple_orbits` census with a wide-companion acceleration veto, listed `SEXT-1` as a "GOLD QUINTUPLE" (with a 2:1 harmonic note), and reported four `+0.13 mag` eclipse-like dips in `WDS 21179+2630 B`; our contribution is the independent `3+3` candidate six-body characterization of `WDS 21179+2630 AB` with shifted-sky chance-alignment null control, `DAM 228 AC` astrometric exclusion, and joint DR3/DR4 uncertainty audit.
+    19	4. **Quantify random-sky chance-alignment contamination** via a 1,000-trial shifted-sky Monte Carlo null control: **0 directed matches across 1,000 trials** for compact pairs (`< 1,500 AU`, one-sided 95% Poisson upper limit `< 0.003` false pairs per sky), strongly ruling out chance positional coincidence while noting that this test does not independently validate internal NSS orbit solutions.
+    20	
+    21	---
+    22	
+    23	## 2. Methods & Selection Pipeline
+    24	
+    25	### 2.1 Parent Sample & Co-Moving Pair Search
+    26	We queried ESA Gaia DR4 TAP (`https://gea.esac.esa.int/tap-server/tap/sync`) for all unique sources in `gaiadr4.nss_multiple_orbits` joined with `gaiadr4.gaia_source` satisfying `parallax > 2.5 mas`, `parallax_over_error > 8`, and total proper motion `mu > 15 mas/yr`, yielding **12,422 unique sources** (`results/pilot_b_nss_multi.csv`). A 3D unit-sphere KD-tree (`scipy.spatial.cKDTree`) search within `5 arcmin` requiring `dpm < max(3.0 mas/yr, 0.12 * mu_1)`, `|plx_1 - plx_2| / sqrt(sigma_plx1^2 + sigma_plx2^2) < 4.0`, and `sep_AU < 50,000 AU` recovered **21 co-moving pairs** (all 21 have `sep_AU < 15,000 AU`; 13 have `sep_AU < 1,500 AU`; 10 have both `sep_AU < 1,500 AU` and `|Delta RV| < 5 km/s`).
+    27	
+    28	Cross-matching all 42 stars against `gaiadr4.nss_multiple_orbits` yielded **5 pairs** combining a two-period `OrbitalAlternativeMultiple` source with an `OrbitalAlternativeAcceleration` or `OrbitalAlternativeJerk` companion.
+    29	
+    30	### 2.2 Physical Vetting & Quality Gates
+    31	All primary Gaia DR4 (`gaia_source`, `nss_multiple_orbits`, `nss_two_body_orbit`, `nss_masses`), Gaia DR3 (`nss_two_body_orbit`, `nss_acceleration_astro`, `astrophysical_parameters`), WDS (`B/wds/wds`), Tokovinin MSC (`J/ApJS/235/6`), El-Badry et al. (2021, `J/MNRAS/506/2269`), and 12-arcsec Gaia DR4 neighbor records are archived in `results/sextuple_full_physics_audit.json` and the accompanying CSVs. Our Tokovinin MSC query (`J/ApJS/235/6` via Harvard CfA VizieR ASU) was verified against **Mizar (`13239+5456`, `Nc = 6`)** as a positive control (HTTP 200, returned 2 rows).
+    32	
+    33	We apply four explicit physical gates:
+    34	1. **Mardling & Aarseth (2001) Dynamical Stability** (applied to every two-period `OrbitalAlternativeMultiple` subsystem; not applicable to polynomial acceleration/jerk subsystems where `P_out` is unmeasured): `(P_out / P_in)_crit = [2.8 (1 + q_out)^(2/5) (1 + e_out)^(2/5) / (1 - e_out)^(6/5)]^(3/2) (1 + q_out)^(-1/2)` with `q_out = 0.2` (using `q_out = 0.163` for SEXT-3 B gives `5.70`, virtually identical to `5.71`).
+    35	2. **Wide-Companion Gravitational Acceleration Exclusion**: Comparing measured `|a|` against the upper bound `a_max = (4 pi^2 * 3 M_sun / sep_AU^2) * (1000 / d_pc) mas/yr^2` from a `3 M_sun` resolved companion at projected separation `sep_AU` (since true 3D separation `r >= sep_AU`, `a_max` is a strict upper bound).
+    36	3. **3D Velocity & Gravitational Binding Assessment**: Comparing both 2D tangential velocity `dv_tan` and 3D relative velocity `dv_3D = sqrt(dv_tan^2 + Delta RV^2)` against `v_esc(M_tot) = sqrt(2 G M_tot / sep_AU)` across realistic system masses (`2.0-3.0 M_sun`), noting explicitly that projected separation makes `v_esc` an upper bound and that unresolved orbital velocities perturb single-epoch RVs and proper motions.
+    37	4. **Direct Gaia DR4 Astrometric Identification of Visual Neighbors**: Checking all Gaia DR4 sources within `12"` of `WDS 21179+2630 A` (and co-moving neighbors within `3'`).
+    38	
+    39	---
+    40	
+    41	## 3. Results: Full 5-System Census
+    42	
+    43	| ID | Gaia DR4 Source IDs (A / B) | Dist (pc) | Sep (" / AU) | RV A / B (km/s) | dv_tan / dv_3D vs v_esc(2.5M) | MA01 Ratio / Crit (2-per. comp.) | Accel SNR (`x` wide) | WDS / MSC / Prior | Classification |
+    44	| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+    45	| **SEXT-3** | `1847647484240503808` / `1847647479943626752` | **165.7** | **5.79" / 960** | **-40.34 / -42.51** (`gamma`: -41.74 / -42.51) | **0.91 / 2.35** (cond. `gamma`: 1.19) vs 2.15 | **73.3 / 5.71 (`12.83x`)** | **55.93s (`991.5x`) + 16.45s Jerk** | WDS `J 3134 AB` / **0 MSC** / AS-047 noted B | **Primary Candidate Compact (3+3) Six-Body System** |
+    46	| SEXT-2 | `5885639052929929472` / `5885639052918861184` | 82.9 | 6.64" / 550 | +17.15 / +23.48 (`|dRV|=6.33`) | 0.83 / 6.38 vs 2.84 | 19.0 / 10.45 (`1.82x`; `P1=3269±623d`) | 3.2s (`18.6x`) | 0 WDS / **MSC `15357-5258` (`Nc=3`)** | Known MSC triple; fails `|dRV|<5` & substellar `m2>=0.029 M_sun` |
+    47	| SEXT-4 | `5448465189517583360` / `5448465052078103040` | 56.6 | 114.0" / 6,451 | +14.99 / +14.41 | 0.53 / 0.79 vs 0.83 | 28.9 / 17.01 (`1.70x`) | 4.1s (`4,869x`) | 0 WDS / 0 MSC / Skydex listed | Wide candidate (prior community listing: `TYC 7188-1606-1`) |
+    48	| SEXT-5 | `4309207006677369600` / `4309207796949093632` | 117.2 | 74.84" / 8,770 | -71.37 / -72.64 | 1.73 / 2.14 vs 0.71 | **10.6 / 11.10 (`0.96x`)** | 15.5s (`10,276x`) | 0 WDS / 0 MSC / Skydex listed | **REJECTED** (fails MA01 stability `0.96x` & binding) |
+    49	| SEXT-1 | `2561692802287359616` / `2561692806582726912` | 110.6 | 3.54" / 391 | -20.58 / -19.76 | 1.00 / 1.29 vs 3.37 | **2.00 / 160.3 (`0.01x`)** | 2.7s (`11.0x`) | 0 WDS / 0 MSC / AS-047 noted alias | **REJECTED** (dynamically unstable 2:1 harmonic alias) |
+    50	
+    51	---
+    52	
+    53	## 4. Hero Candidate: WDS 21179+2630 AB (`SEXT-3`)
+    54	
+    55	### 4.1 Verified WDS Match, Gaia DR4 Astrometry, and `DAM 228 AC` Background Exclusion
+    56	In `B/wds/wds`, `WDS 21179+2630` (`J 3134 AB`, first-measure epoch `1897`, `mag1 = 11.50`, `mag2 = 12.00`, `Sep = 5.80"`, `PA = 42°`) carries exact J2000 coordinates `21h 18m 59.11s, +26° 33' 03.9"` (`319.74629°, +26.55108°`). At Gaia epoch J2017.5 this is `0.81"` from `Gaia DR4 1847647484240503808` (`319.74625°, +26.55086°`, `G = 11.49`), and propagating Gaia back 17.5 yr to J2000 using its proper motion yields an exact **`0.04"` match** (the legacy 10-character WDS designation reflects rounded historical coordinates).
+    57	
+    58	- **Gaia DR4 Parallaxes & Distance**: `plx_A = 6.0466 ± 0.0180 mas` (`165.38 pc`) and `plx_B = 6.0205 ± 0.0175 mas` (`166.10 pc`), agreeing to **`1.04 sigma`** (`|Delta plx| = 0.0261 mas`, combined error `0.0251 mas`), giving mean distance **`165.7 pc`** (`540 light-years`) and projected separation **`5.79"` (`960 AU`)**.
+    59	- **3D Velocity Consistency & Conditional Binding Analysis**:
+    60	  - Proper motion: `(-6.273, -43.512)` vs `(-7.261, -42.908) mas/yr`, giving `dpm = 1.158 mas/yr` -> `dv_tan = 0.910 km/s`.
+    61	  - Literal catalog RVs: `-40.34 ± 0.73 km/s` (`all_source_rvs`, 30 transits, no DR4 systemic RV) vs `-42.51 ± 0.62 km/s` (DR4 `SB1` systemic `gamma_B`, 20 transits), giving `|Delta RV| = 2.17 ± 0.96 km/s` (`dv_3D = 2.35 km/s`, above `v_esc(2.5 M_sun) = 2.15 km/s` and `v_esc(2.0 M_sun) = 1.92 km/s`).
+    62	  - **Conditional systemic RV comparison**: Comparing Subsystem A's DR3 `SB1` center-of-mass velocity `gamma_A = -41.744 ± 0.371 km/s` against B's DR4 `SB1` `gamma_B = -42.511 ± 0.619 km/s` gives `|Delta gamma| = 0.767 ± 0.722 km/s` (**`1.06 sigma`**) and conditional **`dv_3D = 1.19 km/s`**, below `v_esc` (`1.92-2.15 km/s`, wide period `~17,200-19,200 yr` for `2.4-3.0 M_sun` at `960 AU`). Two explicit caveats apply to this conditional value: (i) `gamma_A` comes from the disputed DR3 `4.36 d` `SB1`, and if RVS blending with B contaminated A's spectrum, `gamma_A` would be pulled toward `gamma_B`; and (ii) neither inner-binary `gamma` equals the full 3-body subsystem barycenter (B's 686 d outer orbit alone carries a nominal reflex semi-amplitude of `~2.5 km/s`). Thus the pair is strongly associated and consistent with gravitational binding, while dynamical confirmation awaits spatially resolved barycentric RVs.
+    63	- **Direct Exclusion of `DAM 228 AC`**: Our 12-arcsec Gaia DR4 cone search directly identifies `DAM 228 AC` (`6.1"`, `PA = 308°`, `mag = 15.0`) as **`Gaia DR4 1847647484240504448`** (`G = 15.10`, `RA = 319.74475°, Dec = +26.55196°`, `sep = 6.25"`, `PA = 309°`). Its Gaia DR4 parallax is **`0.795 ± 0.027 mas`** (`1,257 pc`) with `pm = (-4.01, -5.02) mas/yr`, showing it is an unrelated background star.
+    64	
+    65	### 4.2 Subsystem B (`1847647479943626752`): Multi-Method Corroborated 3-Star Triple
+    66	Subsystem B is recovered across two Gaia DR4 tables (`nss_two_body_orbit` and `nss_multiple_orbits`, fitting the same underlying astrometry plus RVs):
+    67	1. **`gaiadr4.nss_two_body_orbit` (`SB1`)**: `P = 9.3640 ± 0.0025 d`, `e = 0.290 ± 0.073`, **`K1 = 13.68 ± 0.78 km/s` (`17.63 sigma`)**, `gof = 0.638`, `flags = 0`, `gamma_B = -42.511 ± 0.619 km/s` (20 RV transits).
+    68	2. **`gaiadr4.nss_two_body_orbit` (`Orbital`)**: `P = 682.48 ± 1.78 d`, `e = 0.077 ± 0.021`, **`significance = 75.95`**, **`gof = 10.97`**, **`flags = 1`** (`LARGE_GOF`, plausibly reflecting residuals from the unmodeled 9.35 d inner orbit in a single-orbit fit).
+    69	3. **`gaiadr4.nss_multiple_orbits` (`OrbitalAlternativeMultiple`, `flags = 0`, `gof = null`)**:
+    70	   - Inner orbit (`Ba + Bb`): `P2 = 9.3534 ± 0.0048 d`, `e2 = 0.088 ± 0.362` (unconstrained astrometrically), `i2 = 101.72°`, `a2 = 0.0894 ± 0.0110 mas` (`8.1 sigma`). Gaia DR4 `nss_masses` (`ORBITAL_SB1_M1`) yields `m_Ba = 0.765 ± 0.012 M_sun` and `m_Bb = 0.123 ± 0.008 M_sun`. Note that the nominal `nss_masses` flux ratio is `-0.0365` (`[-0.0615, -0.0179]`), a mildly unphysical negative fit value (`~1.7 sigma` below zero) indicating a very faint/dark M-dwarf companion (`< 2%` G-band flux) with minor systematics in the joint astrometric-RV photocenter scaling (a purely dark companion with `a2 = 0.0894 mas` implies `~0.16 M_sun`, within `1.8 sigma` of `0.123 M_sun` given the `12%` error on `a2`).
+    71	   - Outer orbit (`(Ba+Bb) + Bc`): `P1 = 686.01 ± 1.30 d` (agreeing within **`1.83 sigma`** with Gaia DR3 `Orbital` `P = 704.43 ± 10.01 d`, `gof = 12.39`, `flags = 192`, noting that DR3 and DR4 share the first 34 months of observations), `e1 = 0.0737 ± 0.0137`, `i1 = 133.73°`, `a1 = 1.3155 ± 0.0108 mas` (**`122 sigma`**). Gaia DR4 `nss_masses` (`Multiple`) gives `m_(Ba+Bb) = 0.888 ± 0.015 M_sun` and `m_Bc = 0.143-0.147 M_sun`.
+    72	   - **Stability, Mutual Inclination & Photometric Dip Note**: `P_out / P_in = 73.34` vs MA01 critical ratio `5.71` (`12.83x` margin). The nominal 3D mutual inclination from the Thiele-Innes elements is `38.04°` (same-node) or `120.45°` (flipped-node); because inner inclination uncertainties span several degrees and astrometric `e2` is unconstrained, we do not claim a sharp Lidov-Kozai boundary test. We also note that Russell (2026-12-09, AS-047) reported four uncataloged `+0.13 mag` eclipse-like photometric dips in B; however, eclipses on the `9.35 d` orbit require `|i - 90°| <= 3°` (whereas `i2 = 101.7° ± 5.5°`, `11.7°` from edge-on), and a `0.123 M_sun` (`~0.15 R_sun`) M-dwarf produces only a `~0.05 mag` transit depth, suggesting those dips may be photometric artifacts or arise from another source.
+    73	
+    74	### 4.3 Subsystem A (`1847647484240503808`): Strong Outer Curvature + Unresolved Inner-Period Conflict
+    75	Subsystem A (`G = 11.49`, `T_eff = 5344 K`, `m_Aa = 0.850 M_sun`) exhibits two distinct features that must be evaluated separately:
+    76	1. **Highly Significant Outer Astrometric Acceleration & Jerk (Excluded as a Wide-Companion Effect from B)**:
+    77	   - Gaia DR4 `OrbitalAlternativeJerk` (`flags = 0`, `gof` and `ruwe` null in table) measures `a_RA = +0.0587 ± 0.0117 mas/yr^2`, `a_Dec = -0.7667 ± 0.0138 mas/yr^2` (`|a| = 0.769 mas/yr^2`, **`55.93 sigma`** covariance-corrected; diagonal `55.6 sigma`) and jerk `da_RA/dt = -0.3899 ± 0.0289 mas/yr^3`, `da_Dec/dt = +0.3323 ± 0.0356 mas/yr^3` (`|da/dt| = 0.512 mas/yr^3`, **`16.45 sigma`** covariance-corrected; diagonal `16.4 sigma`).
+    78	   - **DR3-to-DR4 Acceleration Vector Comparison**: Gaia DR3 `Acceleration7` (`gof = 13.16`, `flags = 192`, epoch 2016.0, sharing the first 34 months of DR4 data) measured `a_RA = +0.615 ± 0.054`, `a_Dec = -1.029 ± 0.049 mas/yr^2` (`25.0 sigma`). Over the `1.5 yr` epoch baseline to DR4 (2017.5), the implied linear drift is **`(-0.371 ± 0.037, +0.175 ± 0.034) mas/yr^3`**, sharing the same signs as DR4's jerk `(-0.390 ± 0.029, +0.332 ± 0.036) mas/yr^3` (`0.4 sigma` agreement in RA, **`3.2 sigma` tension in Dec** under independent-error propagation).
+    79	   - **Wide-Companion Exclusion & Nature of `Ac`**: The measured acceleration is **`991.5x` larger** than the strict upper bound (`0.000776 mas/yr^2`) from a `3 M_sun` Subsystem B at `960 AU`, excluding B as its physical origin. Assuming the polynomial curvature is physical, the heuristic circular timescale `P_char = 2 pi |a| / |da/dt| ~ 9.43 yr` is an order-of-magnitude indicator only (the acceleration and jerk vectors subtend `134.82°`, reflecting projection/eccentricity rather than a face-on circle). Under face-on circular assumptions at `P ~ 9.43 yr`, the implied photocenter semi-major axis (`1.73 mas` = `0.287 AU`) corresponds to **`m_Ac ~ 0.065 M_sun`** (for `M_in = 0.94 M_sun`) to **`0.091 M_sun`** (for `M_in = 1.59 M_sun`). Thus **`Ac` could be either a very-low-mass M-dwarf or a brown dwarf** depending on inclination, eccentricity, and true orbital period.
+    80	2. **Unresolved Inner-Period Conflict (Why SEXT-3 Is a *Candidate* 3+3 System)**:
+    81	   - Gaia DR4 `OrbitalAlternativeJerk` fits an inner astrometric orbit of `P = 41.120 ± 0.058 d` (`e = 0.296 ± 0.228`, `a = 0.1554 ± 0.0207 mas`, `significance = 7.50`; `rv_used = 3` reflects radial proper-motion correction availability, NOT a spectroscopic orbit). For a dark companion, `a = 0.1554 mas` at `P = 41.12 d` predicts a spectroscopic reflex semi-amplitude of **`K1 ~ 7.06 km/s`** — larger than the `4.74 km/s` signal Gaia DR3 detected — so the absence of a standalone DR4 `SB1` for A is direct evidence against hypothesis (i).
+    82	   - Gaia DR3 `nss_two_body_orbit` instead listed an `SB1` at `P = 4.3619 ± 0.0023 d` (`K1 = 4.74 ± 0.45 km/s`, `10.54 sigma`, `gof = 2.30`, `gamma_A = -41.744 ± 0.371 km/s`). The period ratio `41.12 / 4.36 = 9.43` is non-harmonic and falls below the nominal MA01 stability limit (`~10.4` at `e = 0.296`, passing only if `e <= 0.26`). Furthermore, Gaia RVS windows span `~76"` along scan, so spectral blending with Subsystem B (`5.79"` away, `Delta G = 0.55`) is a plausible contamination channel for RV-derived periods.
+    83	   - Four hypotheses therefore remain open for Subsystem A: (i) DR3's `4.36 d` `SB1` is a sampling alias or RVS-blended artifact and DR4's `41.12 d` astrometric orbit is physical (disfavored by the missing `K1 ~ 7.06 km/s` DR4 `SB1`); (ii) DR4's `7.5 sigma` astrometric `41.12 d` orbit is spurious (below DR3's `158/sqrt(P) = 24.6` SNR threshold) while `4.36 d` is real; (iii) both are physical in a deeper hierarchy (if `e <= 0.26`); or (iv) **neither inner period is secure**, leaving A as a 2-body (star + accelerating companion `Ac`) system and making `WDS 21179+2630 AB` a **quintuple (2+3)** rather than a sextuple (3+3). High-resolution ground-based spectroscopy (spatially resolving A from B at `5.8"`) will decisively distinguish these cases.
+    84	
+    85	---
+    86	
+    87	## 5. Shifted-Sky Monte Carlo Null Control
+    88	
+    89	To quantify **random positional chance-alignment contamination** among the 12,422 nearby `nss_multiple_orbits` sources, we ran a 1,000-trial shifted-sky Monte Carlo experiment (`scripts/09_final_audit_builder.py`, seed `42`), shifting the catalog in RA by `±[0.3°, 2.5°] / cos(Dec)` and Dec by `[-0.4°, +0.4°]` (approximately preserving local sky density and exact parallax/PM/RV distributions). Because matching a shifted catalog against the unshifted catalog double-counts unordered pairs, we report both raw integer directed matches across all 1,000 trials and normalized unordered false pairs per sky (`directed / 2 / 1000`):
+    90	
+    91	| Selection Cut | Raw Directed Matches (1,000 Trials) | Normalized Unordered False Pairs / Sky | Observed Real Pairs |
+    92	| :--- | :---: | :---: | :---: |
+    93	| `< 50,000 AU` (astrometry) | 172 | `0.0860` | 21 |
+    94	| `< 50,000 AU` + `|Delta RV| < 5 km/s` | 82 | `0.0410` | 17 |
+    95	| `< 15,000 AU` (astrometry) | 13 | `0.0065` | 21 |
+    96	| `< 15,000 AU` + `|Delta RV| < 5 km/s` | 4 | `0.0020` | 17 |
+    97	| **`< 1,500 AU` (compact, astrometry)** | **0** | **`0.0000` (`< 0.003` at 95% CL)** | **13** |
+    98	| **`< 1,500 AU` + `|Delta RV| < 5 km/s`** | **0** | **`0.0000` (`< 0.003` at 95% CL)** | **10** |
+    99	
+   100	**Scope of the null control**: Zero simulated compact matches across 1,000 trials yields a conservative one-sided 95% Poisson upper limit of `lambda_95 = -ln(0.05)/1000 = 0.0030` false pairs per sky, strongly excluding random field alignment as the origin of compact pairs like `WDS 21179+2630 AB` (consistent with El-Badry et al. 2021's empirical density ratio `R = 5.10 x 10^-6`). This experiment tests **only** positional chance alignment of cataloged NSS sources; it does not test internal NSS orbit validity, correlated astrometric systematics, or stellar multiplicity.
+   101	
+   102	---
+   103	
+   104	## 6. Prior Art, Reproducibility & AI Disclosure
+   105	
+   106	**Prior Art:** `WDS 21179+2630 AB` (`J 3134 AB`) is a long-cataloged visual double (`B/wds/wds`) and El-Badry et al. (2021) wide binary (`R = 5.10 x 10^-6`), verified absent from Tokovinin's Multiple Star Catalog (`J/ApJS/235/6`, with live Mizar positive control archived in `results/msc_query_responses.json`). Prior public work by Russell (2026-12-09, AS-047 / `slopdealer/space-dealer-dr4-wide-triple-remnant-quintuples-and-persp-trap`) independently conducted a 16,527-star Gaia DR4 `nss_multiple_orbits` census with a wide-companion acceleration veto, listed `SEXT-1` as a "GOLD QUINTUPLE" (noting its 2:1 harmonic issue), and reported four `+0.13 mag` eclipse-like dips in `1847647479943626752` (`WDS 21179+2630 B`); similarly, `SEXT-4` (`TYC 7188-1606-1`) and `SEXT-5` appear in public community/Skydex DR4 listings. Our specific contribution is the independent 1,000-trial shifted-sky chance-alignment audit, the direct Gaia DR4 background exclusion of `DAM 228 AC`, the joint DR3/DR4 uncertainty and covariance audit (including the `K1 ~ 7.06 km/s` non-detection test and `Ac` substellar mass bound), and the candidate `(3+3)` six-body architectural characterization of `WDS 21179+2630 AB`.
+   107	
+   108	**Reproducibility & AI Disclosure:** All scripts (`scripts/02_pilot_b_gaia_dr4_sextuples.py` through `scripts/09_final_audit_builder.py`) and primary cached archive tables (`results/pilot_b_nss_multi.csv`, `results/sextuple_21pairs_orbits.csv`, `results/top5_gaia_source.csv`, `results/top5_astrophysical_params.csv`, `results/top5_nss_masses.csv`, `results/sext3_dr4_two_body.csv`, `results/sext3_dr3_two_body.csv`, `results/sext3_dr3_accel.csv`, `results/sext3_cone12as_gaia_dr4.csv`, `results/msc_query_responses.json`, and `results/sextuple_full_physics_audit.json`) are archived publicly. Automated catalog screening, orbital element conversion, Monte Carlo code, and manuscript drafting were assisted by AI agents under human scientific oversight, with Gaia DR4/DR3 and VizieR measurements verified programmatically against primary archive records.
+{
+  "mizar_positive_control": {
+    "catalog": "J/ApJS/235/6",
+    "http_status": 200,
+    "n_rows": 2,
+    "raw_rows": [
+      "13239+5456\tA\t200.980911\t+54.925419\t 40.21\tDR3 \t  119.0\t  -22.0\t  -6.3\t       \tA1VpSrSi\t 65378\t 2.27\t 1.60\t6\t5\t 11\tBD+55 1598",
+      "13239+5456\tB\t200.984625\t+54.921788\t 40.28\tDR3 \t  114.0\t  -26.5\t  -9.3\t   14.4\tkA1h(eA)\t      \t 3.88\t 2.82\t0\t0\t 11\tBD+55 1598"
+    ]
+  },
+  "sext3_wds21179": {
+    "catalog": "J/ApJS/235/6",
+    "http_status": 200,
+    "n_rows": 0,
+    "raw_rows": []
+  },
+  "sext2_tyc8696": {
+    "catalog": "J/ApJS/235/6",
+    "http_status": 200,
+    "n_rows": 2,
+    "raw_rows": [
+      "15357-5258\tA\t233.932166\t-52.969906\t 12.11\tDR3N\t  -21.1\t  -61.4\t   0.0\t       \t        \t      \t10.01\t 7.89\t3\t5\t  0\tTYC 8696-2994-1",
+      "15357-5258\tB\t233.934871\t-52.970764\t 11.83\tDR3 \t  -20.9\t  -61.8\t   0.0\t    6.6\t        \t      \t17.63\t11.49\t0\t0\t  0\t2MASS J15354433-5258148"
+    ]
+  },
+  "wds_sext3": {
+    "catalog": "B/wds/wds",
+    "http_status": 200,
+    "n_rows": 2,
+    "raw_rows": [
+      "21179+2630\tJ  3134\tAB   \t1897\t 45\t 42\t  5.1\t  5.80\t11.500\t12.00\t         \t    \t \t21 18 59.11\t+26 33 03.9",
+      "21179+2630\tDAM 228\tAC   \t1997\t305\t308\t  5.6\t  6.10\t11.860\t15.00\t         \t    \t \t21 18 59.11\t+26 33 03.9"
+    ]
+  },
+  "el_badry_2021_sext3": {
+    "catalog": "J/MNRAS/506/2269",
+    "http_status": 200,
+    "n_rows": 1,
+    "raw_rows": [
+      "1847647484240503808\t1847647479943626752\t319.7462565120259796458\t 3.197474604518371279e+02\t 0.0204469640\t 0.0469770400\t+26.5508803217175142208\t 2.655207614702123564e+01\t 0.0234560370\t 0.0561591240\t  6.0666612306187062\t  6.0612545628475374\t  43.0389940000\t  43.7000660000\t-6.527952151180919316e+00\t-7.424345859995549191e+00\t-4.254105058891307323e+01\t-4.306477484822117674e+01\tfalse\tfalse\t11.4707480\t12.0205490\t 1.184626e+01\t 1.246228e+01\t 1.092353e+01\t 1.141052e+01\t 1.609300984355231147e-03\t   954.970670595362208\tMSMS\t 5.099011793266216224e-06\t1847647484240503808\t1847647479943626752\t 5.949451231099693871e+00\t 5.582928469404870420e+00\t-6.946412859701869280e+00\t-5.833298808155638504e+00\t-4.168603967786819453e+01\t-4.530371856093137239e+01\t319.7462889457245864833\t+26.5510693930497900794"
+    ]
+  }
+}
+exec
+/bin/zsh -lc "python3 -B - <<'PY'
+import json, pathlib, ast
+def get(n): return json.loads(pathlib.Path('results/'+n+'.json').read_text())
+a=get('sextuple_full_physics_audit')
+b=get('msc_query_responses')
+print(a.keys(),a['generated_from_scratch_by'],a['prior_art_records'])
+for c in a['candidates']:
+ print(c['candidate_id'], c['sid1'], c['sid2'], [k for k in c if k.endswith('query')])
+s2,s3=a['candidates'][1:3]
+q={'mizar_positive_control':a['msc_positive_control_mizar'],'sext3_wds21179':s3['msc_live_query'],'sext2_tyc8696':s2['msc_live_query'],'wds_sext3':s3['wds_live_query'],'el_badry_2021_sext3':s3['el_badry_2021_live_query']}
+assert b==q
+for name,d in q.items():
+ assert d['http_status']==200 and len(d['raw_rows'])==d['n_rows']
+ print(name,d['catalog'], d['http_status'], d['n_rows'])
+print(s3['wds_gaia_offset'])
+eb=q['el_badry_2021_sext3']['raw_rows'][0].split('\\t')
+assert list(map(int,eb[:2]))==[s3['sid1'],s3['sid2']]
+print(eb[29])
+p=ast.parse(pathlib.Path('scripts/09_final_audit_builder.py').read_text())
+print([v.value for v in ast.walk(p) if isinstance(v,ast.Constant) and isinstance(v.value,str) and '\\t' in v.value])
+PY
+grep -nE 'wds_ra,|query_vizier_live|status_code|_live_query|prior_art_records|query_msc_live' scripts/09_final_audit_builder.py
+grep -nE 'live_query|positive_control|http_status|n_rows|prior_art_records' results/sextuple_full_physics_audit.json" in .
+ succeeded in 0ms:
+zsh:1: can't create temp file for here document: operation not permitted
+72:def query_vizier_live(catalog, coord_str, radius_as="60"):
+78:    assert r.status_code == 200, f"VizieR {catalog} query failed: HTTP {r.status_code}"
+81:    return {"catalog": catalog, "http_status": r.status_code, "n_rows": len(data_rows), "raw_rows": data_rows}
+84:def query_msc_live(coord_str):
+85:    return query_vizier_live("J/ApJS/235/6", coord_str, "60")
+200:    msc_mizar = query_msc_live("200.9814 +54.9254")
+201:    msc_sext3 = query_msc_live("319.746254 +26.550862")
+202:    msc_sext2 = query_msc_live("233.931993 -52.970205")
+203:    wds_sext3 = query_vizier_live("B/wds/wds", "319.746254 +26.550862", "30")
+204:    eb21_sext3 = query_vizier_live("J/MNRAS/506/2269", "319.746254 +26.550862", "30")
+324:    wds_ra, wds_dec = (21 + 18/60 + 59.11/3600) * 15.0, 26 + 33/60 + 3.9/3600
+373:    s3["wds_live_query"] = wds_sext3
+375:    s3["el_badry_2021_live_query"] = eb21_sext3
+376:    s3["msc_live_query"] = msc_sext3
+424:    candidates[1]["msc_live_query"] = msc_sext2
+431:        "prior_art_records": {
+303:      "msc_live_query": {
+305:        "http_status": 200,
+306:        "n_rows": 2,
+462:      "wds_live_query": {
+464:        "http_status": 200,
+465:        "n_rows": 2,
+475:      "el_badry_2021_live_query": {
+477:        "http_status": 200,
+478:        "n_rows": 1,
+483:      "msc_live_query": {
+485:        "http_status": 200,
+486:        "n_rows": 0,
+1371:  "msc_positive_control_mizar": {
+1373:    "http_status": 200,
+1374:    "n_rows": 2,
+1410:  "prior_art_records": {
+
+exec
+/bin/zsh -lc "python3 -B -c '
+import json, pathlib, ast
+def get(n): return json.loads(pathlib.Path(\"results/\"+n+\".json\").read_text())
+a=get(\"sextuple_full_physics_audit\")
+b=get(\"msc_query_responses\")
+print(a.keys(),a[\"generated_from_scratch_by\"],a[\"prior_art_records\"])
+for c in a[\"candidates\"]:
+ print(c[\"candidate_id\"], c[\"sid1\"], c[\"sid2\"], [k for k in c if k.endswith(\"query\")])
+s2,s3=a[\"candidates\"][1:3]
+q={\"mizar_positive_control\":a[\"msc_positive_control_mizar\"],\"sext3_wds21179\":s3[\"msc_live_query\"],\"sext2_tyc8696\":s2[\"msc_live_query\"],\"wds_sext3\":s3[\"wds_live_query\"],\"el_badry_2021_sext3\":s3[\"el_badry_2021_live_query\"]}
+assert b==q
+for name,d in q.items():
+ assert d[\"http_status\"]==200 and len(d[\"raw_rows\"])==d[\"n_rows\"]
+ print(name,d[\"catalog\"], d[\"http_status\"], d[\"n_rows\"])
+print(s3[\"wds_gaia_offset\"])
+eb=q[\"el_badry_2021_sext3\"][\"raw_rows\"][0].split(\"\\t\")
+assert list(map(int,eb[:2]))==[s3[\"sid1\"],s3[\"sid2\"]]
+print(eb[29])
+p=ast.parse(pathlib.Path(\"scripts/09_final_audit_builder.py\").read_text())
+print([v.value for v in ast.walk(p) if isinstance(v,ast.Constant) and isinstance(v.value,str) and \"\\t\" in v.value])
+'" in .
+ succeeded in 0ms:
+dict_keys(['generated_from_scratch_by', 'candidates', 'msc_positive_control_mizar', 'shifted_sky_null_control', 'prior_art_records']) scripts/09_final_audit_builder.py {'russell_2026_12_09_as047': {'url': 'https://slopdealer.com/research/papers/as-047/', 'repo': 'https://github.com/slopdealer/space-dealer-dr4-wide-triple-remnant-quintuples-and-persp-trap', 'scope': '16,527-star Gaia DR4 nss_multiple_orbits census with wide-companion acceleration veto; flagged WDS 21179+2630 B (four +0.13 mag eclipse-like dips) and listed SEXT-1 as GOLD QUINTUPLE with 2:1 harmonic note.'}, 'skydex_community_notes': {'systems_noted': ['SEXT-4 (TYC 7188-1606-1 / 5448465052078103040)', 'SEXT-5 (4309207796949093632)']}}
+SEXT-1 2561692802287359616 2561692806582726912 []
+SEXT-2 5885639052929929472 5885639052918861184 ['msc_live_query']
+SEXT-3 1847647484240503808 1847647479943626752 ['wds_live_query', 'el_badry_2021_live_query', 'msc_live_query']
+SEXT-4 5448465189517583360 5448465052078103040 []
+SEXT-5 4309207006677369600 4309207796949093632 []
+mizar_positive_control J/ApJS/235/6 200 2
+sext3_wds21179 J/ApJS/235/6 200 0
+sext2_tyc8696 J/ApJS/235/6 200 2
+wds_sext3 B/wds/wds 200 2
+el_badry_2021_sext3 J/MNRAS/506/2269 200 1
+{'gaia_offset_j2017_arcsec': 0.81, 'gaia_offset_j2000_propagated_arcsec': 0.04}
+ 5.099011793266216224e-06
+[]
+
+codex
+- **Live queries:** All three catalogs use VizieR ASU with an explicit HTTP 200 assertion (lines 72–85, 200–204).
+- **Direct archival:** Both JSON archives match exactly across all five queries. SEXT-3 returns 2 WDS rows, 1 El-Badry row and 0 MSC rows. Mizar returns 2 MSC control rows.
+- **Hardcoding:** No WDS or El-Badry response rows are hardcoded. The WDS coordinates remain constants solely for the separate offset calculation.
+- **Documentation:** The docstring accurately distinguishes live VizieR queries, cached Gaia CSVs and curated literature citations. REPORT.md agrees with the archived results.
+
+Verified through source inspection and archive comparison, without rerunning network requests.
+
+VERDICT: ACCEPT
+tokens used
+24,222
+- **Live queries:** All three catalogs use VizieR ASU with an explicit HTTP 200 assertion (lines 72–85, 200–204).
+- **Direct archival:** Both JSON archives match exactly across all five queries. SEXT-3 returns 2 WDS rows, 1 El-Badry row and 0 MSC rows. Mizar returns 2 MSC control rows.
+- **Hardcoding:** No WDS or El-Badry response rows are hardcoded. The WDS coordinates remain constants solely for the separate offset calculation.
+- **Documentation:** The docstring accurately distinguishes live VizieR queries, cached Gaia CSVs and curated literature citations. REPORT.md agrees with the archived results.
+
+Verified through source inspection and archive comparison, without rerunning network requests.
+
+VERDICT: ACCEPT

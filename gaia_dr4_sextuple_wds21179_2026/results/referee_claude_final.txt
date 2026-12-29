@@ -1,0 +1,29 @@
+Both Round 3 blockers are resolved. I read only the three files. I didn't run the script, because that would open other files and overwrite results. The from-scratch and 1,000-trial findings therefore come from reading the code and checking the JSON against it.
+
+**Blocker 1, from-scratch build: resolved**
+- **No old JSON is read:** the only file reads are nine `pd.read_csv` calls (lines 176-184). There is no `json.load`, both JSON files are opened only for writing, and `audit` is built fresh at line 422.
+- **MSC queries are live:** all three assert HTTP 200 (line 77). The JSON shows 2 rows for Mizar, 0 for SEXT-3 and 2 for SEXT-2.
+- **The full null control runs:** line 187 uses `n_trials=1000, seed=42`. Observed pairs (21/17/21/17/13/10) and simulated matches (172/82/13/4/0/0) equal the Section 5 table.
+- **Component calculations are in the script:** this covers orbital elements, MA01 stability, accelerations, jerk, masses, K1 and mutual inclinations.
+- **File times fit a fresh run:** the JSON was written 20 seconds after the script was last saved.
+
+**Blocker 2, covariance-corrected significances: resolved**
+- **Computed in code:** lines 298-306 parse `oA["correlations"]`, take elements (5,6) and (7,8), and evaluate sqrt(xᵀC⁻¹x).
+- **My recomputation agrees:** I only had the JSON's rounded inputs, so I checked that its values fall within the rounding range.
+
+| | JSON | rho | My value | Rounding range |
+|---|---|---|---|---|
+| Acceleration | 55.93 | -0.22276 | 56.07 | 55.86-56.28 |
+| Jerk | 16.45 | +0.00748 | 16.46 | 16.43-16.49 |
+
+- **The report matches:** 55.93 and 16.45 appear consistently in the abstract, the Section 3 table and Section 4.3. The rho values are only in the JSON, so consider adding them to Section 4.3.
+- **Not checked:** the (5,6) and (7,8) positions assume the standard Gaia parameter order, which the script doesn't assert.
+
+**Fix before release (non-blocking)**
+1. **Wrong script cited:** `REPORT.md:89` credits the null control to `scripts/08_referee_fixes_and_complete_audit.py`. It should cite script 09.
+2. **Unsupported "0 MSC" entries:** the table says this for SEXT-1, SEXT-4 and SEXT-5, but script 09 never queries them and the JSON has no record. Their "0 WDS" entries, and SEXT-2's, also have no support here. Add the queries or cite the source. This doesn't affect SEXT-3.
+3. **Hardcoded inputs:** the WDS and El-Badry values, the 0.765 M_sun mass and the transit radii are typed into the script. That makes "solely from cached primary CSVs" in its docstring, and "every primary measurement verified programmatically" at `REPORT.md:108`, slightly too strong.
+4. **Incomplete file list:** `REPORT.md:108` omits four CSVs that script 09 needs: `pilot_b_nss_multi.csv` (named only in Section 2.1), `sextuple_21pairs_orbits.csv`, `top5_gaia_source.csv` and `top5_astrophysical_params.csv`.
+5. **Small number error:** the DAM 228 AC separation at `REPORT.md:63` is 6.27", but the archived coordinates give 6.25". The background-star conclusion is unchanged.
+
+VERDICT: ACCEPT
