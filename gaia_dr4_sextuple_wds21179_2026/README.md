@@ -21,8 +21,8 @@
 ## Full Report & Visuals
 - Scientific Report: [REPORT.md](REPORT.md)
 - Complete Reproducible Audit JSON: [results/sextuple_full_physics_audit.json](results/sextuple_full_physics_audit.json)
-- 16:9 Narrated 3D Keplerian Animation (Charon + Captions): [figures/wds21179_6star_sextuple_narrated_16x9_v2.mp4](figures/wds21179_6star_sextuple_narrated_16x9_v2.mp4)
-- 9:16 Narrated Vertical Animation (Charon + Captions): [figures/wds21179_6star_sextuple_narrated_9x16_v2.mp4](figures/wds21179_6star_sextuple_narrated_9x16_v2.mp4)
+- 16:9 Narrated 3D Keplerian Animation v3 (Charon + Captions, plain English): [figures/wds21179_6star_sextuple_narrated_16x9_v3.mp4](figures/wds21179_6star_sextuple_narrated_16x9_v3.mp4)
+- 9:16 Narrated Vertical Animation v3 (Charon + Captions, plain English): [figures/wds21179_6star_sextuple_narrated_9x16_v3.mp4](figures/wds21179_6star_sextuple_narrated_9x16_v3.mp4)
 - 16:9 3D Keplerian Orbital Loop (silent base): [figures/wds21179_6star_sextuple_16x9_v1.mp4](figures/wds21179_6star_sextuple_16x9_v1.mp4)
 - 9:16 Vertical Orbital Loop (silent base): [figures/wds21179_6star_sextuple_9x16_v1.mp4](figures/wds21179_6star_sextuple_9x16_v1.mp4)
 
