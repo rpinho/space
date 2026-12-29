@@ -1,0 +1,10 @@
+{
+  "project": "WDS 21179+2630 AB Candidate 6-Star Sextuple (Gaia DR4)",
+  "sources": [
+    "ESA Gaia DR4 public archive (nss_multiple_orbits, nss_masses, gaia_source)",
+    "Pure Python/Matplotlib 3D Keplerian orbital solver (scripts/07_render_sextuple_animations_and_card.py)",
+    "Charon voice narration via gemini-3.8-flash-tts + ffmpeg silencedetect trim",
+    "Procedural harmonic sine ambient pad via numpy/ffmpeg (-23 dB below narration)",
+    "Burned-in ASS captions via ffmpeg libass"
+  ]
+}

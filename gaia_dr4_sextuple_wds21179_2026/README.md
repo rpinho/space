@@ -21,8 +21,10 @@
 ## Full Report & Visuals
 - Scientific Report: [REPORT.md](REPORT.md)
 - Complete Reproducible Audit JSON: [results/sextuple_full_physics_audit.json](results/sextuple_full_physics_audit.json)
-- 16:9 3D Keplerian Orbital Loop: [figures/wds21179_6star_sextuple_16x9_v1.mp4](figures/wds21179_6star_sextuple_16x9_v1.mp4)
-- 9:16 Vertical Orbital Loop: [figures/wds21179_6star_sextuple_9x16_v1.mp4](figures/wds21179_6star_sextuple_9x16_v1.mp4)
+- 16:9 Narrated 3D Keplerian Animation (Charon + Captions): [figures/wds21179_6star_sextuple_narrated_16x9_v2.mp4](figures/wds21179_6star_sextuple_narrated_16x9_v2.mp4)
+- 9:16 Narrated Vertical Animation (Charon + Captions): [figures/wds21179_6star_sextuple_narrated_9x16_v2.mp4](figures/wds21179_6star_sextuple_narrated_9x16_v2.mp4)
+- 16:9 3D Keplerian Orbital Loop (silent base): [figures/wds21179_6star_sextuple_16x9_v1.mp4](figures/wds21179_6star_sextuple_16x9_v1.mp4)
+- 9:16 Vertical Orbital Loop (silent base): [figures/wds21179_6star_sextuple_9x16_v1.mp4](figures/wds21179_6star_sextuple_9x16_v1.mp4)
 
 ## AI Disclosure
 Automated catalog screening, orbital element conversion, Monte Carlo null control code, and manuscript drafting were assisted by AI agents under human scientific oversight, with all primary Gaia DR4/DR3 and VizieR archive measurements verified programmatically and audited via dual blind cross-lab refereeing.
