@@ -1,5 +1,7 @@
 # Multi-Epoch Photometric & Calibration Audit of NASA Roman Space Telescope Program 1400 (XMM-LSS, Dec 2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25735908.svg)](https://doi.org/10.5281/zenodo.25735908)
+
 **Author:** Ricardo Pinho, PhD (ORCID: 0009-0006-2744-2599)  
 **Date:** December 28, 2026  
 **Primary Archive:** STScI MAST `roman_wfi`, Program `1400` (*Roman High-Latitude Wide-Area Survey*, PI Thomas Barclay, `romancal 1.2.0`)  
