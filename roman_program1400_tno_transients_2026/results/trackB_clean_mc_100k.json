@@ -1,0 +1,14 @@
+{
+  "n_mc_trials": 100000,
+  "pool_size": 160000,
+  "empirical_abs_snr_ge_5.0": 54,
+  "empirical_abs_snr_ge_6.5": 31,
+  "far_ge_6.5_per_pixel": 0.00031,
+  "empirical_snr_std": 1.128,
+  "empirical_snr_p999": 4.131,
+  "mean_unmasked_frac": 0.4953,
+  "effective_area_deg2": 0.01065,
+  "n_clean_single_band_cands": 140,
+  "n_clean_multiband_cands": 0,
+  "poisson_95_ul_multiband_transients_per_deg2": 281.3
+}

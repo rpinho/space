@@ -1,0 +1,14 @@
+{
+  "n_mc_trials": 100000,
+  "mc_pass_precut": 0,
+  "mc_pass_final": 0,
+  "far_per_trial_95_upper": 2.9956999999999998e-05,
+  "sign_flipped_real_sky_survivors_g3": 10,
+  "sign_flipped_real_sky_survivors_g4": 1,
+  "science_survivors_g3": 12,
+  "science_survivors_g4": 4,
+  "n_orphans": 32124,
+  "n_clean_detections": 1662870,
+  "n_catalogs": 646,
+  "n_skycells": 48
+}
