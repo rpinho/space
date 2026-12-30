@@ -1,0 +1,24 @@
+## Verdict — MINOR_REVISION
+
+All three scripts reproduce their cached JSON outputs exactly, excluding elapsed runtime. The candidate sextuple classification remains defensible.
+
+### Six prior critiques
+
+| Critique | Assessment |
+|---|---|
+| Numerical consistency and contradictory FPR claims | **PASS** — corrected, including extreme-blending results. |
+| Barycentric interpretation | **PASS** — consistent with [ESA documentation](https://gea.esac.esa.int/archive/documentation/GDR4/Data_processing/chap_cu6spe/sec_cu6spe_intro/ssec_cu6spe_meandataprod.html), with conditional escape-speed fractions and tangential reflex marginalization. |
+| Blending physics | **PARTIAL** — H2/H3 and 2D geometry implemented, but measured H3 is not a DPAC upper bound on both harmonics. |
+| Unsupported precession coupling | **PASS** — claim removed. |
+| Recovery significance and validation | **PARTIAL** — substantially improved. Rescaled Wald significance remains approximate under correlated residuals. B’s χ² caveat is properly disclosed. |
+| External RV reproducibility | **PARTIAL** — receipts exist, but [VizieR V/156](https://vizier.cds.unistra.fr/cgi-bin/VizieR-3?-source=V%2F156) contains DR7, whereas the receipts also claim DR8/9 queries under that identifier. Script 16 discards error comments. HTTP 200 alone cannot establish nondetection. |
+
+### Test 3 audit
+
+- **Verified** all 12,422 unique sources, zero missing astrometry, 1,664 missing RVs, compact counts **18/8/15**, and all Garwood calculations.
+- Independent spherical matching preserves the compact counts but changes wider astrometry-only counts to **17,108 and 1,783**. Remove “exact” geometric claims or correct script 18.
+- Permissive observed counts should be **19/19/11**, replacing **17/17/10**.
+- The `1.333×` inflation assumes independent missingness. Present it as sensitivity analysis.
+- Remove the **`>10⁴:1` odds** claim. Expected false pairs per sky do not establish posterior association odds.
+
+**Bottom line:** The principal scientific objections are substantially resolved. Correct the archival evidence and remaining statistical overclaims before acceptance.

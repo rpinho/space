@@ -1,0 +1,104 @@
+{
+  "target": "WDS 21179+2630 AB (12,422-source Gaia DR4 nss_multiple_orbits parent sample)",
+  "seed": 20261230,
+  "n_trials": 100000,
+  "elapsed_sec": 2.25,
+  "n_sources": 12422,
+  "n_prefiltered_directed_pairs_within_3p2deg": 197,
+  "missingness_audit": {
+    "parallax_missing": 0,
+    "pm_missing": 0,
+    "rv_missing": 1664,
+    "rv_missing_fraction": 0.13396,
+    "pair_rv_completeness": 0.75003,
+    "pair_missingness_inflation_factor": 1.3333,
+    "bp_rp_missing": 32,
+    "ruwe_missing_in_gaia_source": 12077
+  },
+  "monte_carlo_and_poisson_results": {
+    "lt_50000_AU": {
+      "astro_only": {
+        "raw_directed_matches_100k": 17097,
+        "unordered_false_pairs_per_sky": 0.085485,
+        "poisson_95_ul_directed_per_sky": 0.17313646955334974,
+        "poisson_99_ul_directed_per_sky": 0.17403661506915916,
+        "poisson_95_ul_unordered_per_sky": 0.08656823477667487,
+        "poisson_99_ul_unordered_per_sky": 0.08701830753457958
+      },
+      "rv_complete": {
+        "raw_directed_matches_100k": 8679,
+        "unordered_false_pairs_per_sky": 0.043395,
+        "poisson_95_ul_directed_per_sky": 0.08833811689258167,
+        "poisson_99_ul_directed_per_sky": 0.08898207244567478,
+        "poisson_95_ul_unordered_per_sky": 0.044169058446290835,
+        "poisson_99_ul_unordered_per_sky": 0.04449103622283739,
+        "missing_rv_inflated_95_ul_unordered": 0.05888953314598621,
+        "missing_rv_inflated_99_ul_unordered": 0.05931881829742918
+      },
+      "rv_permissive": {
+        "raw_directed_matches_100k": 16243,
+        "unordered_false_pairs_per_sky": 0.081215,
+        "poisson_95_ul_directed_per_sky": 0.16454206778141336,
+        "poisson_99_ul_directed_per_sky": 0.16541967394920226,
+        "poisson_95_ul_unordered_per_sky": 0.08227103389070668,
+        "poisson_99_ul_unordered_per_sky": 0.08270983697460113
+      }
+    },
+    "lt_15000_AU": {
+      "astro_only": {
+        "raw_directed_matches_100k": 1785,
+        "unordered_false_pairs_per_sky": 0.008925,
+        "poisson_95_ul_directed_per_sky": 0.01856077166979935,
+        "poisson_99_ul_directed_per_sky": 0.01885782132579524,
+        "poisson_95_ul_unordered_per_sky": 0.009280385834899676,
+        "poisson_99_ul_unordered_per_sky": 0.00942891066289762
+      },
+      "rv_complete": {
+        "raw_directed_matches_100k": 844,
+        "unordered_false_pairs_per_sky": 0.00422,
+        "poisson_95_ul_directed_per_sky": 0.008933757874351718,
+        "poisson_99_ul_directed_per_sky": 0.009140912794534684,
+        "poisson_95_ul_unordered_per_sky": 0.004466878937175859,
+        "poisson_99_ul_unordered_per_sky": 0.004570456397267342,
+        "missing_rv_inflated_95_ul_unordered": 0.005955581225481514,
+        "missing_rv_inflated_99_ul_unordered": 0.0060936785380301065
+      },
+      "rv_permissive": {
+        "raw_directed_matches_100k": 1702,
+        "unordered_false_pairs_per_sky": 0.00851,
+        "poisson_95_ul_directed_per_sky": 0.017714426082882664,
+        "poisson_99_ul_directed_per_sky": 0.018004704422134463,
+        "poisson_95_ul_unordered_per_sky": 0.008857213041441332,
+        "poisson_99_ul_unordered_per_sky": 0.009002352211067231
+      }
+    },
+    "lt_1500_AU": {
+      "astro_only": {
+        "raw_directed_matches_100k": 18,
+        "unordered_false_pairs_per_sky": 9e-05,
+        "poisson_95_ul_directed_per_sky": 0.00026691770311484643,
+        "poisson_99_ul_directed_per_sky": 0.00030581043381844834,
+        "poisson_95_ul_unordered_per_sky": 0.00013345885155742322,
+        "poisson_99_ul_unordered_per_sky": 0.00015290521690922417
+      },
+      "rv_complete": {
+        "raw_directed_matches_100k": 8,
+        "unordered_false_pairs_per_sky": 4e-05,
+        "poisson_95_ul_directed_per_sky": 0.0001443464971519631,
+        "poisson_99_ul_directed_per_sky": 0.00017402652867352537,
+        "poisson_95_ul_unordered_per_sky": 7.217324857598155e-05,
+        "poisson_99_ul_unordered_per_sky": 8.701326433676269e-05,
+        "missing_rv_inflated_95_ul_unordered": 9.622683986884237e-05,
+        "missing_rv_inflated_99_ul_unordered": 0.00011601267254839018
+      },
+      "rv_permissive": {
+        "raw_directed_matches_100k": 15,
+        "unordered_false_pairs_per_sky": 7.5e-05,
+        "poisson_95_ul_directed_per_sky": 0.00023097129760139232,
+        "poisson_99_ul_directed_per_sky": 0.0002674288591811768,
+        "poisson_95_ul_unordered_per_sky": 0.00011548564880069616,
+        "poisson_99_ul_unordered_per_sky": 0.0001337144295905884
+      }
+    }
+  }
+}

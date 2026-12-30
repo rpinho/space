@@ -1,0 +1,137 @@
+{
+  "query_center_icrs": "319.746855 +26.551460",
+  "search_radius_arcsec": 10.0,
+  "queried_utc": "2026-12-30T02:39:54.087981+00:00",
+  "endpoint": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+  "catalogs": {
+    "WDS": {
+      "catalog_id": "B/wds/wds",
+      "http_status": 200,
+      "n_rows": 2,
+      "error_comments": [],
+      "verified_clean_query": true,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fwds%2Fwds&-c=319.746855+%2B26.551460&-c.rs=10&-out.max=20"
+    },
+    "ORB6": {
+      "catalog_id": "B/wds/orb6",
+      "http_status": 200,
+      "n_rows": 0,
+      "error_comments": [
+        "#INFO\tError=Table or Catalog not found: B/wds/orb6\t"
+      ],
+      "verified_clean_query": false,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fwds%2Forb6&-c=319.746855+%2B26.551460&-c.rs=10&-out.max=20"
+    },
+    "INT4": {
+      "catalog_id": "B/wds/int4",
+      "http_status": 200,
+      "n_rows": 0,
+      "error_comments": [
+        "#INFO\tError=Table or Catalog not found: B/wds/int4\t"
+      ],
+      "verified_clean_query": false,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fwds%2Fint4&-c=319.746855+%2B26.551460&-c.rs=10&-out.max=20"
+    },
+    "LAMOST_DR5": {
+      "catalog_id": "V/164/dr5",
+      "http_status": 200,
+      "n_rows": 0,
+      "error_comments": [],
+      "verified_clean_query": true,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=V%2F164%2Fdr5&-c=319.746855+%2B26.551460&-c.rs=10&-out.max=20"
+    },
+    "LAMOST_DR7": {
+      "catalog_id": "V/156/dr7lrs",
+      "http_status": 200,
+      "n_rows": 0,
+      "error_comments": [],
+      "verified_clean_query": true,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=V%2F156%2Fdr7lrs&-c=319.746855+%2B26.551460&-c.rs=10&-out.max=20"
+    },
+    "APOGEE_DR17": {
+      "catalog_id": "III/286/catalog",
+      "http_status": 200,
+      "n_rows": 0,
+      "error_comments": [
+        "#Column\te_HRV\t(F10.4)\t[0/11354] Uncertainty in VHELIO_AVG from the S/N-weighted individual RVs (VERR)\t[ucd=stat.error]",
+        "#Column\te_Teff\t(F7.1)\t[2/11278]? Teff uncertainty (TEFF_ERR)\t[ucd=stat.error;phys.temperature.effective]",
+        "#Column\te_logg\t(F6.3)\t[0.01/7]? logg uncertainty (LOGG_ERR)\t[ucd=stat.error]",
+        "#Column\te_[M/H]\t(F7.4)\t[0.003/5]? [M/H] Uncertainty (M_H_ERR)\t[ucd=stat.error;phys.abund]",
+        "#Column\te_[a/M]\t(F7.4)\t[0.002/20]? [a/M] Uncertainty (ALPHA_M_ERR)\t[ucd=stat.error]",
+        "#Column\te_[C/Fe]\t(F7.4)\t[0.005/68]? [C/Fe] Uncertainty (C_FE_ERR)\t[ucd=stat.error;phys.abund]",
+        "#Column\te_[CI/Fe]\t(F7.4)\t[0.01/91]? [CI/Fe] Uncertainty (CI_FE_ERR)\t[ucd=stat.error;phys.abund]",
+        "#Column\te_[N/Fe]\t(F9.4)\t[0.0068/1587]? [N/Fe] Uncertainty (N_FE_ERR)\t[ucd=stat.error;phys.abund]",
+        "#Column\te_[O/Fe]\t(F7.4)\t[0.005/9.3]? [O/Fe] Uncertainty (O_FE_ERR)\t[ucd=stat.error;phys.abund]",
+        "#Column\te_[Na/Fe]\t(F7.4)\t[0.01/2.5]? [Na/Fe] Uncertainty (NA_FE_ERR)\t[ucd=stat.error;phys.abund]",
+        "#Column\te_[Mg/Fe]\t(F7.4)\t[0.007/5]? [Mg/Fe] Uncertainty (MG_FE_ERR)\t[ucd=stat.error;phys.abund]",
+        "#Column\te_[Al/Fe]\t(F7.4)\t[0.01/0.8]? [Al/Fe] uncertainty (AL_FE_ERR)\t[ucd=stat.error;phys.abund]",
+        "#Column\te_[Si/Fe]\t(F7.4)\t[0.008/8.2]? [Si/Fe] Uncertainty (SI_FE_ERR)\t[ucd=stat.error;phys.abund]",
+        "#Column\te_[S/Fe]\t(F7.4)\t[0.019/3.4]? [S/Fe] Uncertainty (S_FE_ERR)\t[ucd=stat.error;phys.abund]",
+        "#Column\te_[K/Fe]\t(F7.4)\t[0.01/1.1]? [K/Fe] Uncertainty (K_FE_ERR)\t[ucd=stat.error;phys.abund]",
+        "#Column\te_[Ca/Fe]\t(F7.4)\t[0.006/8]? Uncertainty (CA_FE_ERR)\t[ucd=stat.error;phys.abund]",
+        "#Column\te_[Ti/Fe]\t(F7.4)\t[0.01/7]? [Ti/Fe] Uncertainty (TI_FE_ERR)\t[ucd=stat.error;phys.abund]",
+        "#Column\te_[TiII/Fe]\t(F7.4)\t[0.03/4]? [TiII/Fe] Uncertainty (TIII_FE_ERR)\t[ucd=stat.error;phys.abund]",
+        "#Column\te_[V/Fe]\t(F7.4)\t[0.019/2]? [V/Fe] Uncertainty (V_FE_ERR)\t[ucd=stat.error;phys.abund]",
+        "#Column\te_[Cr/Fe]\t(F7.4)\t[0.01/2]? [Cr/Fe] Uncertainty (CR_FE_ERR)\t[ucd=stat.error;phys.abund]",
+        "#Column\te_[Mn/Fe]\t(F7.4)\t[0.005/1.8]? [Mn/Fe] Uncertainty (MN_FE_ERR)\t[ucd=stat.error;phys.abund]",
+        "#Column\te_[Fe/H]\t(F7.4)\t[0.003/1.5]? [Fe/H] Uncertainty (FE_H_ERR)\t[ucd=stat.error;phys.abund.Fe]",
+        "#Column\te_[Co/Fe]\t(F7.4)\t[0.01/2.2]? [Co/Fe] Uncertainty (CO_FE_ERR)\t[ucd=stat.error;phys.abund]",
+        "#Column\te_[Ni/Fe]\t(F7.4)\t[0.005/1.8]? [Ni/Fe] Uncertainty (NI_FE_ERR)\t[ucd=stat.error;phys.abund]",
+        "#Column\te_[Ce/Fe]\t(F7.4)\t[0.02/3.1]? [Ce/Fe] Uncertainty (CE_FE_ERR)\t[ucd=stat.error;phys.abund]"
+      ],
+      "verified_clean_query": false,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=III%2F286%2Fcatalog&-c=319.746855+%2B26.551460&-c.rs=10&-out.max=20"
+    },
+    "RAVE_DR6": {
+      "catalog_id": "III/283/rave6",
+      "http_status": 200,
+      "n_rows": 0,
+      "error_comments": [
+        "#INFO\tError=Table 'rave6' does not exist in catalog: III/283\t"
+      ],
+      "verified_clean_query": false,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=III%2F283%2Frave6&-c=319.746855+%2B26.551460&-c.rs=10&-out.max=20"
+    },
+    "GALAH_DR3": {
+      "catalog_id": "J/MNRAS/506/150/catalog",
+      "http_status": 200,
+      "n_rows": 0,
+      "error_comments": [
+        "#INFO\tError=Table 'catalog' does not exist in catalog: J/MNRAS/506/150\t"
+      ],
+      "verified_clean_query": false,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F506%2F150%2Fcatalog&-c=319.746855+%2B26.551460&-c.rs=10&-out.max=20"
+    },
+    "GALAH_DR4": {
+      "catalog_id": "J/MNRAS/535/1/catalog",
+      "http_status": 200,
+      "n_rows": 0,
+      "error_comments": [
+        "#INFO\tError=Table or Catalog not found: J/MNRAS/535/1/catalog\t"
+      ],
+      "verified_clean_query": false,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F535%2F1%2Fcatalog&-c=319.746855+%2B26.551460&-c.rs=10&-out.max=20"
+    },
+    "SB9": {
+      "catalog_id": "B/sb9/main",
+      "http_status": 200,
+      "n_rows": 0,
+      "error_comments": [],
+      "verified_clean_query": true,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fsb9%2Fmain&-c=319.746855+%2B26.551460&-c.rs=10&-out.max=20"
+    },
+    "ELBADRY21": {
+      "catalog_id": "J/MNRAS/506/2269/catalog",
+      "http_status": 200,
+      "n_rows": 1,
+      "error_comments": [
+        "#Column\te_RA_ICRS\t(F13.10)\tStandard error of right ascension (ra_error1)\t[ucd=stat.error;pos.eq.ra]",
+        "#Column\te_RA2deg\t(F13.10)\tStandard error of right ascension (ra_error2)\t[ucd=stat.error;pos.eq.ra]",
+        "#Column\te_DE_ICRS\t(F13.10)\tStandard error of declination (dec_error1)\t[ucd=stat.error;pos.eq.dec]",
+        "#Column\te_DE2deg\t(F13.10)\tStandard error of declination (dec_error2)\t[ucd=stat.error;pos.eq.dec]"
+      ],
+      "verified_clean_query": false,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F506%2F2269%2Fcatalog&-c=319.746855+%2B26.551460&-c.rs=10&-out.max=20"
+    }
+  }
+}

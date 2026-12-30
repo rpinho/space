@@ -1,0 +1,280 @@
+{
+  "target": "WDS 21179+2630 AB (Gaia DR4 1847647484240503808 / 1847647479943626752)",
+  "seed": 20261230,
+  "n_mc_trials": 100000,
+  "external_spectroscopic_catalog_receipts_file": "results/wds21179_vizier_rv_receipts.json",
+  "external_spectroscopic_catalog_counts": {
+    "WDS": 2,
+    "ORB6": 0,
+    "INT4": 0,
+    "LAMOST_DR5": 0,
+    "LAMOST_DR7": 0,
+    "APOGEE_DR17": 0,
+    "RAVE_DR6": 0,
+    "GALAH_DR3": 0,
+    "GALAH_DR4": 0,
+    "SB9": 0,
+    "ELBADRY21": 1
+  },
+  "archival_gaia_rvs": {
+    "DR2_gaia_source": {
+      "A_kms": [
+        -40.025022362795276,
+        0.7363846187611062
+      ],
+      "B_kms": [
+        -39.682447390065775,
+        1.6886250395464675
+      ],
+      "abs_dRV_kms": 0.3425749727295013,
+      "combined_err_kms": 1.8422043401673032
+    },
+    "DR3_gaia_source": {
+      "A_kms": [
+        -40.170097,
+        0.80167234
+      ],
+      "B_kms": [
+        -38.449253,
+        1.5132492
+      ],
+      "abs_dRV_kms": 1.7208439999999996,
+      "combined_err_kms": 1.7124840676694528
+    },
+    "DR4_all_source_rvs_single": {
+      "A_kms": [
+        -40.34214,
+        0.7270153
+      ],
+      "B_kms": [
+        -39.981293,
+        0.62603503
+      ],
+      "abs_dRV_kms": 0.3608469999999997,
+      "combined_err_kms": 0.9594118538048146,
+      "A_rv_mean": -41.197052,
+      "B_rv_mean": -41.243412,
+      "A_rv_amplitude_robust": 14.901417,
+      "B_rv_amplitude_robust": 28.51267,
+      "A_rv_nb_deblended": 2,
+      "B_rv_nb_deblended": 2
+    },
+    "DR4_rvs_two_body_orbit_B_outer_astrometry_conditioned": {
+      "B_gamma_outer_kms": [
+        -40.594826,
+        0.9400377
+      ],
+      "B_period_d": 681.6350011273095,
+      "B_K1_outer_kms": [
+        3.2969997,
+        0.9580654
+      ],
+      "B_gamma_K1_corr": 0.9850253,
+      "abs_dRV_vs_A_dr4_single_kms": 0.2526859999999971,
+      "combined_err_kms": 1.1883695232777471,
+      "method_note": "Per ESA Gaia DR4 CU6 documentation, rvs_two_body_orbit inherits orbital period/geometry from preliminary astrometry and fits gamma & K1 to RVS transits; it is not an independent spectroscopic discovery of the 682 d orbit nor a full 3-body triple barycenter."
+    },
+    "DR4_scan_angle_detrended": {
+      "A_kms": [
+        -41.49124,
+        0.5200147
+      ],
+      "B_kms": [
+        -41.508717,
+        2.1337807
+      ],
+      "A_scan_sig": 2.919877,
+      "B_scan_sig": 1.9136364,
+      "abs_dRV_kms": 0.01747699999999952,
+      "combined_err_kms": 2.1962320833437845
+    }
+  },
+  "astrometry": {
+    "dv_tan_median_kms": 0.9101768079699123,
+    "dv_tan_std_kms": 0.008164928211121109,
+    "dv_tan_bary_marginalized_median_kms": 0.996677009430745,
+    "s_perp_au_median": 960.0167497029009
+  },
+  "binding_posteriors": {
+    "regime_1_v1_literal_A_median_vs_B_9d_SB1": {
+      "drv_median_kms": 2.1648002638297505,
+      "drv_abs_median_kms": 2.1648002638297505,
+      "drv_std_kms": 0.9561195871913495,
+      "dv_3d_median_kms": 2.348548458992698,
+      "dv_3d_p16_kms": 1.522097356221283,
+      "dv_3d_p84_kms": 3.251304485503381,
+      "dv_3d_p95_kms": 3.8459839940439324,
+      "by_mass": {
+        "2.0_Msun": {
+          "v_esc_proj_kms": 1.9225769620585478,
+          "p_bound_proj": 0.31003,
+          "p_bound_deproj_3d": 0.22452
+        },
+        "2.5_Msun": {
+          "v_esc_proj_kms": 2.149506389568973,
+          "p_bound_proj": 0.41078,
+          "p_bound_deproj_3d": 0.30219
+        },
+        "3.0_Msun": {
+          "v_esc_proj_kms": 2.354666274136828,
+          "p_bound_proj": 0.50288,
+          "p_bound_deproj_3d": 0.37891
+        }
+      },
+      "marginalized_mass_2.35pm0.25": {
+        "p_bound_proj": 0.38073,
+        "p_bound_deproj_3d": 0.27957
+      }
+    },
+    "regime_2_DR4_B_682d_rvs_two_body_vs_A_median": {
+      "drv_median_kms": 0.2576884013046019,
+      "drv_abs_median_kms": 0.8201913069445617,
+      "drv_std_kms": 1.1887192385299834,
+      "dv_3d_median_kms": 1.225468496785872,
+      "dv_3d_p16_kms": 0.9430291014409872,
+      "dv_3d_p84_kms": 1.939517599750964,
+      "dv_3d_p95_kms": 2.5478071540251688,
+      "by_mass": {
+        "2.0_Msun": {
+          "v_esc_proj_kms": 1.9225769620585478,
+          "p_bound_proj": 0.83516,
+          "p_bound_deproj_3d": 0.72337
+        },
+        "2.5_Msun": {
+          "v_esc_proj_kms": 2.149506389568973,
+          "p_bound_proj": 0.88995,
+          "p_bound_deproj_3d": 0.79257
+        },
+        "3.0_Msun": {
+          "v_esc_proj_kms": 2.354666274136828,
+          "p_bound_proj": 0.9261,
+          "p_bound_deproj_3d": 0.84171
+        }
+      },
+      "marginalized_mass_2.35pm0.25": {
+        "p_bound_proj": 0.87377,
+        "p_bound_deproj_3d": 0.77203
+      }
+    },
+    "regime_3_DR4_homogeneous_all_source_rvs_single": {
+      "drv_median_kms": -0.3566150487528361,
+      "drv_abs_median_kms": 0.6895749467275252,
+      "drv_std_kms": 0.954496616555115,
+      "dv_3d_median_kms": 1.141944264368025,
+      "dv_3d_p16_kms": 0.9339507375942969,
+      "dv_3d_p84_kms": 1.6991271360866902,
+      "dv_3d_p95_kms": 2.1901964973744086,
+      "by_mass": {
+        "2.0_Msun": {
+          "v_esc_proj_kms": 1.9225769620585478,
+          "p_bound_proj": 0.90309,
+          "p_bound_deproj_3d": 0.79775
+        },
+        "2.5_Msun": {
+          "v_esc_proj_kms": 2.149506389568973,
+          "p_bound_proj": 0.94446,
+          "p_bound_deproj_3d": 0.85873
+        },
+        "3.0_Msun": {
+          "v_esc_proj_kms": 2.354666274136828,
+          "p_bound_proj": 0.96783,
+          "p_bound_deproj_3d": 0.8978
+        }
+      },
+      "marginalized_mass_2.35pm0.25": {
+        "p_bound_proj": 0.93211,
+        "p_bound_deproj_3d": 0.84019
+      }
+    },
+    "regime_4_DR4_scan_angle_detrended": {
+      "drv_median_kms": 0.029344331441745197,
+      "drv_abs_median_kms": 1.4889382346399458,
+      "drv_std_kms": 2.19846964741827,
+      "dv_3d_median_kms": 1.7451846489152745,
+      "dv_3d_p16_kms": 1.0151056012414865,
+      "dv_3d_p84_kms": 3.2156927277504277,
+      "dv_3d_p95_kms": 4.389108415115359,
+      "by_mass": {
+        "2.0_Msun": {
+          "v_esc_proj_kms": 1.9225769620585478,
+          "p_bound_proj": 0.5575,
+          "p_bound_deproj_3d": 0.46639
+        },
+        "2.5_Msun": {
+          "v_esc_proj_kms": 2.149506389568973,
+          "p_bound_proj": 0.62244,
+          "p_bound_deproj_3d": 0.53229
+        },
+        "3.0_Msun": {
+          "v_esc_proj_kms": 2.354666274136828,
+          "p_bound_proj": 0.67703,
+          "p_bound_deproj_3d": 0.5859
+        }
+      },
+      "marginalized_mass_2.35pm0.25": {
+        "p_bound_proj": 0.6034,
+        "p_bound_deproj_3d": 0.51285
+      }
+    },
+    "regime_5a_reflex_marginalized_from_v1_literal": {
+      "drv_median_kms": 2.174282710927205,
+      "drv_abs_median_kms": 2.2174496104709682,
+      "drv_std_kms": 1.8521738002140495,
+      "dv_3d_median_kms": 2.4710198170771758,
+      "dv_3d_p16_kms": 1.3296644662252026,
+      "dv_3d_p84_kms": 4.128709502843411,
+      "dv_3d_p95_kms": 5.31887388056166,
+      "by_mass": {
+        "2.0_Msun": {
+          "v_esc_proj_kms": 1.9225769620585478,
+          "p_bound_proj": 0.34721,
+          "p_bound_deproj_3d": 0.27383
+        },
+        "2.5_Msun": {
+          "v_esc_proj_kms": 2.149506389568973,
+          "p_bound_proj": 0.41342,
+          "p_bound_deproj_3d": 0.33386
+        },
+        "3.0_Msun": {
+          "v_esc_proj_kms": 2.354666274136828,
+          "p_bound_proj": 0.46871,
+          "p_bound_deproj_3d": 0.3843
+        }
+      },
+      "marginalized_mass_2.35pm0.25": {
+        "p_bound_proj": 0.39366,
+        "p_bound_deproj_3d": 0.31601
+      }
+    },
+    "regime_5b_reflex_marginalized_from_DR4_B_682d_rvs_two_body": {
+      "drv_median_kms": 0.2519031438566408,
+      "drv_abs_median_kms": 1.0754849753917597,
+      "drv_std_kms": 1.5785834522186666,
+      "dv_3d_median_kms": 1.5792868347985367,
+      "dv_3d_p16_kms": 1.0083174338828447,
+      "dv_3d_p84_kms": 2.510928980515903,
+      "dv_3d_p95_kms": 3.331334692539156,
+      "by_mass": {
+        "2.0_Msun": {
+          "v_esc_proj_kms": 1.9225769620585478,
+          "p_bound_proj": 0.6661,
+          "p_bound_deproj_3d": 0.54365
+        },
+        "2.5_Msun": {
+          "v_esc_proj_kms": 2.149506389568973,
+          "p_bound_proj": 0.74715,
+          "p_bound_deproj_3d": 0.6293
+        },
+        "3.0_Msun": {
+          "v_esc_proj_kms": 2.354666274136828,
+          "p_bound_proj": 0.80429,
+          "p_bound_deproj_3d": 0.6939
+        }
+      },
+      "marginalized_mass_2.35pm0.25": {
+        "p_bound_proj": 0.72259,
+        "p_bound_deproj_3d": 0.60266
+      }
+    }
+  }
+}

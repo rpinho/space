@@ -1,0 +1,62 @@
+Good — the archive confirms `scan_angle_signal_amplitude = 1.9588 km/s`, which rounds to the addendum's "1.96 km/s". That was my last unverified number.
+
+---
+
+## Referee Report — Addendum v2 Stress Tests
+
+### Verdict: **ACCEPT**
+
+---
+
+### (1) Numerical fidelity: all numbers match
+
+Every number I cross-checked between `ADDENDUM_V2_STRESS_TESTS.md` and the two JSON outputs traces back correctly, including:
+
+- **All 6 binding-posterior regimes** (v_3D medians, 16/84 percentiles, P_bound projected and 3D-deprojected at fixed mass and mass-marginalized) — exact to rounding.
+- **All 7 archival-RV rows** (DR2/DR3/DR4 single/scan-angle/two-body-orbit values, errors, |dRV|, and sigma significance) — verified against JSON and independently recomputed quadrature-summed uncertainties (0.19σ, 1.01σ, 0.38σ, 0.21σ, 2.27σ all check out).
+- **All 5 blending-regime FPR rows** (max spurious |a|, |j|, 41.1d orbit FPR) — exact.
+- **All 5 injection-recovery rows** (injected/recovered medians, SNR, recovery rates) — exact.
+- **All DPAC validation metrics** (RUWE, excess noise, scanangle_ampl_h3, dbic values, χ²_red, periodogram FAPs, blending flags) — exact to stated precision.
+- The "1.96 km/s" scan-angle trend: confirmed from `scan_angle_signal_amplitude = 1.9588` in the primary archive.
+
+No discrepancies found.
+
+### (2) No overclaiming on 3D binding
+
+- The addendum correctly brackets the 3D-deprojected binding probability as **65.4%–79.4%**, spanning from fully reflex-marginalized mass-marginalized (regime 5b) to the best-case outer-barycenter comparison at 2.5 M_sun (regime 2).
+- The text explicitly states "**probabilistic, not 100% closed**" and lists four independent reasons it remains open: the 0.985 gamma–K₁ correlation, only 2 deblended RVS transits, A's unmodeled 3-body barycenter, and the scan-angle RV trend (which drops binding to ~51–53% in regime 4).
+- The classification "candidate (3+3)" with "(2+3) quintuple as conservative fallback" is appropriately conservative.
+
+### (3) No overclaiming on Subsystem A's 41.1 d inner period
+
+- The addendum correctly distinguishes fixed-period recovery (100% at SNR 15.1) from blind-search recovery ("blind period-search SNR is lower, matching DR4's 7.50").
+- The 82.6% FPR at extreme 1.00 mas blending is transparently reported as a vulnerability, while correctly noting this requires 75× the DPAC-measured scan-angle blending (0.013 mas).
+- The status "remains unresolved" is honest.
+
+### (4) 1D AL blending simulation: physically sound
+
+**Strengths:**
+- Correct 1D AL projection geometry (sin ψ / cos ψ for RA/Dec → along-scan).
+- Standard 9-parameter design matrix matching DPAC's acceleration+jerk model.
+- Realistic scan-law sampling (36 visibility periods, 88 transits, 773 CCD observations, ~63 d precession).
+- σ_AL = 0.18 mas/CCD calibrated to reproduce DR4's observed ~0.014 mas/yr² acceleration uncertainty.
+- The core physical argument is correct: scan-angle blending produces signals at the precession frequency (~63 d), which is mathematically near-orthogonal to secular t², t³ polynomials over a 5.5-year baseline. The 0/1000 FPR for acceleration across all realistic regimes confirms this.
+- The blending model correctly handles the 5.79″ separation (far outside Gaia's 0.71″ AL × 2.12″ AC window).
+
+**Acceptable simplifications:**
+- iid Gaussian CCD noise (absorbed by the σ_AL calibration).
+- Face-on circular orbit injection (the 4-parameter Thiele-Innes harmonic fit absorbs arbitrary inclination/eccentricity).
+- OLS rather than DPAC's full iterative pipeline (irrelevant at these SNRs).
+
+### (5) DPAC validation interpretation: honest
+
+- scanangle_ampl_h3 consistent with zero for both sources (0.60σ and 1.02σ) correctly interpreted as evidence against blending.
+- B's `strict_sample = true` correctly cited as DPAC's highest-confidence marker.
+- Elevated `ipd_gof_harmonic_amplitude` in DR4 vs DR3 and B's 90 contaminated BP/RP transits transparently flagged as caveats rather than buried.
+- B's large `reduced_chi2_with_jitter = 89.66` for k2_a0 noted without dismissal.
+
+### Minor notes (not requiring revision)
+
+- The 95% upper limit "< 0.3%" for 0/1000 trials is the correct binomial bound (1 − 0.05^(1/1000) ≈ 0.003).
+- The mass prior N(2.35, 0.25) M_sun clipped to [1.8, 3.2] is physically reasonable for the system architecture described.
+- Using shared dv_tan draws across RV regimes (same tangential velocity, different radial) is correct by construction.
