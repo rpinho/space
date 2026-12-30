@@ -1,20 +1,28 @@
 ![rpinho/space: Gaia DR4, Exoplanets, Multi-Star Systems & Astrophysics](assets/social_preview.png)
 
-# space: ESA Gaia DR4, ESO, GALAH & NASA TESS Open-Science Astronomy Hub
+# space: NASA Roman, ESA Gaia DR4, ESO, GALAH, TESS & SETI Open-Science Astronomy Hub
 
 Part of my AI-for-science work: [biology](https://github.com/rpinho/biology) ·
 [math](https://github.com/rpinho/math) · [physics](https://github.com/rpinho/physics) ·
-[earth](https://github.com/rpinho/earth) · [ocean](https://github.com/rpinho/ocean) ·
-[aliens](https://github.com/rpinho/aliens) ·
+[earth](https://github.com/rpinho/earth) · [history](https://github.com/rpinho/history) ·
+[science](https://github.com/rpinho/science) · [lean](https://github.com/rpinho/lean) ·
 [Interactive 3D Orbit Explorer](https://rpinho.github.io/space/)
 
-## Indexed Astronomy & Space Studies (12 Standalone Releases)
+## Indexed Astronomy, Astrophysics & SETI Studies
 
-All existing standalone repositories remain live at their original URLs so published links, Skydex PRs, and Zenodo DOIs stay intact. Going forward, new astronomy and space studies will be added as subfolders inside `rpinho/space`.
+All existing standalone repositories remain live at their original URLs so published links, Skydex PRs, and Zenodo DOIs stay intact. Going forward, new astronomy, space, and technosignature studies are added as subfolders inside `rpinho/space`.
 
-| Repository | Summary |
+| Folder / Repository | Summary |
 |---|---|
-| [`interstellar_black_hole_audit_2026`](interstellar_black_hole_audit_2026/) | Exact Kerr & Painleve-Gullstrand C ray-tracing and tidal survival audit comparing *Interstellar*'s Gargantua against primary EHT VLBI (`M87*`, `Sgr A*`) and LIGO GWOSC (340 BBHs) data. Dual cross-lab blind referee ACCEPT, Zenodo [`10.5281/zenodo.25733774`](https://doi.org/10.5281/zenodo.25733774). |
+| [`gaia_dr4_sextuple_wds21179_2026/`](gaia_dr4_sextuple_wds21179_2026/) | Candidate compact ~960 AU (3+3) six-body hierarchical system (`WDS 21179+2630 AB`) in ESA Gaia DR4 (`12,422`-system all-sky census, 1,000-trial shifted-sky null). Dual cross-lab blind referee ACCEPT, Zenodo [`10.5281/zenodo.25757711`](https://doi.org/10.5281/zenodo.25757711). |
+| [`roman_program1400_lenses_2026/`](roman_program1400_lenses_2026/) | Morphological strong gravitational lens search across 22 deep three-band (`F087`, `F146`, `F213`) NASA Roman Space Telescope Program 1400 skycells in XMM-LSS (`3,426` extended galaxies, `5` graded lens candidates). Zenodo [`10.5281/zenodo.25772612`](https://doi.org/10.5281/zenodo.25772612). |
+| [`roman_program1400_wave2_2026/`](roman_program1400_wave2_2026/) | Wave 2 wide-field audit of 60 strictly dithered NASA Roman Program 1400 skycells (`568` catalogs, `30` ASDF coadds): compact extreme-red sources and moving-object search. Zenodo [`10.5281/zenodo.25755605`](https://doi.org/10.5281/zenodo.25755605). |
+| [`roman_program1400_discovery_2026/`](roman_program1400_discovery_2026/) | Wave 1 multi-epoch photometric, calibration, and `romancal 1.2.0` single-exposure artifact audit of NASA Roman Program 1400 (XMM-LSS), plus 5th-band `F213` recovery of TNO `XMM35B`. Zenodo [`10.5281/zenodo.25735908`](https://doi.org/10.5281/zenodo.25735908). |
+| [`interstellar_black_hole_audit_2026/`](interstellar_black_hole_audit_2026/) | Exact Kerr & Painleve-Gullstrand C ray-tracing and tidal survival audit comparing *Interstellar*'s Gargantua against primary EHT VLBI (`M87*`, `Sgr A*`) and LIGO GWOSC (340 BBHs) data. Dual cross-lab blind referee ACCEPT, Zenodo [`10.5281/zenodo.25733774`](https://doi.org/10.5281/zenodo.25733774). |
+| [`exoplanet_hunt_w4_2026/`](exoplanet_hunt_w4_2026/) | Roots Exoplanet Hunt Wave 4: deep multi-sector TESS QLP FFI + Gaia DR3 sweep across `2,350` fresh dwarfs and detached EBs (`8,643` light curves); calibrated null after 3-model adversarial court. Zenodo [`10.5281/zenodo.25706089`](https://doi.org/10.5281/zenodo.25706089). |
+| [`exoplanet_hunt_w3_2026/`](exoplanet_hunt_w3_2026/) | Roots Exoplanet Hunt Wave 3: circumbinary `SAP_FLUX` + Adaptive-BLS multi-sector TESS QLP search with `TOI-1338 b` positive control and 3-model adversarial court. Zenodo [`10.5281/zenodo.25702687`](https://doi.org/10.5281/zenodo.25702687). |
+| [`studies/2026-12-23_tess_mdwarf_null_v2/`](studies/2026-12-23_tess_mdwarf_null_v2/) | Pre-registered blind TESS 2-minute SPOC transit search of 45 nearby M dwarfs (`313` sector light curves) with sign-inverted null control (`0` surviving candidates). |
+| [`aliens/`](aliens/) | Consolidated technosignature, biosignature, and blind NASA Earth-flyby positive-control audits (formerly [`rpinho/aliens`](https://github.com/rpinho/aliens)), including `gaia_dr4_dyson_audit/`, `icecube_10yr_beacons/`, and `codex/`. |
 | [`galah-przybylski-analogs-2026`](https://github.com/rpinho/galah-przybylski-analogs-2026) | Seven refereed Przybylski's Star analogs in GALAH DR3/DR4 1D HERMES spectra and Gaia DR4 (3 novel Skydex targets + 4 held-out PR #1712 peers). |
 | [`gaia-dr4-accreted-halo-planets-2026`](https://github.com/rpinho/gaia-dr4-accreted-halo-planets-2026) | Gaia DR4 x TESS 6D kinematic and transit-vetting census of accreted-halo planet candidates. |
 | [`gaia-dr4-runaway-stars-2026`](https://github.com/rpinho/gaia-dr4-runaway-stars-2026) | Full-sky Gaia DR4 6D kinematic sweep for unreported unbound runaway and hypervelocity stars. |
