@@ -1,0 +1,447 @@
+{
+  "sample_summary": {
+    "total_dr4_50pc_fgk_color": 40669,
+    "total_dr4_50pc_fgk_ms": 5505,
+    "vetoed_nss_two_body_orbits": 860,
+    "vetoed_nss_multiple_orbits": 240,
+    "vetoed_neighbor_10as": 451,
+    "quiet_isolated_single_fgk": 3604,
+    "dr4_exoplanet_candidates_in_fgk_ms": 113,
+    "quiet_with_rv_3d_kinematics": 3565,
+    "quiet_with_dr4_rvs_mh": 3572
+  },
+  "g2_a1_hipparcos_gaia_pma": {
+    "baseline_years": 26.25,
+    "perspective_control_groombridge_1830": {
+      "hip": 57939,
+      "dmu_mas_yr_after_3d_corr": 0.028,
+      "pma_snr_after_3d_corr": 0.18
+    },
+    "matched_hg_fgk_ms": 4304,
+    "matched_hg_quiet_single": 2808,
+    "matched_hg_quiet_missing_rv": 28,
+    "quiet_pma_gt5_missing_rv": 2,
+    "positive_control_dr4_exoplanets_in_hg": 91,
+    "positive_control_dr4_exoplanets_pma_gt5": 11,
+    "quiet_pma_gt5_count": 24,
+    "quiet_pma_gt10_non_exo_count": 9,
+    "quiet_extreme_a_ge_1e6_count": 1,
+    "median_5sigma_accel_sensitivity_ms2": 4.746e-07,
+    "shkadov_mirror_accel_ms2": 3.211e-13,
+    "caplan_1e6_mdot_accel_ms2": 9.506e-08,
+    "top_quiet_pma": [
+      {
+        "source_id": 6830187710876927616,
+        "hip": 106559,
+        "dist_pc": 27.41,
+        "bp_rp": 0.564,
+        "ruwe": 1.155,
+        "dmu_mas_yr": 7.41,
+        "pma_snr": 49.1,
+        "dv_perp_ms": 962.5,
+        "a_pma_ms2": 2.324e-06,
+        "is_dr4_exoplanet": false,
+        "veto_note": "37 Cap (HD 205289, F5V; known PMa binary/substellar companion candidate)"
+      },
+      {
+        "source_id": 425040000962559616,
+        "hip": 3821,
+        "dist_pc": 5.92,
+        "bp_rp": 0.906,
+        "ruwe": 0.931,
+        "dmu_mas_yr": 6.32,
+        "pma_snr": 41.4,
+        "dv_perp_ms": 177.3,
+        "a_pma_ms2": 4.281e-07,
+        "is_dr4_exoplanet": false,
+        "veto_note": "eta Cas A (famous 480-yr visual binary, sep ~13\" just outside 10\" cut)"
+      },
+      {
+        "source_id": 5951165616611763456,
+        "hip": 84720,
+        "dist_pc": 8.79,
+        "bp_rp": 0.946,
+        "ruwe": 1.071,
+        "dmu_mas_yr": 3.7,
+        "pma_snr": 24.3,
+        "dv_perp_ms": 154.5,
+        "a_pma_ms2": 3.729e-07,
+        "is_dr4_exoplanet": false,
+        "veto_note": "41 Arae A (HD 156274; hierarchical multiple system, sep ~18\")"
+      },
+      {
+        "source_id": 6148648281576023424,
+        "hip": 58803,
+        "dist_pc": 24.82,
+        "bp_rp": 0.549,
+        "ruwe": 1.093,
+        "dmu_mas_yr": 2.58,
+        "pma_snr": 17.1,
+        "dv_perp_ms": 303.7,
+        "a_pma_ms2": 7.332e-07,
+        "is_dr4_exoplanet": false,
+        "veto_note": "HD 104731 (HR 4600; cataloged binary star system)"
+      },
+      {
+        "source_id": 6412595290592307840,
+        "hip": 108870,
+        "dist_pc": 3.64,
+        "bp_rp": 1.277,
+        "ruwe": 0.995,
+        "dmu_mas_yr": 2.14,
+        "pma_snr": 14.2,
+        "dv_perp_ms": 37.0,
+        "a_pma_ms2": 8.935e-08,
+        "is_dr4_exoplanet": true,
+        "veto_note": "eps Ind A (JWST-imaged super-Jupiter eps Ind Ab + Gaia DR4 exoplanet candidate)"
+      },
+      {
+        "source_id": 6232511606838403968,
+        "hip": 73184,
+        "dist_pc": 5.89,
+        "bp_rp": 1.307,
+        "ruwe": 1.006,
+        "dmu_mas_yr": 1.96,
+        "pma_snr": 12.8,
+        "dv_perp_ms": 54.6,
+        "a_pma_ms2": 1.319e-07,
+        "is_dr4_exoplanet": false,
+        "veto_note": "Gliese 570 A (HD 131977; quadruple system with M-dwarf binary BC at ~25\" + T-dwarf D)"
+      },
+      {
+        "source_id": 2135110401277424384,
+        "hip": 96441,
+        "dist_pc": 18.37,
+        "bp_rp": 0.526,
+        "ruwe": 0.859,
+        "dmu_mas_yr": 1.79,
+        "pma_snr": 11.8,
+        "dv_perp_ms": 155.5,
+        "a_pma_ms2": 3.754e-07,
+        "is_dr4_exoplanet": false,
+        "veto_note": "Unresolved long-period companion candidate"
+      },
+      {
+        "source_id": 6508776375901968640,
+        "hip": 110109,
+        "dist_pc": 14.02,
+        "bp_rp": 0.79,
+        "ruwe": 1.016,
+        "dmu_mas_yr": 1.69,
+        "pma_snr": 11.2,
+        "dv_perp_ms": 112.0,
+        "a_pma_ms2": 2.704e-07,
+        "is_dr4_exoplanet": false,
+        "veto_note": "Unresolved long-period companion candidate"
+      },
+      {
+        "source_id": 798068905726303232,
+        "hip": 47080,
+        "dist_pc": 11.22,
+        "bp_rp": 0.924,
+        "ruwe": 0.992,
+        "dmu_mas_yr": 1.57,
+        "pma_snr": 10.3,
+        "dv_perp_ms": 83.5,
+        "a_pma_ms2": 2.015e-07,
+        "is_dr4_exoplanet": false,
+        "veto_note": "Unresolved long-period companion candidate"
+      },
+      {
+        "source_id": 6270906415441316224,
+        "hip": 69965,
+        "dist_pc": 17.99,
+        "bp_rp": 0.673,
+        "ruwe": 1.155,
+        "dmu_mas_yr": 1.55,
+        "pma_snr": 10.2,
+        "dv_perp_ms": 132.6,
+        "a_pma_ms2": 3.202e-07,
+        "is_dr4_exoplanet": false,
+        "veto_note": "Unresolved long-period companion candidate"
+      },
+      {
+        "source_id": 1916954478140560640,
+        "hip": 115280,
+        "dist_pc": 42.17,
+        "bp_rp": 0.6,
+        "ruwe": 1.125,
+        "dmu_mas_yr": 1.5,
+        "pma_snr": 10.0,
+        "dv_perp_ms": 300.2,
+        "a_pma_ms2": 7.249e-07,
+        "is_dr4_exoplanet": false,
+        "veto_note": "Unresolved long-period companion candidate"
+      },
+      {
+        "source_id": 1241384331823317632,
+        "hip": 71899,
+        "dist_pc": 45.67,
+        "bp_rp": 0.669,
+        "ruwe": 1.036,
+        "dmu_mas_yr": 1.29,
+        "pma_snr": 8.5,
+        "dv_perp_ms": 279.2,
+        "a_pma_ms2": 6.74e-07,
+        "is_dr4_exoplanet": false,
+        "veto_note": "Unresolved long-period companion candidate"
+      }
+    ]
+  },
+  "g2_a2_dr4_direct_accel": {
+    "total_dr4_accel_50pc_fgk_ms": 95,
+    "quiet_full_veto_count": 2,
+    "note": "All surviving solutions are JerkColour (unresolved binary color-induced photocenter shift model).",
+    "quiet_accel_exoplanet_overlap": 0,
+    "top_quiet_accel": [
+      {
+        "source_id": 5467640122547290880,
+        "solution_type": "JerkColour",
+        "dist_pc": 43.02,
+        "base_ruwe": 1.128,
+        "acc_mas_yr2": 0.072,
+        "acc_snr": 10.7,
+        "a_phys_ms2": 4.669e-07,
+        "is_dr4_exoplanet": false
+      },
+      {
+        "source_id": 279240223623130752,
+        "solution_type": "JerkColour",
+        "dist_pc": 42.79,
+        "base_ruwe": 1.042,
+        "acc_mas_yr2": 0.041,
+        "acc_snr": 6.0,
+        "a_phys_ms2": 2.652e-07,
+        "is_dr4_exoplanet": false
+      }
+    ]
+  },
+  "g2_a3_3d_kinematics_kicks": {
+    "quiet_with_3d_uvw": 3565,
+    "quiet_with_3d_uvw_and_mh": 3564,
+    "quiet_metal_rich_gt_m0p2_denominator": 2439,
+    "v_lsr_gt_180_kms_count": 18,
+    "v_lsr_gt_180_with_mh_count": 18,
+    "v_lsr_gt_180_metal_rich_gt_m0p2_count": 0,
+    "upper_limit_95cl_kicked_metal_rich_fraction": 0.00123,
+    "top_high_velocity_quiet_stars": [
+      {
+        "source_id": 6307365499463905536,
+        "dist_pc": 29.44,
+        "bp_rp": 1.105,
+        "ruwe": 1.0,
+        "v_lsr_kms": 594.9,
+        "mh": -1.73,
+        "alpha_fe": 0.309
+      },
+      {
+        "source_id": 6307374845312759552,
+        "dist_pc": 29.44,
+        "bp_rp": 1.011,
+        "ruwe": 0.997,
+        "v_lsr_kms": 594.6,
+        "mh": -1.64,
+        "alpha_fe": 0.322
+      },
+      {
+        "source_id": 4981626021378444928,
+        "dist_pc": 48.73,
+        "bp_rp": 1.455,
+        "ruwe": 1.019,
+        "v_lsr_kms": 407.1,
+        "mh": -1.185,
+        "alpha_fe": 0.311
+      },
+      {
+        "source_id": 491805851686912000,
+        "dist_pc": 49.7,
+        "bp_rp": 0.913,
+        "ruwe": 1.007,
+        "v_lsr_kms": 393.5,
+        "mh": -2.67,
+        "alpha_fe": 0.407
+      },
+      {
+        "source_id": 880495478530513920,
+        "dist_pc": 27.39,
+        "bp_rp": 0.858,
+        "ruwe": 0.988,
+        "v_lsr_kms": 345.9,
+        "mh": -2.448,
+        "alpha_fe": 0.621
+      },
+      {
+        "source_id": 4034171629042489088,
+        "dist_pc": 9.18,
+        "bp_rp": 1.01,
+        "ruwe": 0.981,
+        "v_lsr_kms": 326.2,
+        "mh": -1.56,
+        "alpha_fe": 0.43
+      },
+      {
+        "source_id": 4433711099194059904,
+        "dist_pc": 42.72,
+        "bp_rp": 0.744,
+        "ruwe": 1.006,
+        "v_lsr_kms": 290.0,
+        "mh": -0.856,
+        "alpha_fe": 0.207
+      },
+      {
+        "source_id": 2011565220332867584,
+        "dist_pc": 26.74,
+        "bp_rp": 1.499,
+        "ruwe": 1.02,
+        "v_lsr_kms": 280.3,
+        "mh": -1.218,
+        "alpha_fe": 0.188
+      },
+      {
+        "source_id": 1698467120968386688,
+        "dist_pc": 48.26,
+        "bp_rp": 1.388,
+        "ruwe": 1.031,
+        "v_lsr_kms": 230.1,
+        "mh": -0.73,
+        "alpha_fe": 0.316
+      },
+      {
+        "source_id": 112440873718983680,
+        "dist_pc": 38.82,
+        "bp_rp": 0.695,
+        "ruwe": 1.017,
+        "v_lsr_kms": 210.0,
+        "mh": -2.399,
+        "alpha_fe": 0.397
+      },
+      {
+        "source_id": 170216567626711296,
+        "dist_pc": 36.2,
+        "bp_rp": 1.249,
+        "ruwe": 1.009,
+        "v_lsr_kms": 197.3,
+        "mh": -0.909,
+        "alpha_fe": 0.307
+      },
+      {
+        "source_id": 1136512191212685824,
+        "dist_pc": 46.32,
+        "bp_rp": 1.181,
+        "ruwe": 1.049,
+        "v_lsr_kms": 195.3,
+        "mh": -1.202,
+        "alpha_fe": 0.456
+      }
+    ]
+  },
+  "g2_b_refractory_chemistry": {
+    "abundance_calibration": "Gaia DR4 GSP-Spec calibrated (*_gspspec_calib)",
+    "cold_metal_rich_thin_disk_count": 1343,
+    "median_ref_fe": -0.0189,
+    "mad_ref_fe": 0.0667,
+    "outliers_gt_4sigma_count": 11,
+    "top_refractory_outliers": [
+      {
+        "source_id": 5739942011185493888,
+        "dist_pc": 18.29,
+        "bp_rp": 1.143,
+        "v_lsr_kms": 11.8,
+        "mh": 0.139,
+        "ref_fe": -0.781,
+        "ref_zscore": -11.43,
+        "n_ref": 2
+      },
+      {
+        "source_id": 108421608959951488,
+        "dist_pc": 32.56,
+        "bp_rp": 0.545,
+        "v_lsr_kms": 31.8,
+        "mh": 0.019,
+        "ref_fe": -0.557,
+        "ref_zscore": -8.07,
+        "n_ref": 4
+      },
+      {
+        "source_id": 3312136499294830848,
+        "dist_pc": 46.86,
+        "bp_rp": 0.539,
+        "v_lsr_kms": 31.6,
+        "mh": -0.014,
+        "ref_fe": -0.548,
+        "ref_zscore": -7.93,
+        "n_ref": 3
+      },
+      {
+        "source_id": 6463782435948431616,
+        "dist_pc": 46.89,
+        "bp_rp": 0.899,
+        "v_lsr_kms": 11.1,
+        "mh": -0.063,
+        "ref_fe": -0.486,
+        "ref_zscore": -7.01,
+        "n_ref": 2
+      },
+      {
+        "source_id": 47541100375011968,
+        "dist_pc": 47.99,
+        "bp_rp": 0.613,
+        "v_lsr_kms": 33.1,
+        "mh": -0.051,
+        "ref_fe": -0.434,
+        "ref_zscore": -6.23,
+        "n_ref": 4
+      },
+      {
+        "source_id": 4714764447553568640,
+        "dist_pc": 45.58,
+        "bp_rp": 1.435,
+        "v_lsr_kms": 11.4,
+        "mh": -0.036,
+        "ref_fe": -0.355,
+        "ref_zscore": -5.04,
+        "n_ref": 3
+      },
+      {
+        "source_id": 4888246251178417280,
+        "dist_pc": 48.92,
+        "bp_rp": 1.403,
+        "v_lsr_kms": 11.1,
+        "mh": 0.004,
+        "ref_fe": -0.311,
+        "ref_zscore": -4.39,
+        "n_ref": 3
+      },
+      {
+        "source_id": 2206035326544213376,
+        "dist_pc": 42.05,
+        "bp_rp": 1.369,
+        "v_lsr_kms": 10.2,
+        "mh": 0.151,
+        "ref_fe": -0.309,
+        "ref_zscore": -4.36,
+        "n_ref": 3
+      },
+      {
+        "source_id": 4633307815805376000,
+        "dist_pc": 40.95,
+        "bp_rp": 0.569,
+        "v_lsr_kms": 6.8,
+        "mh": 0.016,
+        "ref_fe": -0.308,
+        "ref_zscore": -4.33,
+        "n_ref": 4
+      },
+      {
+        "source_id": 4670233333275763840,
+        "dist_pc": 39.65,
+        "bp_rp": 0.539,
+        "v_lsr_kms": 11.7,
+        "mh": 0.066,
+        "ref_fe": -0.296,
+        "ref_zscore": -4.15,
+        "n_ref": 3
+      }
+    ]
+  }
+}
