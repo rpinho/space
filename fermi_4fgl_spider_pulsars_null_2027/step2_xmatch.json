@@ -1,0 +1,1284 @@
+{
+  "n_fgl": 60,
+  "n_unique_xrays": 35,
+  "n_xray_with_gaia": 23,
+  "n_blind_ztf_vars": 0,
+  "xray_with_gaia": [
+    {
+      "fgl_name": "4FGL J2212.4+0708",
+      "xray_name": "LSXPS J221231.0+070651",
+      "xray_cat": "swiftlsxps",
+      "ra": 333.12946,
+      "dec": 7.11422,
+      "sep_fgl_arcmin": 2.13,
+      "match_rad_arcsec": 6.5,
+      "also_in": [],
+      "raw": {
+        "name": "LSXPS J221231.0+070651",
+        "ra": "333.12946",
+        "dec": "7.11422",
+        "error_radius": "5.0",
+        "pow_flux_a": "1.361E-13",
+        "catalog": "swiftlsxps",
+        "fgl_name": "4FGL J2212.4+0708",
+        "sep_fgl_arcmin": 2.13,
+        "ra_f": 333.12946,
+        "dec_f": 7.11422
+      },
+      "gaia": [
+        {
+          "source_id": "2721063512335532416",
+          "ra": "333.12909190264",
+          "dec": "7.11458980788",
+          "clon": "22h12m30.98s",
+          "clat": "07d06m52.52s",
+          "phot_g_mean_mag": "19.783215",
+          "bp_rp": "0.466602",
+          "parallax": "0.1188",
+          "parallax_error": "0.5426",
+          "pm": "0.752",
+          "ruwe": "0.961",
+          "dist": "1.871223",
+          "angle": "315.354248",
+          "sep_arcsec": 1.87
+        }
+      ],
+      "wise": [
+        {
+          "designation": "J221230.98+070652.3",
+          "ra": "333.1291041",
+          "dec": "7.1145520",
+          "clon": "22h12m30.98s",
+          "clat": "07d06m52.39s",
+          "w1mpro": "15.663",
+          "w2mpro": "14.420",
+          "w3mpro": "11.406",
+          "dist": "1.744963",
+          "angle": "313.231111",
+          "sep_arcsec": 1.74
+        }
+      ]
+    },
+    {
+      "fgl_name": "4FGL J1612.1+1407",
+      "xray_name": "LSXPS J161208.8+140910",
+      "xray_cat": "swiftlsxps",
+      "ra": 243.03691,
+      "dec": 14.15304,
+      "sep_fgl_arcmin": 2.2,
+      "match_rad_arcsec": 6.5,
+      "also_in": [],
+      "raw": {
+        "name": "LSXPS J161208.8+140910",
+        "ra": "243.03691",
+        "dec": "14.15304",
+        "error_radius": "6.9",
+        "pow_flux_a": "4.6E-14",
+        "catalog": "swiftlsxps",
+        "fgl_name": "4FGL J1612.1+1407",
+        "sep_fgl_arcmin": 2.2,
+        "ra_f": 243.03691,
+        "dec_f": 14.15304
+      },
+      "gaia": [
+        {
+          "source_id": "4464321498614640384",
+          "ra": "243.03735795888",
+          "dec": "14.15283727452",
+          "clon": "16h12m08.97s",
+          "clat": "14d09m10.21s",
+          "phot_g_mean_mag": "21.022350",
+          "bp_rp": "0.724682",
+          "parallax": null,
+          "parallax_error": null,
+          "pm": null,
+          "ruwe": null,
+          "dist": "1.725629",
+          "angle": "115.019365",
+          "sep_arcsec": 1.73
+        }
+      ],
+      "wise": [
+        {
+          "designation": "J161208.96+140912.2",
+          "ra": "243.0373555",
+          "dec": "14.1534004",
+          "clon": "16h12m08.97s",
+          "clat": "14d09m12.24s",
+          "w1mpro": "16.577",
+          "w2mpro": "15.929",
+          "w3mpro": "12.450",
+          "dist": "2.025276",
+          "angle": "50.161578",
+          "sep_arcsec": 2.03
+        }
+      ]
+    },
+    {
+      "fgl_name": "4FGL J1544.2-2554",
+      "xray_name": "2CXO J154415.4-255532",
+      "xray_cat": "csc",
+      "ra": 236.06439446363652,
+      "dec": -25.925746592460058,
+      "sep_fgl_arcmin": 1.03,
+      "match_rad_arcsec": 4.0,
+      "also_in": [],
+      "raw": {
+        "name": "2CXO J154415.4-255532",
+        "ra": "236.06439446363652",
+        "dec": "-25.925746592460058",
+        "b_flux_ap": "1.0213849745909E-13",
+        "catalog": "csc",
+        "fgl_name": "4FGL J1544.2-2554",
+        "sep_fgl_arcmin": 1.03,
+        "ra_f": 236.06439446363652,
+        "dec_f": -25.925746592460058
+      },
+      "gaia": [
+        {
+          "source_id": "6235002859670996352",
+          "ra": "236.06439449049",
+          "dec": "-25.92574659768",
+          "clon": "15h44m15.45s",
+          "clat": "-25d55m32.69s",
+          "phot_g_mean_mag": "20.587656",
+          "bp_rp": "0.759251",
+          "parallax": null,
+          "parallax_error": null,
+          "pm": null,
+          "ruwe": null,
+          "dist": "0.018947",
+          "angle": "49.887315",
+          "sep_arcsec": 0.0
+        }
+      ],
+      "wise": []
+    },
+    {
+      "fgl_name": "4FGL J1612.1+1407",
+      "xray_name": "LSXPS J161204.9+140907",
+      "xray_cat": "swiftlsxps",
+      "ra": 243.02045,
+      "dec": 14.15215,
+      "sep_fgl_arcmin": 2.21,
+      "match_rad_arcsec": 6.5,
+      "also_in": [],
+      "raw": {
+        "name": "LSXPS J161204.9+140907",
+        "ra": "243.02045",
+        "dec": "14.15215",
+        "error_radius": "5.3",
+        "pow_flux_a": "9.577E-14",
+        "catalog": "swiftlsxps",
+        "fgl_name": "4FGL J1612.1+1407",
+        "sep_fgl_arcmin": 2.21,
+        "ra_f": 243.02045,
+        "dec_f": 14.15215
+      },
+      "gaia": [
+        {
+          "source_id": "4464321120657517696",
+          "ra": "243.02127602504",
+          "dec": "14.15213172128",
+          "clon": "16h12m05.11s",
+          "clat": "14d09m07.67s",
+          "phot_g_mean_mag": "19.736292",
+          "bp_rp": "0.523129",
+          "parallax": "-0.4359",
+          "parallax_error": "0.4312",
+          "pm": "0.364",
+          "ruwe": "0.961",
+          "dist": "2.884189",
+          "angle": "91.307228",
+          "sep_arcsec": 2.88
+        }
+      ],
+      "wise": [
+        {
+          "designation": "J161205.12+140907.7",
+          "ra": "243.0213636",
+          "dec": "14.1521439",
+          "clon": "16h12m05.13s",
+          "clat": "14d09m07.72s",
+          "w1mpro": "15.875",
+          "w2mpro": "15.352",
+          "w3mpro": "12.456",
+          "dist": "3.189216",
+          "angle": "90.394413",
+          "sep_arcsec": 3.19
+        }
+      ]
+    },
+    {
+      "fgl_name": "4FGL J2046.1-1626",
+      "xray_name": "LSXPS J204627.1-162505",
+      "xray_cat": "swiftlsxps",
+      "ra": 311.61296,
+      "dec": -16.41828,
+      "sep_fgl_arcmin": 3.97,
+      "match_rad_arcsec": 6.5,
+      "also_in": [],
+      "raw": {
+        "name": "LSXPS J204627.1-162505",
+        "ra": "311.61296",
+        "dec": "-16.41828",
+        "error_radius": "8.6",
+        "pow_flux_a": "1.41E-13",
+        "catalog": "swiftlsxps",
+        "fgl_name": "4FGL J2046.1-1626",
+        "sep_fgl_arcmin": 3.97,
+        "ra_f": 311.61296,
+        "dec_f": -16.41828
+      },
+      "gaia": [
+        {
+          "source_id": "6886092993770738944",
+          "ra": "311.61251413530",
+          "dec": "-16.41908197351",
+          "clon": "20h46m27.00s",
+          "clat": "-16d25m08.70s",
+          "phot_g_mean_mag": "18.943316",
+          "bp_rp": "0.512062",
+          "parallax": "-0.6496",
+          "parallax_error": "0.2612",
+          "pm": "0.426",
+          "ruwe": "1.026",
+          "dist": "3.271991",
+          "angle": "208.070419",
+          "sep_arcsec": 3.27
+        }
+      ],
+      "wise": [
+        {
+          "designation": "J204626.99-162508.6",
+          "ra": "311.6124913",
+          "dec": "-16.4190656",
+          "clon": "20h46m27.00s",
+          "clat": "-16d25m08.64s",
+          "w1mpro": "15.269",
+          "w2mpro": "13.977",
+          "w3mpro": "10.953",
+          "dist": "3.258540",
+          "angle": "209.781804",
+          "sep_arcsec": 3.26
+        }
+      ]
+    },
+    {
+      "fgl_name": "4FGL J2046.1-1626",
+      "xray_name": "LSXPS J204554.8-162644",
+      "xray_cat": "swiftlsxps",
+      "ra": 311.47862,
+      "dec": -16.44577,
+      "sep_fgl_arcmin": 4.05,
+      "match_rad_arcsec": 6.5,
+      "also_in": [],
+      "raw": {
+        "name": "LSXPS J204554.8-162644",
+        "ra": "311.47862",
+        "dec": "-16.44577",
+        "error_radius": "6.6",
+        "pow_flux_a": "1.839E-13",
+        "catalog": "swiftlsxps",
+        "fgl_name": "4FGL J2046.1-1626",
+        "sep_fgl_arcmin": 4.05,
+        "ra_f": 311.47862,
+        "dec_f": -16.44577
+      },
+      "gaia": [
+        {
+          "source_id": "6862076670523426816",
+          "ra": "311.47886140387",
+          "dec": "-16.44599605690",
+          "clon": "20h45m54.93s",
+          "clat": "-16d26m45.59s",
+          "phot_g_mean_mag": "19.803793",
+          "bp_rp": "1.092201",
+          "parallax": "-0.2647",
+          "parallax_error": "0.4716",
+          "pm": "0.691",
+          "ruwe": "0.986",
+          "dist": "1.164901",
+          "angle": "134.315079",
+          "sep_arcsec": 1.16
+        }
+      ],
+      "wise": [
+        {
+          "designation": "J204554.88-162645.8",
+          "ra": "311.4786813",
+          "dec": "-16.4460574",
+          "clon": "20h45m54.88s",
+          "clat": "-16d26m45.81s",
+          "w1mpro": "14.782",
+          "w2mpro": "13.605",
+          "w3mpro": "10.729",
+          "dist": "1.056066",
+          "angle": "168.438788",
+          "sep_arcsec": 1.06
+        }
+      ]
+    },
+    {
+      "fgl_name": "4FGL J1632.5+3839",
+      "xray_name": "LSXPS J163236.8+383916",
+      "xray_cat": "swiftlsxps",
+      "ra": 248.15359,
+      "dec": 38.65461,
+      "sep_fgl_arcmin": 1.09,
+      "match_rad_arcsec": 6.5,
+      "also_in": [],
+      "raw": {
+        "name": "LSXPS J163236.8+383916",
+        "ra": "248.15359",
+        "dec": "38.65461",
+        "error_radius": "7.1",
+        "pow_flux_a": "4.902E-14",
+        "catalog": "swiftlsxps",
+        "fgl_name": "4FGL J1632.5+3839",
+        "sep_fgl_arcmin": 1.09,
+        "ra_f": 248.15359,
+        "dec_f": 38.65461
+      },
+      "gaia": [
+        {
+          "source_id": "1331740097155065344",
+          "ra": "248.15238889445",
+          "dec": "38.65402798233",
+          "clon": "16h32m36.57s",
+          "clat": "38d39m14.50s",
+          "phot_g_mean_mag": "20.948797",
+          "bp_rp": "0.591600",
+          "parallax": null,
+          "parallax_error": null,
+          "pm": null,
+          "ruwe": null,
+          "dist": "3.973961",
+          "angle": "238.180664",
+          "sep_arcsec": 3.97
+        }
+      ],
+      "wise": [
+        {
+          "designation": "J163236.57+383914.4",
+          "ra": "248.1523813",
+          "dec": "38.6540003",
+          "clon": "16h32m36.57s",
+          "clat": "38d39m14.40s",
+          "w1mpro": "17.552",
+          "w2mpro": "16.279",
+          "w3mpro": "12.324",
+          "dist": "4.045313",
+          "angle": "237.140701",
+          "sep_arcsec": 4.05
+        }
+      ]
+    },
+    {
+      "fgl_name": "4FGL J1813.5+2819",
+      "xray_name": "LSXPS J181342.4+282007",
+      "xray_cat": "swiftlsxps",
+      "ra": 273.42668,
+      "dec": 28.33545,
+      "sep_fgl_arcmin": 1.9,
+      "match_rad_arcsec": 6.5,
+      "also_in": [],
+      "raw": {
+        "name": "LSXPS J181342.4+282007",
+        "ra": "273.42668",
+        "dec": "28.33545",
+        "error_radius": "8.0",
+        "pow_flux_a": "1.314E-13",
+        "catalog": "swiftlsxps",
+        "fgl_name": "4FGL J1813.5+2819",
+        "sep_fgl_arcmin": 1.9,
+        "ra_f": 273.42668,
+        "dec_f": 28.33545
+      },
+      "gaia": [
+        {
+          "source_id": "4589330610574548480",
+          "ra": "273.42580927335",
+          "dec": "28.33585215683",
+          "clon": "18h13m42.19s",
+          "clat": "28d20m09.07s",
+          "phot_g_mean_mag": "19.574354",
+          "bp_rp": "0.559175",
+          "parallax": "0.1469",
+          "parallax_error": "0.2661",
+          "pm": "0.256",
+          "ruwe": "1.029",
+          "dist": "3.115812",
+          "angle": "297.687830",
+          "sep_arcsec": 3.12
+        }
+      ],
+      "wise": [
+        {
+          "designation": "J181342.13+282009.0",
+          "ra": "273.4255782",
+          "dec": "28.3358507",
+          "clon": "18h13m42.14s",
+          "clat": "28d20m09.06s",
+          "w1mpro": "14.849",
+          "w2mpro": "14.015",
+          "w3mpro": "12.045",
+          "dist": "3.777501",
+          "angle": "292.449916",
+          "sep_arcsec": 3.78
+        }
+      ]
+    },
+    {
+      "fgl_name": "4FGL J2250.5+3305",
+      "xray_name": "LSXPS J225045.9+330511",
+      "xray_cat": "swiftlsxps",
+      "ra": 342.69147,
+      "dec": 33.08642,
+      "sep_fgl_arcmin": 2.67,
+      "match_rad_arcsec": 6.5,
+      "also_in": [],
+      "raw": {
+        "name": "LSXPS J225045.9+330511",
+        "ra": "342.69147",
+        "dec": "33.08642",
+        "error_radius": "4.4",
+        "pow_flux_a": "1.928E-13",
+        "catalog": "swiftlsxps",
+        "fgl_name": "4FGL J2250.5+3305",
+        "sep_fgl_arcmin": 2.67,
+        "ra_f": 342.69147,
+        "dec_f": 33.08642
+      },
+      "gaia": [
+        {
+          "source_id": "1890643267967169792",
+          "ra": "342.69069002726",
+          "dec": "33.08629742928",
+          "clon": "22h50m45.77s",
+          "clat": "33d05m10.67s",
+          "phot_g_mean_mag": "20.721071",
+          "bp_rp": "1.462032",
+          "parallax": "1.0431",
+          "parallax_error": "1.4633",
+          "pm": "1.040",
+          "ruwe": "1.301",
+          "dist": "2.393620",
+          "angle": "259.377201",
+          "sep_arcsec": 2.39
+        }
+      ],
+      "wise": [
+        {
+          "designation": "J225045.87+330510.3",
+          "ra": "342.6911660",
+          "dec": "33.0861978",
+          "clon": "22h50m45.88s",
+          "clat": "33d05m10.31s",
+          "w1mpro": "14.582",
+          "w2mpro": "14.110",
+          "w3mpro": "11.559",
+          "dist": "1.216821",
+          "angle": "228.899360",
+          "sep_arcsec": 1.22
+        }
+      ]
+    },
+    {
+      "fgl_name": "4FGL J2054.2+6904",
+      "xray_name": "LSXPS J205359.0+690517",
+      "xray_cat": "swiftlsxps",
+      "ra": 313.49621,
+      "dec": 69.08823,
+      "sep_fgl_arcmin": 1.66,
+      "match_rad_arcsec": 6.5,
+      "also_in": [],
+      "raw": {
+        "name": "LSXPS J205359.0+690517",
+        "ra": "313.49621",
+        "dec": "69.08823",
+        "error_radius": "4.2",
+        "pow_flux_a": "2.078E-13",
+        "catalog": "swiftlsxps",
+        "fgl_name": "4FGL J2054.2+6904",
+        "sep_fgl_arcmin": 1.66,
+        "ra_f": 313.49621,
+        "dec_f": 69.08823
+      },
+      "gaia": [
+        {
+          "source_id": "2271107409667918080",
+          "ra": "313.49580406270",
+          "dec": "69.08880731417",
+          "clon": "20h53m58.99s",
+          "clat": "69d05m19.71s",
+          "phot_g_mean_mag": "20.142212",
+          "bp_rp": "1.458496",
+          "parallax": "0.2740",
+          "parallax_error": "0.4367",
+          "pm": "7.697",
+          "ruwe": "0.954",
+          "dist": "2.142785",
+          "angle": "345.911584",
+          "sep_arcsec": 2.14
+        }
+      ],
+      "wise": []
+    },
+    {
+      "fgl_name": "4FGL J2054.2+6904",
+      "xray_name": "LSXPS J205401.3+690422",
+      "xray_cat": "swiftlsxps",
+      "ra": 313.50583,
+      "dec": 69.07304,
+      "sep_fgl_arcmin": 1.33,
+      "match_rad_arcsec": 6.5,
+      "also_in": [],
+      "raw": {
+        "name": "LSXPS J205401.3+690422",
+        "ra": "313.50583",
+        "dec": "69.07304",
+        "error_radius": "6.4",
+        "pow_flux_a": "1.773E-14",
+        "catalog": "swiftlsxps",
+        "fgl_name": "4FGL J2054.2+6904",
+        "sep_fgl_arcmin": 1.33,
+        "ra_f": 313.50583,
+        "dec_f": 69.07304
+      },
+      "gaia": [
+        {
+          "source_id": "2271095624277450240",
+          "ra": "313.50829973091",
+          "dec": "69.07249694381",
+          "clon": "20h54m01.99s",
+          "clat": "69d04m20.99s",
+          "phot_g_mean_mag": "11.282969",
+          "bp_rp": "0.708557",
+          "parallax": "2.7524",
+          "parallax_error": "0.0195",
+          "pm": "19.327",
+          "ruwe": "1.357",
+          "dist": "3.729237",
+          "angle": "121.615711",
+          "sep_arcsec": 3.73
+        }
+      ],
+      "wise": [
+        {
+          "designation": "J205402.01+690421.0",
+          "ra": "313.5083938",
+          "dec": "69.0725069",
+          "clon": "20h54m02.01s",
+          "clat": "69d04m21.02s",
+          "w1mpro": "9.960",
+          "w2mpro": "9.979",
+          "w3mpro": "9.939",
+          "dist": "3.814609",
+          "angle": "120.204639",
+          "sep_arcsec": 3.81
+        }
+      ]
+    },
+    {
+      "fgl_name": "4FGL J1805.7+3401",
+      "xray_name": "LSXPS J180538.7+335844",
+      "xray_cat": "swiftlsxps",
+      "ra": 271.41165,
+      "dec": 33.97905,
+      "sep_fgl_arcmin": 3.2,
+      "match_rad_arcsec": 6.5,
+      "also_in": [],
+      "raw": {
+        "name": "LSXPS J180538.7+335844",
+        "ra": "271.41165",
+        "dec": "33.97905",
+        "error_radius": "6.5",
+        "pow_flux_a": "1.47E-13",
+        "catalog": "swiftlsxps",
+        "fgl_name": "4FGL J1805.7+3401",
+        "sep_fgl_arcmin": 3.2,
+        "ra_f": 271.41165,
+        "dec_f": 33.97905
+      },
+      "gaia": [
+        {
+          "source_id": "4603797610909982592",
+          "ra": "271.41138449518",
+          "dec": "33.97931955659",
+          "clon": "18h05m38.73s",
+          "clat": "33d58m45.55s",
+          "phot_g_mean_mag": "14.890014",
+          "bp_rp": null,
+          "parallax": "6.0736",
+          "parallax_error": "0.0453",
+          "pm": "32.137",
+          "ruwe": "1.048",
+          "dist": "1.252956",
+          "angle": "320.758944",
+          "sep_arcsec": 1.25
+        },
+        {
+          "source_id": "4603797610912273664",
+          "ra": "271.41155911806",
+          "dec": "33.97959652927",
+          "clon": "18h05m38.77s",
+          "clat": "33d58m46.55s",
+          "phot_g_mean_mag": "13.235602",
+          "bp_rp": "1.845709",
+          "parallax": "6.0796",
+          "parallax_error": "0.0199",
+          "pm": "31.066",
+          "ruwe": "1.951",
+          "dist": "1.986124",
+          "angle": "352.148818",
+          "sep_arcsec": 1.99
+        }
+      ],
+      "wise": [
+        {
+          "designation": "J180538.77+335846.3",
+          "ra": "271.4115686",
+          "dec": "33.9795510",
+          "clon": "18h05m38.78s",
+          "clat": "33d58m46.38s",
+          "w1mpro": "9.911",
+          "w2mpro": "9.889",
+          "w3mpro": "9.754",
+          "dist": "1.819897",
+          "angle": "352.326727",
+          "sep_arcsec": 1.82
+        }
+      ]
+    },
+    {
+      "fgl_name": "4FGL J2054.2+6904",
+      "xray_name": "LSXPS J205344.0+690450",
+      "xray_cat": "swiftlsxps",
+      "ra": 313.43374,
+      "dec": 69.08066,
+      "sep_fgl_arcmin": 2.87,
+      "match_rad_arcsec": 6.5,
+      "also_in": [],
+      "raw": {
+        "name": "LSXPS J205344.0+690450",
+        "ra": "313.43374",
+        "dec": "69.08066",
+        "error_radius": "8.4",
+        "pow_flux_a": "2.427E-14",
+        "catalog": "swiftlsxps",
+        "fgl_name": "4FGL J2054.2+6904",
+        "sep_fgl_arcmin": 2.87,
+        "ra_f": 313.43374,
+        "dec_f": 69.08066
+      },
+      "gaia": [
+        {
+          "source_id": "2271107345246322560",
+          "ra": "313.43145760043",
+          "dec": "69.08093372046",
+          "clon": "20h53m43.55s",
+          "clat": "69d04m51.36s",
+          "phot_g_mean_mag": "12.792675",
+          "bp_rp": "0.911070",
+          "parallax": "1.6092",
+          "parallax_error": "0.0118",
+          "pm": "8.123",
+          "ruwe": "1.069",
+          "dist": "3.094826",
+          "angle": "288.567280",
+          "sep_arcsec": 3.09
+        },
+        {
+          "source_id": "2271107276527877120",
+          "ra": "313.43747691128",
+          "dec": "69.08144539629",
+          "clon": "20h53m44.99s",
+          "clat": "69d04m53.20s",
+          "phot_g_mean_mag": "19.507605",
+          "bp_rp": "1.520945",
+          "parallax": "0.0713",
+          "parallax_error": "0.2256",
+          "pm": "2.059",
+          "ruwe": "0.942",
+          "dist": "5.573699",
+          "angle": "59.515428",
+          "sep_arcsec": 5.57
+        }
+      ],
+      "wise": [
+        {
+          "designation": "J205343.54+690451.3",
+          "ra": "313.4314381",
+          "dec": "69.0809414",
+          "clon": "20h53m43.55s",
+          "clat": "69d04m51.39s",
+          "w1mpro": "11.207",
+          "w2mpro": "11.234",
+          "w3mpro": "11.166",
+          "dist": "3.127442",
+          "angle": "288.901212",
+          "sep_arcsec": 3.13
+        }
+      ]
+    },
+    {
+      "fgl_name": "4FGL J0251.1-1830",
+      "xray_name": "LSXPS J025111.5-183114",
+      "xray_cat": "swiftlsxps",
+      "ra": 42.79799,
+      "dec": -18.52077,
+      "sep_fgl_arcmin": 1.07,
+      "match_rad_arcsec": 6.5,
+      "also_in": [
+        "erass1main:1eRASS J025111.5-183114"
+      ],
+      "raw": {
+        "name": "LSXPS J025111.5-183114",
+        "ra": "42.79799",
+        "dec": "-18.52077",
+        "error_radius": "4.0",
+        "pow_flux_a": "5.247E-13",
+        "catalog": "swiftlsxps",
+        "fgl_name": "4FGL J0251.1-1830",
+        "sep_fgl_arcmin": 1.07,
+        "ra_f": 42.79799,
+        "dec_f": -18.52077
+      },
+      "gaia": [
+        {
+          "source_id": "5129198825629823232",
+          "ra": "42.79805935185",
+          "dec": "-18.52020628051",
+          "clon": "02h51m11.53s",
+          "clat": "-18d31m12.74s",
+          "phot_g_mean_mag": "19.466486",
+          "bp_rp": "0.913553",
+          "parallax": "-0.0787",
+          "parallax_error": "0.3265",
+          "pm": "0.386",
+          "ruwe": "1.018",
+          "dist": "2.043151",
+          "angle": "6.653719",
+          "sep_arcsec": 2.04
+        }
+      ],
+      "wise": [
+        {
+          "designation": "J025111.52-183112.7",
+          "ra": "42.7980336",
+          "dec": "-18.5202098",
+          "clon": "02h51m11.53s",
+          "clat": "-18d31m12.76s",
+          "w1mpro": "15.109",
+          "w2mpro": "14.260",
+          "w3mpro": "12.264",
+          "dist": "2.022204",
+          "angle": "4.220703",
+          "sep_arcsec": 2.02
+        }
+      ]
+    },
+    {
+      "fgl_name": "4FGL J0102.3+1000",
+      "xray_name": "LSXPS J010220.7+095847",
+      "xray_cat": "swiftlsxps",
+      "ra": 15.5863,
+      "dec": 9.97972,
+      "sep_fgl_arcmin": 2.08,
+      "match_rad_arcsec": 6.5,
+      "also_in": [],
+      "raw": {
+        "name": "LSXPS J010220.7+095847",
+        "ra": "15.5863",
+        "dec": "9.97972",
+        "error_radius": "5.1",
+        "pow_flux_a": "6.899E-14",
+        "catalog": "swiftlsxps",
+        "fgl_name": "4FGL J0102.3+1000",
+        "sep_fgl_arcmin": 2.08,
+        "ra_f": 15.5863,
+        "dec_f": 9.97972
+      },
+      "gaia": [
+        {
+          "source_id": "2581564619533796608",
+          "ra": "15.58579733003",
+          "dec": "9.97985261804",
+          "clon": "01h02m20.59s",
+          "clat": "09d58m47.47s",
+          "phot_g_mean_mag": "20.260502",
+          "bp_rp": "0.644081",
+          "parallax": "0.1329",
+          "parallax_error": "0.7450",
+          "pm": "0.583",
+          "ruwe": "0.955",
+          "dist": "1.845070",
+          "angle": "284.996375",
+          "sep_arcsec": 1.85
+        }
+      ],
+      "wise": [
+        {
+          "designation": "J010220.56+095846.9",
+          "ra": "15.5857066",
+          "dec": "9.9797040",
+          "clon": "01h02m20.57s",
+          "clat": "09d58m46.93s",
+          "w1mpro": "16.571",
+          "w2mpro": "15.218",
+          "w3mpro": "11.858",
+          "dist": "2.104706",
+          "angle": "268.431828",
+          "sep_arcsec": 2.1
+        }
+      ]
+    },
+    {
+      "fgl_name": "4FGL J1816.7+1749",
+      "xray_name": "LSXPS J181639.5+174735",
+      "xray_cat": "swiftlsxps",
+      "ra": 274.16475,
+      "dec": 17.79319,
+      "sep_fgl_arcmin": 2.46,
+      "match_rad_arcsec": 6.5,
+      "also_in": [],
+      "raw": {
+        "name": "LSXPS J181639.5+174735",
+        "ra": "274.16475",
+        "dec": "17.79319",
+        "error_radius": "5.3",
+        "pow_flux_a": "5.101E-14",
+        "catalog": "swiftlsxps",
+        "fgl_name": "4FGL J1816.7+1749",
+        "sep_fgl_arcmin": 2.46,
+        "ra_f": 274.16475,
+        "dec_f": 17.79319
+      },
+      "gaia": [
+        {
+          "source_id": "4523275460968338304",
+          "ra": "274.16408761919",
+          "dec": "17.79430473217",
+          "clon": "18h16m39.38s",
+          "clat": "17d47m39.50s",
+          "phot_g_mean_mag": "20.961288",
+          "bp_rp": "0.807287",
+          "parallax": null,
+          "parallax_error": null,
+          "pm": null,
+          "ruwe": null,
+          "dist": "4.610816",
+          "angle": "330.499743",
+          "sep_arcsec": 4.61
+        }
+      ],
+      "wise": [
+        {
+          "designation": "J181639.39+174739.6",
+          "ra": "274.1641299",
+          "dec": "17.7943431",
+          "clon": "18h16m39.39s",
+          "clat": "17d47m39.64s",
+          "w1mpro": "16.670",
+          "w2mpro": "15.477",
+          "w3mpro": "12.121",
+          "dist": "4.663708",
+          "angle": "332.885725",
+          "sep_arcsec": 4.66
+        }
+      ]
+    },
+    {
+      "fgl_name": "4FGL J2054.2+6904",
+      "xray_name": "LSXPS J205427.8+690403",
+      "xray_cat": "swiftlsxps",
+      "ra": 313.61587,
+      "dec": 69.06752,
+      "sep_fgl_arcmin": 1.19,
+      "match_rad_arcsec": 6.5,
+      "also_in": [],
+      "raw": {
+        "name": "LSXPS J205427.8+690403",
+        "ra": "313.61587",
+        "dec": "69.06752",
+        "error_radius": "12.1",
+        "pow_flux_a": "3.593E-14",
+        "catalog": "swiftlsxps",
+        "fgl_name": "4FGL J2054.2+6904",
+        "sep_fgl_arcmin": 1.19,
+        "ra_f": 313.61587,
+        "dec_f": 69.06752
+      },
+      "gaia": [
+        {
+          "source_id": "2271095697295032704",
+          "ra": "313.61533735189",
+          "dec": "69.06663532908",
+          "clon": "20h54m27.68s",
+          "clat": "69d03m59.89s",
+          "phot_g_mean_mag": "14.366893",
+          "bp_rp": "1.755107",
+          "parallax": "0.3269",
+          "parallax_error": "0.0162",
+          "pm": "2.590",
+          "ruwe": "1.052",
+          "dist": "3.257667",
+          "angle": "192.140162",
+          "sep_arcsec": 3.26
+        }
+      ],
+      "wise": [
+        {
+          "designation": "J205428.78+690405.4",
+          "ra": "313.6199381",
+          "dec": "69.0681783",
+          "clon": "20h54m28.79s",
+          "clat": "69d04m05.44s",
+          "w1mpro": "10.584",
+          "w2mpro": "10.635",
+          "w3mpro": "10.800",
+          "dist": "5.743853",
+          "angle": "65.630201",
+          "sep_arcsec": 5.74
+        }
+      ]
+    },
+    {
+      "fgl_name": "4FGL J1914.6-1157",
+      "xray_name": "LSXPS J191443.7-115635",
+      "xray_cat": "swiftlsxps",
+      "ra": 288.6822,
+      "dec": -11.94326,
+      "sep_fgl_arcmin": 1.11,
+      "match_rad_arcsec": 6.5,
+      "also_in": [],
+      "raw": {
+        "name": "LSXPS J191443.7-115635",
+        "ra": "288.6822",
+        "dec": "-11.94326",
+        "error_radius": "8.0",
+        "pow_flux_a": "3.66E-13",
+        "catalog": "swiftlsxps",
+        "fgl_name": "4FGL J1914.6-1157",
+        "sep_fgl_arcmin": 1.11,
+        "ra_f": 288.6822,
+        "dec_f": -11.94326
+      },
+      "gaia": [
+        {
+          "source_id": "4198156263559362560",
+          "ra": "288.68176645936",
+          "dec": "-11.94350029873",
+          "clon": "19h14m43.62s",
+          "clat": "-11d56m36.60s",
+          "phot_g_mean_mag": "18.789520",
+          "bp_rp": "1.022129",
+          "parallax": null,
+          "parallax_error": null,
+          "pm": null,
+          "ruwe": null,
+          "dist": "1.754982",
+          "angle": "240.466911",
+          "sep_arcsec": 1.75
+        },
+        {
+          "source_id": "4198156057390404352",
+          "ra": "288.68294530161",
+          "dec": "-11.94378678169",
+          "clon": "19h14m43.91s",
+          "clat": "-11d56m37.63s",
+          "phot_g_mean_mag": "20.301767",
+          "bp_rp": "1.116869",
+          "parallax": "-1.6400",
+          "parallax_error": "2.0118",
+          "pm": "8.433",
+          "ruwe": "1.069",
+          "dist": "3.238367",
+          "angle": "125.846034",
+          "sep_arcsec": 3.24
+        }
+      ],
+      "wise": []
+    },
+    {
+      "fgl_name": "4FGL J0800.9+0733",
+      "xray_name": "LSXPS J080056.5+073233",
+      "xray_cat": "swiftlsxps",
+      "ra": 120.2357,
+      "dec": 7.54277,
+      "sep_fgl_arcmin": 0.75,
+      "match_rad_arcsec": 6.5,
+      "also_in": [
+        "erass1main:1eRASS J080056.3+073237"
+      ],
+      "raw": {
+        "name": "LSXPS J080056.5+073233",
+        "ra": "120.2357",
+        "dec": "7.54277",
+        "error_radius": "3.9",
+        "pow_flux_a": "4.029E-13",
+        "catalog": "swiftlsxps",
+        "fgl_name": "4FGL J0800.9+0733",
+        "sep_fgl_arcmin": 0.75,
+        "ra_f": 120.2357,
+        "dec_f": 7.54277
+      },
+      "gaia": [
+        {
+          "source_id": "3144348684139028736",
+          "ra": "120.23568833339",
+          "dec": "7.54307962657",
+          "clon": "08h00m56.57s",
+          "clat": "07d32m35.09s",
+          "phot_g_mean_mag": "18.116793",
+          "bp_rp": "0.825584",
+          "parallax": "-0.2086",
+          "parallax_error": "0.1443",
+          "pm": "0.258",
+          "ruwe": "1.051",
+          "dist": "1.115432",
+          "angle": "357.860793",
+          "sep_arcsec": 1.12
+        }
+      ],
+      "wise": [
+        {
+          "designation": "J080056.55+073235.1",
+          "ra": "120.2356608",
+          "dec": "7.5430999",
+          "clon": "08h00m56.56s",
+          "clat": "07d32m35.16s",
+          "w1mpro": "14.758",
+          "w2mpro": "14.004",
+          "w3mpro": "11.810",
+          "dist": "1.195850",
+          "angle": "353.281767",
+          "sep_arcsec": 1.2
+        }
+      ]
+    },
+    {
+      "fgl_name": "4FGL J1838.2+3223",
+      "xray_name": "LSXPS J183816.7+322414",
+      "xray_cat": "swiftlsxps",
+      "ra": 279.56981,
+      "dec": 32.40416,
+      "sep_fgl_arcmin": 0.28,
+      "match_rad_arcsec": 6.5,
+      "also_in": [],
+      "raw": {
+        "name": "LSXPS J183816.7+322414",
+        "ra": "279.56981",
+        "dec": "32.40416",
+        "error_radius": "4.4",
+        "pow_flux_a": "7.51E-13",
+        "catalog": "swiftlsxps",
+        "fgl_name": "4FGL J1838.2+3223",
+        "sep_fgl_arcmin": 0.28,
+        "ra_f": 279.56981,
+        "dec_f": 32.40416
+      },
+      "gaia": [
+        {
+          "source_id": "2090923983890463104",
+          "ra": "279.57007530926",
+          "dec": "32.40317077686",
+          "clon": "18h38m16.82s",
+          "clat": "32d24m11.41s",
+          "phot_g_mean_mag": "20.609570",
+          "bp_rp": "0.999271",
+          "parallax": "1.6056",
+          "parallax_error": "1.6497",
+          "pm": "11.076",
+          "ruwe": "1.078",
+          "dist": "3.651362",
+          "angle": "167.241082",
+          "sep_arcsec": 3.65
+        }
+      ],
+      "wise": []
+    },
+    {
+      "fgl_name": "4FGL J1716.1+2309",
+      "xray_name": "LSXPS J171603.2+230821",
+      "xray_cat": "swiftlsxps",
+      "ra": 259.01353,
+      "dec": 23.13931,
+      "sep_fgl_arcmin": 1.5,
+      "match_rad_arcsec": 6.5,
+      "also_in": [],
+      "raw": {
+        "name": "LSXPS J171603.2+230821",
+        "ra": "259.01353",
+        "dec": "23.13931",
+        "error_radius": "5.3",
+        "pow_flux_a": "1.291E-13",
+        "catalog": "swiftlsxps",
+        "fgl_name": "4FGL J1716.1+2309",
+        "sep_fgl_arcmin": 1.5,
+        "ra_f": 259.01353,
+        "dec_f": 23.13931
+      },
+      "gaia": [
+        {
+          "source_id": "4568554891689458304",
+          "ra": "259.01344627387",
+          "dec": "23.13967925406",
+          "clon": "17h16m03.23s",
+          "clat": "23d08m22.85s",
+          "phot_g_mean_mag": "18.688503",
+          "bp_rp": "0.803534",
+          "parallax": "-0.0019",
+          "parallax_error": "0.1488",
+          "pm": "0.103",
+          "ruwe": "1.048",
+          "dist": "1.357902",
+          "angle": "348.222433",
+          "sep_arcsec": 1.36
+        }
+      ],
+      "wise": [
+        {
+          "designation": "J171603.22+230822.9",
+          "ra": "259.0134187",
+          "dec": "23.1396954",
+          "clon": "17h16m03.22s",
+          "clat": "23d08m22.90s",
+          "w1mpro": "15.146",
+          "w2mpro": "14.246",
+          "w3mpro": "11.776",
+          "dist": "1.435529",
+          "angle": "345.127933",
+          "sep_arcsec": 1.44
+        }
+      ]
+    },
+    {
+      "fgl_name": "4FGL J1400.0-2415",
+      "xray_name": "1eRASS J140001.9-241442",
+      "xray_cat": "erass1main",
+      "ra": 210.0081820055131,
+      "dec": -24.24520480851977,
+      "sep_fgl_arcmin": 1.42,
+      "match_rad_arcsec": 10.0,
+      "also_in": [],
+      "raw": {
+        "name": "1eRASS J140001.9-241442",
+        "ra": "210.0081820055131",
+        "dec": "-24.24520480851977",
+        "b1_flux": "3.89109928E-14",
+        "catalog": "erass1main",
+        "fgl_name": "4FGL J1400.0-2415",
+        "sep_fgl_arcmin": 1.42,
+        "ra_f": 210.0081820055131,
+        "dec_f": -24.24520480851977
+      },
+      "gaia": [
+        {
+          "source_id": "6274911764501092096",
+          "ra": "210.00856051311",
+          "dec": "-24.24454229717",
+          "clon": "14h00m02.05s",
+          "clat": "-24d14m40.35s",
+          "phot_g_mean_mag": "19.788729",
+          "bp_rp": null,
+          "parallax": null,
+          "parallax_error": null,
+          "pm": null,
+          "ruwe": null,
+          "dist": "2.708871",
+          "angle": "27.457344",
+          "sep_arcsec": 2.69
+        },
+        {
+          "source_id": "6274911764502097280",
+          "ra": "210.00866874064",
+          "dec": "-24.24433410111",
+          "clon": "14h00m02.08s",
+          "clat": "-24d14m39.60s",
+          "phot_g_mean_mag": "18.066387",
+          "bp_rp": "1.596518",
+          "parallax": "0.9620",
+          "parallax_error": "0.1680",
+          "pm": "21.552",
+          "ruwe": "0.940",
+          "dist": "3.537882",
+          "angle": "26.965852",
+          "sep_arcsec": 3.52
+        }
+      ],
+      "wise": [
+        {
+          "designation": "J140002.08-241439.5",
+          "ra": "210.0086678",
+          "dec": "-24.2443266",
+          "clon": "14h00m02.08s",
+          "clat": "-24d14m39.58s",
+          "w1mpro": "14.994",
+          "w2mpro": "14.835",
+          "w3mpro": "12.660",
+          "dist": "3.560582",
+          "angle": "26.724523",
+          "sep_arcsec": 3.54
+        }
+      ]
+    },
+    {
+      "fgl_name": "4FGL J0139.5-2228",
+      "xray_name": "1eRASS J013933.6-222746",
+      "xray_cat": "erass1main",
+      "ra": 24.890281864489516,
+      "dec": -22.462834298458255,
+      "sep_fgl_arcmin": 0.97,
+      "match_rad_arcsec": 10.0,
+      "also_in": [],
+      "raw": {
+        "name": "1eRASS J013933.6-222746",
+        "ra": "24.890281864489516",
+        "dec": "-22.462834298458255",
+        "b1_flux": "3.87213827E-14",
+        "catalog": "erass1main",
+        "fgl_name": "4FGL J0139.5-2228",
+        "sep_fgl_arcmin": 0.97,
+        "ra_f": 24.890281864489516,
+        "dec_f": -22.462834298458255
+      },
+      "gaia": [
+        {
+          "source_id": "5039490260330921984",
+          "ra": "24.88965163224",
+          "dec": "-22.46295430738",
+          "clon": "01h39m33.52s",
+          "clat": "-22d27m46.64s",
+          "phot_g_mean_mag": "19.472286",
+          "bp_rp": "0.462854",
+          "parallax": "0.4168",
+          "parallax_error": "0.3441",
+          "pm": "0.218",
+          "ruwe": "1.006",
+          "dist": "2.137852",
+          "angle": "257.917063",
+          "sep_arcsec": 2.14
+        }
+      ],
+      "wise": [
+        {
+          "designation": "J013933.48-222747.0",
+          "ra": "24.8895376",
+          "dec": "-22.4630577",
+          "clon": "01h39m33.49s",
+          "clat": "-22d27m47.01s",
+          "w1mpro": "16.045",
+          "w2mpro": "15.059",
+          "w3mpro": "12.004",
+          "dist": "2.602334",
+          "angle": "251.639396",
+          "sep_arcsec": 2.6
+        }
+      ]
+    }
+  ],
+  "blind_ztf_vars": [],
+  "xray_ztf_overlap": []
+}
