@@ -1,0 +1,36 @@
+{
+  "target": "SDSS J141036.81+265425.0",
+  "ra_deg": 212.653375,
+  "dec_deg": 26.906944,
+  "queried_utc": "2027-01-02T01:46:48Z",
+  "queries": {
+    "HEASARC_FIRST_1.4GHz_30arcsec": {
+      "url": "https://heasarc.gsfc.nasa.gov/cgi-bin/W3Browse/w3query.pl?tablehead=name%3Dheasarc_first&Action=Query&Coordinates=Equatorial&Equinox=2000&Radius=0.5&Entry=212.653375%2C+26.906944&displaymode=PureTextDisplay",
+      "http_status": 200,
+      "matches": 0,
+      "raw_excerpt": "-----------------------------------------------------------\nNo matches for:\n     Faint Images of the Radio Sky at Twenty cm (FIRST) (first)"
+    },
+    "HEASARC_NVSS_1.4GHz_45arcsec": {
+      "url": "https://heasarc.gsfc.nasa.gov/cgi-bin/W3Browse/w3query.pl?tablehead=name%3Dheasarc_nvss&Action=Query&Coordinates=Equatorial&Equinox=2000&Radius=0.75&Entry=212.653375%2C+26.906944&displaymode=PureTextDisplay",
+      "http_status": 200,
+      "matches": 0,
+      "raw_excerpt": "-----------------------------------------------------------\nNo matches for:\n     NRAO VLA Sky Survey Catalog (nvss)"
+    },
+    "JPL_SB_Ident_Flare1_2011_01_10": {
+      "url": "https://ssd-api.jpl.nasa.gov/sb_ident.api?mpc-code=500&obs-time=2011-01-10_05%3A00%3A00&fov-ra-center=14-10-36.8&fov-dec-center=%2B26-54-25&fov-ra-hwidth=0.1&fov-dec-hwidth=0.1&vmag-lim=23.0",
+      "http_status": 200,
+      "n_first_pass": 21389,
+      "n_second_pass": 0,
+      "data_second_pass": [],
+      "note": "API returned HTTP 200 with n_second_pass=None/0 and no objects in the +/-6 arcmin FOV down to V=23.0."
+    },
+    "JPL_SB_Ident_Flare2_2016_06_27": {
+      "url": "https://ssd-api.jpl.nasa.gov/sb_ident.api?mpc-code=500&obs-time=2016-06-27_00%3A00%3A00&fov-ra-center=14-10-36.8&fov-dec-center=%2B26-54-25&fov-ra-hwidth=0.1&fov-dec-hwidth=0.1&vmag-lim=23.0",
+      "http_status": 200,
+      "n_first_pass": 1732,
+      "n_second_pass": 0,
+      "data_second_pass": [],
+      "note": "API returned HTTP 200 with n_second_pass=None/0 and no objects in the +/-6 arcmin FOV down to V=23.0."
+    }
+  }
+}

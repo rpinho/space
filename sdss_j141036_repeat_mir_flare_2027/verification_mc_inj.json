@@ -1,0 +1,52 @@
+{
+  "injection_recovery": {
+    "ZTF_amp_0.4mag": {
+      "trials": 200,
+      "recovered": 4,
+      "rate": 0.02
+    },
+    "ZTF_amp_0.6mag": {
+      "trials": 200,
+      "recovered": 39,
+      "rate": 0.195
+    },
+    "ZTF_amp_0.9mag": {
+      "trials": 200,
+      "recovered": 88,
+      "rate": 0.44
+    },
+    "ZTF_amp_1.5mag": {
+      "trials": 200,
+      "recovered": 122,
+      "rate": 0.61
+    },
+    "WISE_amp_0.35mag": {
+      "trials": 200,
+      "recovered": 7,
+      "rate": 0.035
+    },
+    "WISE_amp_0.55mag": {
+      "trials": 200,
+      "recovered": 107,
+      "rate": 0.535
+    },
+    "WISE_amp_0.90mag": {
+      "trials": 200,
+      "recovered": 196,
+      "rate": 0.98
+    }
+  },
+  "mc_false_alarm": {
+    "n_trials": 10000,
+    "ztf_null_model": "Gaussian noise + 1% single-night outliers (zg)",
+    "wise_null_model": "Independent Gaussian white noise (W1 only; no W2, red noise, or outliers)",
+    "ztf_single_flare_fa": 81,
+    "ztf_single_flare_far": 0.0081,
+    "ztf_repeat_flare_fa": 0,
+    "ztf_repeat_flare_far": 0.0,
+    "wise_single_flare_fa": 0,
+    "wise_single_flare_far": 0.0,
+    "wise_repeat_flare_fa": 0,
+    "wise_repeat_flare_far": 0.0
+  }
+}
