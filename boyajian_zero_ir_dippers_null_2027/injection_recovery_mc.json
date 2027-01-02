@@ -1,0 +1,25 @@
+{
+  "ztf_recovery": {
+    "5%": 0.0,
+    "10%": 0.229,
+    "20%": 0.505,
+    "40%": 0.644
+  },
+  "tess_recovery": {
+    "5%": 1.0,
+    "10%": 1.0,
+    "20%": 1.0,
+    "40%": 1.0
+  },
+  "null_false_alarm_rate_10k": {
+    "ztf": 0.0,
+    "tess": 0.0
+  },
+  "n_ztf_lc_vetted": 115,
+  "n_tess_lc_vetted": 146,
+  "n_total_lc_vetted": 261,
+  "n_eff_at_20pct_dip": 204.07,
+  "poisson_95cl_upper_limit_20pct": 0.0147,
+  "mc_100k_p_zero_at_f95": 0.0501,
+  "ast_assert_count": 0
+}

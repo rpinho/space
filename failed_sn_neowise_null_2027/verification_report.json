@@ -1,0 +1,29 @@
+{
+  "positive_control_M31_2014_DS1": {
+    "detected": true,
+    "mode": "blended_outburst_collapse",
+    "veto": null,
+    "n_epochs": 22,
+    "delta_w1_net": 0.175,
+    "delta_w2_net": 0.318,
+    "delta_w1_peak_to_late": 0.235,
+    "delta_w2_peak_to_late": 0.539,
+    "post_peak_rho_w2": 0.847,
+    "post_peak_rho_w1": 0.912,
+    "recovery_frac_w1": 0.125,
+    "recovery_frac_w2": 0.214,
+    "periodic_r2_w1": 0.083,
+    "periodic_r2_w2": 0.114,
+    "best_period_d": 200.0,
+    "sep_shift_arcsec": 1.959,
+    "color_shift_w1w2": 0.312,
+    "disappeared_late": false
+  },
+  "injection_recovery": {
+    "outburst_collapse_recovery": "250/250 (100.0%)",
+    "monotonic_dimming_recovery": "250/250 (100.0%)",
+    "mira_impostor_false_positive": "1/250 (0.4%)",
+    "rcrb_impostor_false_positive": "0/250 (0.0%)",
+    "kill_rule_passed": true
+  }
+}
