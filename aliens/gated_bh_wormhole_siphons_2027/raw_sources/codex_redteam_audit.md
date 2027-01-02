@@ -1,0 +1,74 @@
+# Referee report | Gated black holes and star-siphon exits
+
+**Reject both population limits. Retain the candidate lists as exploratory screens.** Neither search establishes an engineered source. H1 has real faders and no calibrated way to exclude a gate. H2 lost its entire X-ray channel. None of the three scripts or result JSONs supplies a 95% population limit or luminosity horizon. The limits below are independent checks of possible interpretations.
+
+I checked the three scripts, three outputs, cached NEOWISE records and parent CSVs. I replayed the seeded simulations and independently queried [HEASARC TAP](https://heasarc.gsfc.nasa.gov/xamin/vo/tap), [IRSA](https://irsa.ipac.caltech.edu/) and [MAST](https://catalogs.mast.stsci.edu/panstarrs/). Live checks on 2027-01-01 use current catalogs and leave the staged results intact. P0 blocks the inference, P1 changes interpretation or selection, P2 concerns precision and reproducibility.
+
+## P0 | Results that must be withdrawn
+
+**H2 has 228 failed X-ray searches in 76 fields** (`search_h2_wormhole_siphons.py` 300–348). Every eRASS1, 2SXPS and XMM count is −1. I reproduced all three TAP schema errors. [ERASS1MAIN](https://heasarc.gsfc.nasa.gov/W3Browse/erosita/erass1main.html) lacks `flux_1`. [SWIFT2SXPS](https://heasarc.gsfc.nasa.gov/W3Browse/swift/swift2sxps.html) and [XMMSSC](https://heasarc.gsfc.nasa.gov/W3Browse/all/xmmssc.html) lack `flux`. Exceptions become −1, then `max(n,0)` makes them indistinguishable from empty fields. The WISE failure path has the same defect. Fail closed, log errors, validate schemas and distinguish failed, uncovered, shallow and searched-empty fields.
+
+I re-queried `name,ra,dec` in padded cones and tested gnomonic offsets with the CSV axes and PA. Current XMMSSC is **5XMM-DR15**, whereas the header promises 4XMM-DR14. Among 60 targets, 22 fields have eRASS1 entries, 11 have 2SXPS and 2 have XMM, **31 distinct fields** in total. Radio counts and WISE color selections reproduce. Three of seven staged survivors acquire X-ray entries, leaving **4/60** by the same any-entry rule, **5/60** if the poor Swift detection is rejected. Neither count establishes physical isolation.
+
+**H2 has no flux-complete search area** (478–498, 567–592). I reproduce 7,195 DR4 rows → 3,942 at |b| > 20° → 860 unassociated → 505 clean → brightest 60. Rank 60 has 2.8616 and rank 61 has 2.8441 in units of 10⁻¹² erg cm⁻² s⁻¹. Above the commented threshold of 5 in those units, 20 are unassociated, **12** are clean and only **2** staged survivors qualify, both curved. J2159 is below threshold. Never combine the 60-field efficiency, seven survivors and that threshold. Model LAT detection versus spectrum and direction, flags, localization, prior association losses, counterpart vetoes and follow-up. Integrate that selection over sky and flux before claiming a density.
+
+**H1 has no calibrated zero-event experiment** (`search_h1_gated_bh.py` 479–563, 586–625 and `search_h1b_pure_qsos.py` 98–140). I find 239/250 A and 117/120 Q, 356 distinct usable objects. For both-band thresholds 0.50/0.80/1.00 mag and W1 rank correlations 0.65/0.70/0.75 the counts are **0/0/0** and **2/1/1** respectively. There is no operational gate classifier. Removing astrophysically plausible contaminants after selection does not establish zero events with known efficiency.
+
+Seed 20270102 reproduces all 10,000-trial H1 counts. Standard and high-amplitude DRW false positives are 34/2/0 and 219/24/4. Injected recoveries are 8,121/7,621/7,007. The stationary DRW recursion is sound. **All three simulations test W1 only.** PKS 2349−01 passes tier 1 in W1 but misses W2 at 0.498. For 0/10,000 the one-sided 95% upper bound on the false-positive probability is 0.000300 per trial. Recovery sampling errors alone are 0.39–0.46 percentage points.
+
+For *assumed* zero events, constant efficiency ε and one Bernoulli opportunity per object, `[1−0.05^(1/356)]/ε` gives 1.032%, 1.100%, 1.196%. The Poisson approximation `2.995732/(356ε)` gives 1.036%, 1.104%, 1.201%. Keeping the observed counts as possible signals gives exact binomial 2.165%, 1.739%, 1.892% under those same efficiency assumptions. **None is a validated gate rate.** Gate times span only years 1.5–8.5. Dividing by ten assumes untested edge sensitivity. Use summed rest-frame control time with detection efficiency integrated over onset.
+
+## P1 | H1 physics and identifications
+
+**The viscous scaling passes. The luminosity conversion fails** (420–476). With `r=R/(GM/c²)`, `Ω_K⁻¹=(GM/c³)r^(3/2)`, `t_th≈1/(αΩ_K)` and `t_visc≈t_th(H/R)⁻²`. At 10⁸ M☉, r=100, α=0.1 and H/R=0.01 these are 5.701 days, 0.15608 yr and 1,560.79 yr. No 2π is missing. H/R=0.1 alone gives 15.61 yr. [Thermal changes, fronts](https://arxiv.org/abs/1805.06920), variable illumination and jets can all beat thin-disk inflow. W1 does not measure inflow at 100 gravitational radii.
+
+The [W1 zero point](https://arxiv.org/pdf/1210.3628) 309.54 Jy = 3.0954×10⁻²¹ cgs and flat ΛCDM integral pass. At emitted frequency (1+z)ν_obs, [the spectral relation](https://ned.ipac.caltech.edu/level5/Sept02/Hogg/Hogg2.html) gives **ν_em Lν_em = 4πD_L² ν_obs Fν_obs**. Remove line 439's extra division by 1+z. For fixed rest 3.35 μm use an SED K-correction. [Runnoe et al.](https://arxiv.org/pdf/1207.2124) give 8.4±0.7 at rest 3 μm for isotropic quasar luminosity. Eight is a rough proxy. Subtract hosts and jets, avoid peak-selection bias and propagate scatter. `M/M☉=Lbol/(1.26×10³⁸ λ_Edd)` is algebraically right. The adopted λ=0.05 and range 0.01–0.30 give a sensitivity range only.
+
+For RXS at z=0.178, D_L=860.96 Mpc and W1=12.569, retaining ×8 gives Lbol=1.844×10⁴⁵ erg s⁻¹, M=2.928×10⁸ M☉, t_visc=4,569 yr and t_torus=1.77 yr (staged 3,879 and 1.63 yr). [Nenkova et al., Eq. 1](https://arxiv.org/pdf/0806.0512) supports 0.4 pc √(L/10⁴⁵) at 1,500 K, hence 1.305 yr √(L/10⁴⁵) for R/c. This is a radius light time. Echoes depend on geometry, wavelength, grain temperature and time dilation. Applying the same mass recipe to 3C 279 yields 1.05×10¹¹ M☉, a warning about beaming. RXS retains 49% of its early W1 flux. Its 10.99 yr excursion time gives a nominal viscous ratio of 416 (staged 353), with no diagnostic threshold for gating.
+
+| Source | ΔW1 / ΔW2 | ρ₁ | Δg / Δr | Referee assessment |
+|---|---:|---:|---:|---|
+| PKS 1222+21 | 1.322 / 1.246 | .936 | .248 / .360 | All tiers. 4C +21.35, DR4 FSRQ. Jet variability favored. |
+| 3C 279 | 1.075 / 1.111 | .336 | no g/r | DR4 FSRQ. Fails every tier despite 2.674 mag peak drop. |
+| RXS J16083+6018 | .772 / .895 | .874 | .867 / .503 | Tier 1 only. Radio-loud, credible jet contamination. Disk decline remains possible. |
+| MS 13173−1213 | .348 / .293 | .724 | 1.056 / .618 | No tier. Plausible disk fader. Only 24/21 g/r points over 2.93/2.94 yr. |
+
+[FIRST](https://heasarc.gsfc.nasa.gov/W3Browse/all/first.html) J160820.5+601828 is 0.20″ from RXS, 55.66 mJy beam⁻¹ peak and 56.4 mJy integrated. [Roma-BZCAT](https://heasarc.gsfc.nasa.gov/W3Browse/all/romabzcat.html) lists **5BZU J1608+6018** (uncertain type), versus 5BZQ for both FSRQs. Radio brightness alone cannot assign the fading component. MS has no NVSS or BZCAT match within 10.8″. My NEOWISE recheck finds **138/157** retained MS exposures flagged `h000` for [possible W1 halo contamination](https://irsa.ipac.caltech.edu/data/WISE/docs/release/NEOWISE/expsup/sec2_1a.html). Only 19 remain under a strict clean cut, below the 20-exposure floor. Inspect images and forced photometry. Require repeat broad-line spectroscopy for changing look and contemporaneous radio, polarization and optical–IR lag tests for jet versus disk.
+
+**Control and selection failures.** Only Mrk 1018 (.165/.406) and NGC 2617 (.430/.674) have usable staged IR controls. Neither passes. Both 1ES lookups retain 13 exposures despite ZTF fading 1.033/.863. [SDSS J015957.64+003310.5](https://arxiv.org/abs/1412.2136) is 30.73″ from the hard-coded center of a 3″ cone. At (29.9901754°, +0.5529164°) I recover 96 exposures, 15 epochs, .126/.115 mag. Its transition predates NEOWISE-R. Use in-window controls. ZTF follows ranked subsets with different time windows. Nothing requires simultaneous fading, monotonicity or no rebound, and obscuration remains possible.
+
+Inject correlated optical/W1/W2 light curves through actual cadence (13–22 epochs, 8.99–10.51 yr), noise, nondetections, selection and vetting. The 21-point toy uses echo times 0.3–1.5 yr and host fractions 5–25%. A 50% host caps total fading at 0.753 mag. Milliquas Q selection guarantees no such host bound and 70/117 Q records carry R. Include jets, natural state changes, redshift and heterogeneous host floors.
+
+## P1 | H2 containment, coverage and classification
+
+**PA sign passes, exactness fails** (171–194, 410–412, 549–551). [DR4](https://heasarc.gsfc.nasa.gov/W3Browse/fermi/fermilpsc.html) gives 95% semiaxes in degrees and θ east of north. For tangent offsets E,N use `q²=[(E sinθ+N cosθ)/a]²+[(E cosθ−N sinθ)/b]² ≤ 1`. No further confidence scaling. Wrap ΔRA **before** multiplying by cos δ. At δ=60°, 359.99°→0.01° gives +0.01°, coded −179.99°. No staged wrap crossing. Use full TAN projection, padded cones and unrounded axes. My check changed two total AllWISE counts by one each, no color vetoes. Offsets and PS1 force θ=0. Staged PS1 has three out of footprint, two HTTP 500s and two counts (268, 99). Retrying with catalog PA and axes gives 76, 269, 156, 111 for J0953, J1612, J1106, J1120 respectively. Paginate past 500 and verify coverage.
+
+**Footprints.** [NVSS](https://heasarc.gsfc.nasa.gov/W3Browse/catalog/nvss.html) δ>−40° covers 44/60 centers, [SUMSS](https://heasarc.gsfc.nasa.gov/W3Browse/radio-catalog/sumss.html) δ<−30° covers 17/60, one overlaps. The −40.5°/−29.5° query padding cannot establish exposure. FIRST is patchy. Public [eRASS1 west](https://erosita.mpe.mpg.de/dr1/AllSkySurveyData_dr1/DiffuseBkg/) covers 180°≤ℓ<360° (35/60, 6/7). Eastern J1612 lacks that test. Swift/XMM are pointed. Require local exposure and flux limits. All seven contain 45–203 AllWISE objects each. Two lower color cuts plus W3 S/N and flags select 187 entries in 52/60 fields. A color hit alone cannot identify a blazar. Cross-identify duplicates and estimate association odds using positions, uncertainties and local densities. Allow for true counterparts outside 95%.
+
+**Controls.** Staged 8/8 blazar and 2/8 MSP fields have a hit (16 controls, header says 20). All ten have NVSS entries. The MSPs are J0614 and J2124. My independent live any-hit test gives 8/8 in each class, including XMM entries in all eight MSP fields. Bright selected controls with small ellipses and targeted observations cannot calibrate identification purity or faint-source recall.
+
+| Staged survivor | Fγ × 10¹² | max curvature σ | variability | Independent check inside ellipse |
+|---|---:|---:|---:|---|
+| J0953.6−1509 | 6.7586 | 12.52 | 11.97 | No X-ray catalog hit |
+| J2133.1−6432 | 5.0475 | 8.68 | 9.09 | 2SXPS J213314.8−643224, q=.179, poor flag 2 |
+| J1816.4−6405 | 3.9820 | 5.05 | 13.73 | No X-ray catalog hit |
+| J1612.1+1407 | 3.6489 | 7.69 | 5.39 | 2SXPS J161204.9+140910, q=.723, good |
+| J1106.7−1742 | 3.3901 | 5.25 | 16.81 | No X-ray catalog hit |
+| J1120.1−2645 | 3.3626 | .34 | 36.17 | Variable power law, blazar plausible |
+| J2159.6−4620 | 2.8710 | .55 | 16.74 | Power law, Γ=1.917, strong blazar candidate |
+
+The first five are DR4 log parabolas consistent with pulsars. The 3σ curvature and 27.7 variability rules reproduce 5/1/1. Neither an MSP identification nor proof of steadiness follows. Use unrounded DR4 values and its >27.69 variability threshold. The last two have power-law catalog fits.
+
+**4FGL J2159.6−4620 has a convincing counterpart.** At PA −88.69°, a/b=1.848′/1.770′, 1eRASS J215935.9−461956 and 2SXPS J215935.9−461951 lie 31.55″/32.59″ away (q=.285/.295). [Targeted Swift-XRT](https://e1-swiftweb24.swift.psu.edu/unassociated/source.php?source=4FGLJ2159.6-4620) source 1 has q=.284. [Published follow-up](https://doi.org/10.3847/1538-4357/ae2d1e) pairs SwXF4-DR4 J215935.9−461955 with RACS J215935.9−461953 (2.57″, 5.54 mJy). NVSS misses this declination and SUMSS completeness here is 18 mJy at 843 MHz. AllWISE J215936.14−461953.9 fails both color (.516) and flags (`hh00`). The association is compelling but probabilistic. RACS and targeted follow-up are external to the script.
+
+## P1 | H2 Monte Carlo and horizon
+
+The 24 offsets cover 0.217617 deg². Staged 17/0/33 radio/X-ray/color entries yield 78.12/0/151.64 deg⁻². My recheck finds 17/**1**/33 and six fields empty in all three. Seed 20270102 and staged counts reproduce 1,667/10,000 all-channel and 4,381/10,000 radio+X empty draws. Independent Poisson averaging `mean[exp(−Aᵢ Σσ)]` gives .16497 and .43494, consistent with MC errors .00373 and .00496. For 60 random fields expect 9.90±2.46 empty. Seven is unremarkable. This measures **chance-veto survival only**. The brightest 12 alone give .37302 under the staged model. Even zero genuine offset X-ray counts would allow 13.77 deg⁻² at 95% for uniform full coverage. Use many local offsets per target, preserve PA and masks, measure joint empty fractions and propagate finite-field uncertainty. Overlapping catalogs, clustering, different depths and targeted pointings violate the pooled independent model.
+
+For |b|>20°, Ω=4π(1−sin 20°)=8.26842 sr=27,143.62 deg². If zero events and ε=.1667 were justified, `−ln(.05)/(Ωε)` would give a one-sided 95% upper bound of **2.173 sr⁻¹** (6.62×10⁻⁴ deg⁻², 27.31 over an isotropic sky). Counting one or seven unresolved cases with no background subtraction instead gives Poisson means 4.7439 or 13.1481 and illustrative densities 3.442 or 9.539 sr⁻¹. Above the flux threshold, the corresponding zero-count illustration with ε=.37302 is 0.971 sr⁻¹. These are arithmetic checks only. No isotropy or complete exposure is established.
+
+With isotropic-equivalent **0.1–100 GeV** power Lγ=1 L☉=3.828×10³³ erg s⁻¹, `d=√[Lγ/(4πFγ)]` is **2.530 kpc** at 5×10⁻¹² erg cm⁻² s⁻¹, **3.344 kpc** at rank 60. These are flux distances. Scale as √(band efficiency) for one solar luminosity of input power and model beaming, orientation, duty cycle and spatial distribution before inferring abundance.
+
+## P2 | Reproducibility
+
+H1's maximum-drop loop omits the last adjacent pair (PGC 1973088 and LAMOSTJ011227.76+324839.2 affected in rounded data). The rest-frame factor `Δt/[(1+z)0.921034 Δm]` is correct for exponential flux decay. A maximum excursion is neither a fitted decay nor necessarily the steepest slope. Use tie-aware ranks and unrounded cuts. Validate ZTF object IDs and distinguish empty bands from successful light curves. Archive failed targets, full match rows, query versions, flags, offsets and exposure masks. Check TAP overflow, cache identity and fixed-width parsing before rerunning.
