@@ -1,0 +1,20 @@
+{
+  "n_trials": 200,
+  "optical_oc": {
+    "injected_pdot_d_yr": -5e-06,
+    "recovered_median_pdot_d_yr": -5.0024557804619185e-06,
+    "recovered_iqr_pdot_d_yr": 8.52060530526434e-08,
+    "recall": 1.0,
+    "false_alarm_rate": 0.0,
+    "pass": true
+  },
+  "neowise_ir": {
+    "injected_w2_slope_mag_yr": -0.025,
+    "injected_col_slope_mag_yr": 0.015,
+    "recall": 1.0,
+    "false_alarm_rate": 0.0,
+    "pass": true
+  },
+  "overall_pass": true,
+  "elapsed_sec": 7.7
+}
