@@ -1,0 +1,680 @@
+[
+  {
+    "candidate": {
+      "label": "CandA_J0923+4236",
+      "source_id": "817461778282929664",
+      "ra": 140.797484,
+      "dec": 42.609332
+    },
+    "neowise": {
+      "n_raw": 86,
+      "n_visits": 18,
+      "span_yr": 9.95,
+      "w1_med": 16.169,
+      "w1_min": 15.963,
+      "w1_max": 16.399,
+      "w1_ptp": 0.436,
+      "w1_slope_mag_yr": 0.0052,
+      "w1_slope_z": 0.53,
+      "w1_slope_p": 0.60023,
+      "w1_red_chi2": 0.78,
+      "w2_med": 15.085,
+      "w1_minus_w2_med": 1.121
+    },
+    "ztf_forensics": {
+      "zg": {
+        "n_obs": 714,
+        "med_mag": 17.384,
+        "n_dip_5sig": 178,
+        "unique_dip_nights": 139,
+        "sharp_dip_vs_base": [
+          -0.001,
+          0.001
+        ],
+        "chi_dip_vs_base": [
+          0.797,
+          0.721
+        ],
+        "ls_best_period_hr": 2048.0027,
+        "ls_best_period_d": 85.33345,
+        "ls_max_power": 0.1347,
+        "ls_fap": "5.43e-19",
+        "top_5_dips": [
+          {
+            "mjd": 59198.412,
+            "dip_mag": 0.713,
+            "z": 22.3
+          },
+          {
+            "mjd": 59196.443,
+            "dip_mag": 0.663,
+            "z": 21.5
+          },
+          {
+            "mjd": 59194.448,
+            "dip_mag": 0.644,
+            "z": 21.1
+          },
+          {
+            "mjd": 59199.436,
+            "dip_mag": 0.6,
+            "z": 20.2
+          },
+          {
+            "mjd": 59130.496,
+            "dip_mag": 0.578,
+            "z": 19.8
+          }
+        ]
+      },
+      "zr": {
+        "n_obs": 1083,
+        "med_mag": 17.648,
+        "n_dip_5sig": 173,
+        "unique_dip_nights": 105,
+        "sharp_dip_vs_base": [
+          -0.011,
+          -0.01
+        ],
+        "chi_dip_vs_base": [
+          0.762,
+          0.741
+        ],
+        "ls_best_period_hr": 12.0376,
+        "ls_best_period_d": 0.50157,
+        "ls_max_power": 0.1117,
+        "ls_fap": "3.19e-24",
+        "top_5_dips": [
+          {
+            "mjd": 59194.474,
+            "dip_mag": 0.715,
+            "z": 16.1
+          },
+          {
+            "mjd": 59193.403,
+            "dip_mag": 0.618,
+            "z": 15.0
+          },
+          {
+            "mjd": 59761.174,
+            "dip_mag": 0.58,
+            "z": 14.4
+          },
+          {
+            "mjd": 59762.171,
+            "dip_mag": 0.573,
+            "z": 14.3
+          },
+          {
+            "mjd": 59627.533,
+            "dip_mag": 0.566,
+            "z": 14.2
+          }
+        ]
+      }
+    },
+    "ps1_neighbors": [
+      {
+        "sep_arcsec": 0.12,
+        "nDet": 79,
+        "g": 17.49,
+        "r": 17.64,
+        "i": 17.88,
+        "z": 17.99,
+        "y": 18.13,
+        "iPSF_minus_iKron": -0.088
+      },
+      {
+        "sep_arcsec": 4.62,
+        "nDet": 1,
+        "g": null,
+        "r": 16.93,
+        "i": null,
+        "z": null,
+        "y": null,
+        "iPSF_minus_iKron": null
+      },
+      {
+        "sep_arcsec": 6.35,
+        "nDet": 0,
+        "g": null,
+        "r": null,
+        "i": null,
+        "z": null,
+        "y": null,
+        "iPSF_minus_iKron": null
+      },
+      {
+        "sep_arcsec": 6.58,
+        "nDet": 1,
+        "g": null,
+        "r": null,
+        "i": 21.2,
+        "z": null,
+        "y": null,
+        "iPSF_minus_iKron": null
+      },
+      {
+        "sep_arcsec": 7.16,
+        "nDet": 3,
+        "g": null,
+        "r": null,
+        "i": 22.22,
+        "z": 21.44,
+        "y": null,
+        "iPSF_minus_iKron": null
+      },
+      {
+        "sep_arcsec": 7.79,
+        "nDet": 1,
+        "g": 21.16,
+        "r": null,
+        "i": null,
+        "z": null,
+        "y": null,
+        "iPSF_minus_iKron": null
+      }
+    ]
+  },
+  {
+    "candidate": {
+      "label": "CandB_J0219+1236",
+      "source_id": "73126873390979072",
+      "ra": 34.931631,
+      "dec": 12.606951
+    },
+    "neowise": {
+      "n_raw": 31,
+      "n_visits": 4,
+      "span_yr": 7.96,
+      "w1_med": 16.212,
+      "w1_min": 15.735,
+      "w1_max": 16.446,
+      "w1_ptp": 0.711,
+      "w1_slope_mag_yr": -0.0218,
+      "w1_slope_z": -0.34,
+      "w1_slope_p": 0.76443,
+      "w1_red_chi2": 4.67,
+      "w2_med": 15.088,
+      "w1_minus_w2_med": 1.123
+    },
+    "ztf_forensics": {
+      "zg": {
+        "n_obs": 517,
+        "med_mag": 17.527,
+        "n_dip_5sig": 42,
+        "unique_dip_nights": 40,
+        "sharp_dip_vs_base": [
+          0.316,
+          0.272
+        ],
+        "chi_dip_vs_base": [
+          2.735,
+          4.521
+        ],
+        "ls_best_period_hr": 654.414,
+        "ls_best_period_d": 27.26725,
+        "ls_max_power": 0.0833,
+        "ls_fap": "1.33e-06",
+        "top_5_dips": [
+          {
+            "mjd": 60544.464,
+            "dip_mag": 0.473,
+            "z": 16.2
+          },
+          {
+            "mjd": 58768.439,
+            "dip_mag": 0.329,
+            "z": 12.1
+          },
+          {
+            "mjd": 59800.383,
+            "dip_mag": 0.293,
+            "z": 10.9
+          },
+          {
+            "mjd": 59922.271,
+            "dip_mag": 0.273,
+            "z": 8.7
+          },
+          {
+            "mjd": 58768.398,
+            "dip_mag": 0.252,
+            "z": 8.1
+          }
+        ]
+      },
+      "zr": {
+        "n_obs": 733,
+        "med_mag": 17.512,
+        "n_dip_5sig": 113,
+        "unique_dip_nights": 86,
+        "sharp_dip_vs_base": [
+          0.211,
+          0.251
+        ],
+        "chi_dip_vs_base": [
+          2.479,
+          4.173
+        ],
+        "ls_best_period_hr": 23.2125,
+        "ls_best_period_d": 0.96719,
+        "ls_max_power": 0.0383,
+        "ls_fap": "4.49e-03",
+        "top_5_dips": [
+          {
+            "mjd": 58782.361,
+            "dip_mag": 0.745,
+            "z": 22.1
+          },
+          {
+            "mjd": 58383.402,
+            "dip_mag": 0.661,
+            "z": 20.8
+          },
+          {
+            "mjd": 58794.318,
+            "dip_mag": 0.64,
+            "z": 20.4
+          },
+          {
+            "mjd": 60198.441,
+            "dip_mag": 0.629,
+            "z": 20.2
+          },
+          {
+            "mjd": 58699.5,
+            "dip_mag": 0.61,
+            "z": 19.9
+          }
+        ]
+      }
+    },
+    "ps1_neighbors": [
+      {
+        "sep_arcsec": 0.61,
+        "nDet": 36,
+        "g": 17.64,
+        "r": 18.59,
+        "i": 18.04,
+        "z": 18.09,
+        "y": 18.19,
+        "iPSF_minus_iKron": 0.651
+      },
+      {
+        "sep_arcsec": 2.05,
+        "nDet": 7,
+        "g": null,
+        "r": null,
+        "i": 18.54,
+        "z": 18.69,
+        "y": 18.37,
+        "iPSF_minus_iKron": -2.768
+      },
+      {
+        "sep_arcsec": 2.99,
+        "nDet": 1,
+        "g": null,
+        "r": null,
+        "i": 18.43,
+        "z": null,
+        "y": null,
+        "iPSF_minus_iKron": -0.545
+      },
+      {
+        "sep_arcsec": 5.94,
+        "nDet": 1,
+        "g": null,
+        "r": null,
+        "i": 20.97,
+        "z": null,
+        "y": null,
+        "iPSF_minus_iKron": null
+      },
+      {
+        "sep_arcsec": 8.49,
+        "nDet": 1,
+        "g": null,
+        "r": null,
+        "i": null,
+        "z": 20.66,
+        "y": null,
+        "iPSF_minus_iKron": null
+      }
+    ]
+  },
+  {
+    "candidate": {
+      "label": "CandC_J0049+3841",
+      "source_id": "367949367212923392",
+      "ra": 12.300201,
+      "dec": 38.691538
+    },
+    "neowise": {
+      "n_raw": 240,
+      "n_visits": 21,
+      "span_yr": 9.95,
+      "w1_med": 16.012,
+      "w1_min": 15.758,
+      "w1_max": 16.289,
+      "w1_ptp": 0.531,
+      "w1_slope_mag_yr": -0.0019,
+      "w1_slope_z": -0.18,
+      "w1_slope_p": 0.8554,
+      "w1_red_chi2": 3.02,
+      "w2_med": 14.924,
+      "w1_minus_w2_med": 1.065
+    },
+    "ztf_forensics": {
+      "zg": {
+        "n_obs": 718,
+        "med_mag": 17.15,
+        "n_dip_5sig": 6,
+        "unique_dip_nights": 6,
+        "sharp_dip_vs_base": [
+          -0.144,
+          0.001
+        ],
+        "chi_dip_vs_base": [
+          2.815,
+          0.666
+        ],
+        "ls_best_period_hr": 1.521,
+        "ls_best_period_d": 0.06338,
+        "ls_max_power": 0.019,
+        "ls_fap": "9.94e-01",
+        "top_5_dips": [
+          {
+            "mjd": 59224.176,
+            "dip_mag": 0.623,
+            "z": 24.6
+          },
+          {
+            "mjd": 60853.468,
+            "dip_mag": 0.477,
+            "z": 20.3
+          },
+          {
+            "mjd": 59502.41,
+            "dip_mag": 0.307,
+            "z": 14.2
+          },
+          {
+            "mjd": 60549.453,
+            "dip_mag": 0.21,
+            "z": 10.1
+          },
+          {
+            "mjd": 59071.469,
+            "dip_mag": 0.14,
+            "z": 7.0
+          }
+        ]
+      },
+      "zr": {
+        "n_obs": 1160,
+        "med_mag": 17.233,
+        "n_dip_5sig": 4,
+        "unique_dip_nights": 4,
+        "sharp_dip_vs_base": [
+          -0.425,
+          -0.003
+        ],
+        "chi_dip_vs_base": [
+          4.025,
+          0.718
+        ],
+        "ls_best_period_hr": 36.4655,
+        "ls_best_period_d": 1.51939,
+        "ls_max_power": 0.0221,
+        "ls_fap": "2.55e-02",
+        "top_5_dips": [
+          {
+            "mjd": 60607.204,
+            "dip_mag": 0.226,
+            "z": 10.8
+          },
+          {
+            "mjd": 60076.481,
+            "dip_mag": 0.165,
+            "z": 8.1
+          },
+          {
+            "mjd": 59033.362,
+            "dip_mag": 0.12,
+            "z": 6.0
+          },
+          {
+            "mjd": 60081.486,
+            "dip_mag": 0.107,
+            "z": 5.4
+          },
+          {
+            "mjd": 59712.488,
+            "dip_mag": 0.074,
+            "z": 3.8
+          }
+        ]
+      }
+    },
+    "ps1_neighbors": [
+      {
+        "sep_arcsec": 0.24,
+        "nDet": 62,
+        "g": 17.15,
+        "r": 17.22,
+        "i": 17.35,
+        "z": 17.52,
+        "y": 17.59,
+        "iPSF_minus_iKron": -0.071
+      },
+      {
+        "sep_arcsec": 5.45,
+        "nDet": 1,
+        "g": 22.04,
+        "r": null,
+        "i": null,
+        "z": null,
+        "y": null,
+        "iPSF_minus_iKron": null
+      },
+      {
+        "sep_arcsec": 7.18,
+        "nDet": 1,
+        "g": 22.29,
+        "r": null,
+        "i": null,
+        "z": null,
+        "y": null,
+        "iPSF_minus_iKron": null
+      },
+      {
+        "sep_arcsec": 7.56,
+        "nDet": 1,
+        "g": null,
+        "r": null,
+        "i": null,
+        "z": null,
+        "y": 19.77,
+        "iPSF_minus_iKron": null
+      }
+    ]
+  },
+  {
+    "candidate": {
+      "label": "CandD_J1237-0151",
+      "source_id": "3683330284801785344",
+      "ra": 189.269395,
+      "dec": -1.856628
+    },
+    "neowise": {
+      "n_raw": 137,
+      "n_visits": 22,
+      "span_yr": 10.43,
+      "w1_med": 16.036,
+      "w1_min": 15.801,
+      "w1_max": 16.324,
+      "w1_ptp": 0.523,
+      "w1_slope_mag_yr": 0.0009,
+      "w1_slope_z": 0.12,
+      "w1_slope_p": 0.90841,
+      "w1_red_chi2": 1.13,
+      "w2_med": 15.046,
+      "w1_minus_w2_med": 0.947
+    },
+    "ztf_forensics": {
+      "zg": {
+        "n_obs": 266,
+        "med_mag": 17.178,
+        "n_dip_5sig": 3,
+        "unique_dip_nights": 3,
+        "sharp_dip_vs_base": [
+          0.05,
+          0.008
+        ],
+        "chi_dip_vs_base": [
+          0.746,
+          0.775
+        ],
+        "ls_best_period_hr": 2.3919,
+        "ls_best_period_d": 0.09966,
+        "ls_max_power": 0.0558,
+        "ls_fap": "6.37e-01",
+        "top_5_dips": [
+          {
+            "mjd": 60485.239,
+            "dip_mag": 0.425,
+            "z": 18.3
+          },
+          {
+            "mjd": 58296.19,
+            "dip_mag": 0.145,
+            "z": 7.2
+          },
+          {
+            "mjd": 60363.358,
+            "dip_mag": 0.114,
+            "z": 5.8
+          },
+          {
+            "mjd": 60724.422,
+            "dip_mag": 0.058,
+            "z": 3.0
+          },
+          {
+            "mjd": 59923.521,
+            "dip_mag": 0.057,
+            "z": 3.0
+          }
+        ]
+      },
+      "zr": {
+        "n_obs": 337,
+        "med_mag": 17.563,
+        "n_dip_5sig": 0,
+        "unique_dip_nights": 0,
+        "sharp_dip_vs_base": [
+          null,
+          -0.001
+        ],
+        "chi_dip_vs_base": [
+          null,
+          0.808
+        ],
+        "ls_best_period_hr": 1.1549,
+        "ls_best_period_d": 0.04812,
+        "ls_max_power": 0.0481,
+        "ls_fap": "4.86e-01",
+        "top_5_dips": [
+          {
+            "mjd": 60259.552,
+            "dip_mag": 0.14,
+            "z": 4.7
+          },
+          {
+            "mjd": 58447.548,
+            "dip_mag": 0.107,
+            "z": 3.6
+          },
+          {
+            "mjd": 59529.546,
+            "dip_mag": 0.107,
+            "z": 3.6
+          },
+          {
+            "mjd": 59298.378,
+            "dip_mag": 0.09,
+            "z": 3.1
+          },
+          {
+            "mjd": 60835.233,
+            "dip_mag": 0.084,
+            "z": 2.9
+          }
+        ]
+      }
+    },
+    "ps1_neighbors": [
+      {
+        "sep_arcsec": 0.29,
+        "nDet": 76,
+        "g": 17.18,
+        "r": 17.51,
+        "i": 17.82,
+        "z": 17.99,
+        "y": 18.08,
+        "iPSF_minus_iKron": -0.063
+      },
+      {
+        "sep_arcsec": 0.84,
+        "nDet": 1,
+        "g": null,
+        "r": null,
+        "i": null,
+        "z": 19.89,
+        "y": null,
+        "iPSF_minus_iKron": null
+      },
+      {
+        "sep_arcsec": 2.02,
+        "nDet": 3,
+        "g": 20.16,
+        "r": 21.9,
+        "i": null,
+        "z": null,
+        "y": null,
+        "iPSF_minus_iKron": null
+      },
+      {
+        "sep_arcsec": 6.83,
+        "nDet": 1,
+        "g": null,
+        "r": 18.23,
+        "i": null,
+        "z": null,
+        "y": null,
+        "iPSF_minus_iKron": null
+      },
+      {
+        "sep_arcsec": 8.3,
+        "nDet": 79,
+        "g": 19.14,
+        "r": 18.83,
+        "i": 18.73,
+        "z": 18.71,
+        "y": 18.72,
+        "iPSF_minus_iKron": -0.098
+      },
+      {
+        "sep_arcsec": 8.93,
+        "nDet": 1,
+        "g": null,
+        "r": null,
+        "i": null,
+        "z": null,
+        "y": 20.26,
+        "iPSF_minus_iKron": null
+      }
+    ]
+  }
+]

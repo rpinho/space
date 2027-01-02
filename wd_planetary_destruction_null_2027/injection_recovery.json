@@ -1,0 +1,138 @@
+{
+  "ast_assert_count": 0,
+  "ztf_optical_dip_validation": {
+    "debris_recovery_grid": {
+      "amp_0.15_duty_0.04": {
+        "amp_mag": 0.15,
+        "duty_cycle": 0.04,
+        "n_trials": 500,
+        "recovered": 311,
+        "recovery_rate": 0.622
+      },
+      "amp_0.15_duty_0.08": {
+        "amp_mag": 0.15,
+        "duty_cycle": 0.08,
+        "n_trials": 500,
+        "recovered": 500,
+        "recovery_rate": 1.0
+      },
+      "amp_0.15_duty_0.12": {
+        "amp_mag": 0.15,
+        "duty_cycle": 0.12,
+        "n_trials": 500,
+        "recovered": 500,
+        "recovery_rate": 1.0
+      },
+      "amp_0.25_duty_0.04": {
+        "amp_mag": 0.25,
+        "duty_cycle": 0.04,
+        "n_trials": 500,
+        "recovered": 500,
+        "recovery_rate": 1.0
+      },
+      "amp_0.25_duty_0.08": {
+        "amp_mag": 0.25,
+        "duty_cycle": 0.08,
+        "n_trials": 500,
+        "recovered": 500,
+        "recovery_rate": 1.0
+      },
+      "amp_0.25_duty_0.12": {
+        "amp_mag": 0.25,
+        "duty_cycle": 0.12,
+        "n_trials": 500,
+        "recovered": 500,
+        "recovery_rate": 1.0
+      },
+      "amp_0.40_duty_0.04": {
+        "amp_mag": 0.4,
+        "duty_cycle": 0.04,
+        "n_trials": 500,
+        "recovered": 500,
+        "recovery_rate": 1.0
+      },
+      "amp_0.40_duty_0.08": {
+        "amp_mag": 0.4,
+        "duty_cycle": 0.08,
+        "n_trials": 500,
+        "recovered": 500,
+        "recovery_rate": 1.0
+      },
+      "amp_0.40_duty_0.12": {
+        "amp_mag": 0.4,
+        "duty_cycle": 0.12,
+        "n_trials": 500,
+        "recovered": 500,
+        "recovery_rate": 1.0
+      },
+      "amp_0.60_duty_0.04": {
+        "amp_mag": 0.6,
+        "duty_cycle": 0.04,
+        "n_trials": 500,
+        "recovered": 500,
+        "recovery_rate": 1.0
+      },
+      "amp_0.60_duty_0.08": {
+        "amp_mag": 0.6,
+        "duty_cycle": 0.08,
+        "n_trials": 500,
+        "recovered": 500,
+        "recovery_rate": 1.0
+      },
+      "amp_0.60_duty_0.12": {
+        "amp_mag": 0.6,
+        "duty_cycle": 0.12,
+        "n_trials": 500,
+        "recovered": 500,
+        "recovery_rate": 1.0
+      }
+    },
+    "null_gaussian_fpr": {
+      "n_trials": 2000,
+      "false_positives": 0,
+      "fpr": 0.0
+    },
+    "cv_outburst_fpr": {
+      "n_trials": 500,
+      "false_positives": 0,
+      "fpr": 0.0
+    },
+    "zz_ceti_pulsator_fpr": {
+      "n_trials": 500,
+      "false_positives": 0,
+      "fpr": 0.0
+    }
+  },
+  "neowise_brightening_validation": {
+    "slope_0.00": {
+      "true_slope_mag_yr": 0.0,
+      "n_trials": 500,
+      "detected_brightening": 0,
+      "rate": 0.0
+    },
+    "slope_-0.02": {
+      "true_slope_mag_yr": -0.02,
+      "n_trials": 500,
+      "detected_brightening": 500,
+      "rate": 1.0
+    },
+    "slope_-0.04": {
+      "true_slope_mag_yr": -0.04,
+      "n_trials": 500,
+      "detected_brightening": 500,
+      "rate": 1.0
+    },
+    "slope_-0.06": {
+      "true_slope_mag_yr": -0.06,
+      "n_trials": 500,
+      "detected_brightening": 500,
+      "rate": 1.0
+    },
+    "slope_-0.08": {
+      "true_slope_mag_yr": -0.08,
+      "n_trials": 500,
+      "detected_brightening": 500,
+      "rate": 1.0
+    }
+  }
+}
